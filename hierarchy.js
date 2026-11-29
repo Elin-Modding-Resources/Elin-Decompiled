@@ -1862,7 +1862,9 @@ var hierarchy =
           [ "TraitGeneratorWind", "classTraitGeneratorWind.html", null ]
         ] ],
         [ "TraitGeyser", "classTraitGeyser.html", null ],
-        [ "TraitGrave", "classTraitGrave.html", null ],
+        [ "TraitGrave", "classTraitGrave.html", [
+          [ "TraitTreeCherry", "classTraitTreeCherry.html", null ]
+        ] ],
         [ "TraitHarvest", "classTraitHarvest.html", [
           [ "TraitCobWeb", "classTraitCobWeb.html", null ]
         ] ],

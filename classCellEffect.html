@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.363.1 Nightly</span>
+   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.364 Nightly</span>
    </div>
   </td>
  </tr>
@@ -92,6 +92,7 @@ $(document).ready(function(){initNavTree('classCellEffect.html',''); initResizab
   <div class="summary">
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#properties">Properties</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="classCellEffect-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">CellEffect Class Reference</div></div>
 </div><!--header-->
@@ -108,12 +109,14 @@ Inheritance diagram for CellEffect:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:aa7231936deada21aeaeef3a4d0d891ff"><td class="memItemLeft" align="right" valign="top">int[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a> = new int[8]</td></tr>
+<tr class="memitem:aa7231936deada21aeaeef3a4d0d891ff"><td class="memItemLeft" align="right" valign="top">int[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a> = new int[10]</td></tr>
 <tr class="separator:aa7231936deada21aeaeef3a4d0d891ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a611b9cc2d44714b5d7625955dced5553"><td class="memItemLeft" align="right" valign="top">string[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#a611b9cc2d44714b5d7625955dced5553">strs</a> = new string[1]</td></tr>
 <tr class="separator:a611b9cc2d44714b5d7625955dced5553"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d3997c8520c4cec26399c907dfc9674"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSourceCellEffect_1_1Row.html">SourceCellEffect.Row</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#a6d3997c8520c4cec26399c907dfc9674">_source</a></td></tr>
 <tr class="separator:a6d3997c8520c4cec26399c907dfc9674"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac663d9225877a571ad5c80989ce8e338"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classChara.html">Chara</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#ac663d9225877a571ad5c80989ce8e338">_owner</a></td></tr>
+<tr class="separator:ac663d9225877a571ad5c80989ce8e338"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -137,6 +140,8 @@ Properties</h2></td></tr>
 <tr class="separator:ae2736067c94ef04de849d726d3e7a850"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aebed4bbf159e5f54f4b17d54d359a570"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#aebed4bbf159e5f54f4b17d54d359a570">refVal</a><code> [get, set]</code></td></tr>
 <tr class="separator:aebed4bbf159e5f54f4b17d54d359a570"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aede8f6e304c5b9b9bfe746421a379355"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#aede8f6e304c5b9b9bfe746421a379355">idOwner</a><code> [get, set]</code></td></tr>
+<tr class="separator:aede8f6e304c5b9b9bfe746421a379355"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a54e1a4d337ce20b591256682d5f864cf"><td class="memItemLeft" align="right" valign="top">string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#a54e1a4d337ce20b591256682d5f864cf">n1</a><code> [get, set]</code></td></tr>
 <tr class="separator:a54e1a4d337ce20b591256682d5f864cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adae07f5cb0533fcf5607b1c22b7cb720"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSourceCellEffect_1_1Row.html">SourceCellEffect.Row</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#adae07f5cb0533fcf5607b1c22b7cb720">source</a><code> [get]</code></td></tr>
@@ -151,6 +156,8 @@ Properties</h2></td></tr>
 <tr class="separator:a57f1a43f5b3bb379abb6ffd0499b45d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a548574827318445ac6fb9e51c09d2093"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#a548574827318445ac6fb9e51c09d2093">WillFade</a><code> [get]</code></td></tr>
 <tr class="separator:a548574827318445ac6fb9e51c09d2093"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64fde0dc4d65ae657490706b7a9d78ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classChara.html">Chara</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#a64fde0dc4d65ae657490706b7a9d78ce">Owner</a><code> [get]</code></td></tr>
+<tr class="separator:a64fde0dc4d65ae657490706b7a9d78ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header properties_classEClass"><td colspan="2" onclick="javascript:toggleInherit('properties_classEClass')"><img src="closed.png" alt="-"/>&#160;Properties inherited from <a class="el" href="classEClass.html">EClass</a></td></tr>
 <tr class="memitem:a012d65ced13d1cf54c6776a5d29df3c3 inherit properties_classEClass"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classGame.html">Game</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEClass.html#a012d65ced13d1cf54c6776a5d29df3c3">game</a><code> [get]</code></td></tr>
 <tr class="separator:a012d65ced13d1cf54c6776a5d29df3c3 inherit properties_classEClass"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -195,6 +202,11 @@ Properties</h2></td></tr>
 <tr class="memitem:af0467a0392813c1e8e5215fde409da07 inherit properties_classEClass"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classCoreDebug.html">CoreDebug</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classEClass.html#af0467a0392813c1e8e5215fde409da07">debug</a><code> [get]</code></td></tr>
 <tr class="separator:af0467a0392813c1e8e5215fde409da07 inherit properties_classEClass"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:afead609ec1347cb0b03a570ca949d364"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCellEffect.html#afead609ec1347cb0b03a570ca949d364">OnDeserialized</a> (StreamingContext context)</td></tr>
+<tr class="separator:afead609ec1347cb0b03a570ca949d364"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_static_methods_classEClass"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classEClass')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classEClass.html">EClass</a></td></tr>
@@ -228,8 +240,62 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00003">3</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-</div><h2 class="groupheader">Member Data Documentation</h2>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00005">5</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+</div><h2 class="groupheader">Member Function Documentation</h2>
+<a id="afead609ec1347cb0b03a570ca949d364" name="afead609ec1347cb0b03a570ca949d364"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afead609ec1347cb0b03a570ca949d364">&#9670;&#160;</a></span>OnDeserialized()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CellEffect.OnDeserialized </td>
+          <td>(</td>
+          <td class="paramtype">StreamingContext&#160;</td>
+          <td class="paramname"><em>context</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00216">216</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  217</span>    {</div>
+<div class="line"><span class="lineno">  218</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>.Length &lt; 10)</div>
+<div class="line"><span class="lineno">  219</span>        {</div>
+<div class="line"><span class="lineno">  220</span>            Array.Resize(ref <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>, 10);</div>
+<div class="line"><span class="lineno">  221</span>        }</div>
+<div class="line"><span class="lineno">  222</span>    }</div>
+<div class="ttc" id="aclassCellEffect_html_aa7231936deada21aeaeef3a4d0d891ff"><div class="ttname"><a href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">CellEffect.ints</a></div><div class="ttdeci">int[] ints</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00008">CellEffect.cs:8</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="CellEffect_8cs_source.html#l00008">ints</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="ac663d9225877a571ad5c80989ce8e338" name="ac663d9225877a571ad5c80989ce8e338"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac663d9225877a571ad5c80989ce8e338">&#9670;&#160;</a></span>_owner</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classChara.html">Chara</a> CellEffect._owner</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00015">15</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+
+</div>
+</div>
 <a id="a6d3997c8520c4cec26399c907dfc9674" name="a6d3997c8520c4cec26399c907dfc9674"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6d3997c8520c4cec26399c907dfc9674">&#9670;&#160;</a></span>_source</h2>
 
@@ -242,7 +308,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00011">11</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00013">13</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
 
 </div>
 </div>
@@ -253,12 +319,14 @@ Additional Inherited Members</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int [] CellEffect.ints = new int[8]</td>
+          <td class="memname">int [] CellEffect.ints = new int[10]</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00006">6</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00008">8</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="CellEffect_8cs_source.html#l00216">OnDeserialized()</a>.</p>
 
 </div>
 </div>
@@ -274,7 +342,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00009">9</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00011">11</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
 
 </div>
 </div>
@@ -299,18 +367,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00025">25</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   26</span>    {</div>
-<div class="line"><span class="lineno">   27</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   28</span>        {</div>
-<div class="line"><span class="lineno">   29</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[1];</div>
-<div class="line"><span class="lineno">   30</span>        }</div>
-<div class="line"><span class="lineno">   31</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00029">29</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   30</span>    {</div>
+<div class="line"><span class="lineno">   31</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">   32</span>        {</div>
-<div class="line"><span class="lineno">   33</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[1] = value;</div>
+<div class="line"><span class="lineno">   33</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[1];</div>
 <div class="line"><span class="lineno">   34</span>        }</div>
-<div class="line"><span class="lineno">   35</span>    }</div>
-<div class="ttc" id="aclassCellEffect_html_aa7231936deada21aeaeef3a4d0d891ff"><div class="ttname"><a href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">CellEffect.ints</a></div><div class="ttdeci">int[] ints</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00006">CellEffect.cs:6</a></div></div>
+<div class="line"><span class="lineno">   35</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">   36</span>        {</div>
+<div class="line"><span class="lineno">   37</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[1] = value;</div>
+<div class="line"><span class="lineno">   38</span>        }</div>
+<div class="line"><span class="lineno">   39</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="GameUpdater_8cs_source.html#l00144">GameUpdater.FastSurfaceUpdater.FixedUpdate()</a>, and <a class="el" href="Map_8cs_source.html#l01677">Map.ModLiquid()</a>.</p>
 
@@ -336,17 +403,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00061">61</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   62</span>    {</div>
-<div class="line"><span class="lineno">   63</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   64</span>        {</div>
-<div class="line"><span class="lineno">   65</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[4];</div>
-<div class="line"><span class="lineno">   66</span>        }</div>
-<div class="line"><span class="lineno">   67</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00065">65</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   66</span>    {</div>
+<div class="line"><span class="lineno">   67</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">   68</span>        {</div>
-<div class="line"><span class="lineno">   69</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[4] = value;</div>
+<div class="line"><span class="lineno">   69</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[4];</div>
 <div class="line"><span class="lineno">   70</span>        }</div>
-<div class="line"><span class="lineno">   71</span>    }</div>
+<div class="line"><span class="lineno">   71</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">   72</span>        {</div>
+<div class="line"><span class="lineno">   73</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[4] = value;</div>
+<div class="line"><span class="lineno">   74</span>        }</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="BaseTileMap_8cs_source.html#l00925">BaseTileMap.DrawTile()</a>.</p>
 
@@ -372,18 +439,18 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00161">161</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  162</span>    {</div>
-<div class="line"><span class="lineno">  163</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">  164</span>        {</div>
-<div class="line"><span class="lineno">  165</span>            <span class="keywordflow">if</span> (<span class="keywordtype">id</span> != 3)</div>
-<div class="line"><span class="lineno">  166</span>            {</div>
-<div class="line"><span class="lineno">  167</span>                <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  168</span>            }</div>
-<div class="line"><span class="lineno">  169</span>            <span class="keywordflow">return</span> <a class="code hl_property" href="classCellEffect.html#a074221be8d3e7414a28fde7b018dd39e">amount</a>;</div>
-<div class="line"><span class="lineno">  170</span>        }</div>
-<div class="line"><span class="lineno">  171</span>    }</div>
-<div class="ttc" id="aclassCellEffect_html_a074221be8d3e7414a28fde7b018dd39e"><div class="ttname"><a href="classCellEffect.html#a074221be8d3e7414a28fde7b018dd39e">CellEffect.amount</a></div><div class="ttdeci">int amount</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00025">CellEffect.cs:26</a></div></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00177">177</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  178</span>    {</div>
+<div class="line"><span class="lineno">  179</span>        <span class="keyword">get</span></div>
+<div class="line"><span class="lineno">  180</span>        {</div>
+<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">if</span> (<span class="keywordtype">id</span> != 3)</div>
+<div class="line"><span class="lineno">  182</span>            {</div>
+<div class="line"><span class="lineno">  183</span>                <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  184</span>            }</div>
+<div class="line"><span class="lineno">  185</span>            <span class="keywordflow">return</span> <a class="code hl_property" href="classCellEffect.html#a074221be8d3e7414a28fde7b018dd39e">amount</a>;</div>
+<div class="line"><span class="lineno">  186</span>        }</div>
+<div class="line"><span class="lineno">  187</span>    }</div>
+<div class="ttc" id="aclassCellEffect_html_a074221be8d3e7414a28fde7b018dd39e"><div class="ttname"><a href="classCellEffect.html#a074221be8d3e7414a28fde7b018dd39e">CellEffect.amount</a></div><div class="ttdeci">int amount</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00029">CellEffect.cs:30</a></div></div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="BaseTileMap_8cs_source.html#l03441">BaseTileMap.DrawRoof()</a>, <a class="el" href="TileMapElona_8cs_source.html#l00115">TileMapElona.DrawTile()</a>, and <a class="el" href="Map_8cs_source.html#l01312">Map.ModFire()</a>.</p>
 
@@ -409,17 +476,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00013">13</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   14</span>    {</div>
-<div class="line"><span class="lineno">   15</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   16</span>        {</div>
-<div class="line"><span class="lineno">   17</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[0];</div>
-<div class="line"><span class="lineno">   18</span>        }</div>
-<div class="line"><span class="lineno">   19</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00017">17</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   18</span>    {</div>
+<div class="line"><span class="lineno">   19</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">   20</span>        {</div>
-<div class="line"><span class="lineno">   21</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[0] = value;</div>
+<div class="line"><span class="lineno">   21</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[0];</div>
 <div class="line"><span class="lineno">   22</span>        }</div>
-<div class="line"><span class="lineno">   23</span>    }</div>
+<div class="line"><span class="lineno">   23</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">   24</span>        {</div>
+<div class="line"><span class="lineno">   25</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[0] = value;</div>
+<div class="line"><span class="lineno">   26</span>        }</div>
+<div class="line"><span class="lineno">   27</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="Chara_8cs_source.html#l03013">Chara._Move()</a>, <a class="el" href="ActMelee_8cs_source.html#l00105">ActMelee.Attack()</a>, and <a class="el" href="ActRanged_8cs_source.html#l00065">ActRanged.Perform()</a>.</p>
 
@@ -445,17 +512,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00037">37</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   38</span>    {</div>
-<div class="line"><span class="lineno">   39</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   40</span>        {</div>
-<div class="line"><span class="lineno">   41</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[2].ToEnum&lt;<a class="code hl_enumeration" href="EffectId_8cs.html#a984565599b06a35ad0709a8177b7ec02">EffectId</a>&gt;();</div>
-<div class="line"><span class="lineno">   42</span>        }</div>
-<div class="line"><span class="lineno">   43</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00041">41</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   42</span>    {</div>
+<div class="line"><span class="lineno">   43</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">   44</span>        {</div>
-<div class="line"><span class="lineno">   45</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[2] = (int)value;</div>
+<div class="line"><span class="lineno">   45</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[2].ToEnum&lt;<a class="code hl_enumeration" href="EffectId_8cs.html#a984565599b06a35ad0709a8177b7ec02">EffectId</a>&gt;();</div>
 <div class="line"><span class="lineno">   46</span>        }</div>
-<div class="line"><span class="lineno">   47</span>    }</div>
+<div class="line"><span class="lineno">   47</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">   48</span>        {</div>
+<div class="line"><span class="lineno">   49</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[2] = (int)value;</div>
+<div class="line"><span class="lineno">   50</span>        }</div>
+<div class="line"><span class="lineno">   51</span>    }</div>
 <div class="ttc" id="aEffectId_8cs_html_a984565599b06a35ad0709a8177b7ec02"><div class="ttname"><a href="EffectId_8cs.html#a984565599b06a35ad0709a8177b7ec02">EffectId</a></div><div class="ttdeci">EffectId</div><div class="ttdef"><b>Definition:</b> <a href="EffectId_8cs_source.html#l00001">EffectId.cs:2</a></div></div>
 </div><!-- fragment -->
 </div>
@@ -480,17 +547,51 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00109">109</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  110</span>    {</div>
-<div class="line"><span class="lineno">  111</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">  112</span>        {</div>
-<div class="line"><span class="lineno">  113</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[6];</div>
-<div class="line"><span class="lineno">  114</span>        }</div>
-<div class="line"><span class="lineno">  115</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00113">113</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  114</span>    {</div>
+<div class="line"><span class="lineno">  115</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">  116</span>        {</div>
-<div class="line"><span class="lineno">  117</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[6] = value;</div>
+<div class="line"><span class="lineno">  117</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[6];</div>
 <div class="line"><span class="lineno">  118</span>        }</div>
-<div class="line"><span class="lineno">  119</span>    }</div>
+<div class="line"><span class="lineno">  119</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">  120</span>        {</div>
+<div class="line"><span class="lineno">  121</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[6] = value;</div>
+<div class="line"><span class="lineno">  122</span>        }</div>
+<div class="line"><span class="lineno">  123</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aede8f6e304c5b9b9bfe746421a379355" name="aede8f6e304c5b9b9bfe746421a379355"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aede8f6e304c5b9b9bfe746421a379355">&#9670;&#160;</a></span>idOwner</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int CellEffect.idOwner</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">get</span><span class="mlabel">set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00137">137</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  138</span>    {</div>
+<div class="line"><span class="lineno">  139</span>        <span class="keyword">get</span></div>
+<div class="line"><span class="lineno">  140</span>        {</div>
+<div class="line"><span class="lineno">  141</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[8];</div>
+<div class="line"><span class="lineno">  142</span>        }</div>
+<div class="line"><span class="lineno">  143</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">  144</span>        {</div>
+<div class="line"><span class="lineno">  145</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[8] = value;</div>
+<div class="line"><span class="lineno">  146</span>        }</div>
+<div class="line"><span class="lineno">  147</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -514,17 +615,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00085">85</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   86</span>    {</div>
-<div class="line"><span class="lineno">   87</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   88</span>        {</div>
-<div class="line"><span class="lineno">   89</span>            <span class="keywordflow">return</span> (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; 4) != 0;</div>
-<div class="line"><span class="lineno">   90</span>        }</div>
-<div class="line"><span class="lineno">   91</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00089">89</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   90</span>    {</div>
+<div class="line"><span class="lineno">   91</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">   92</span>        {</div>
-<div class="line"><span class="lineno">   93</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] = (value ? (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] | 4) : (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; -5));</div>
+<div class="line"><span class="lineno">   93</span>            <span class="keywordflow">return</span> (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; 4) != 0;</div>
 <div class="line"><span class="lineno">   94</span>        }</div>
-<div class="line"><span class="lineno">   95</span>    }</div>
+<div class="line"><span class="lineno">   95</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">   96</span>        {</div>
+<div class="line"><span class="lineno">   97</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] = (value ? (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] | 4) : (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; -5));</div>
+<div class="line"><span class="lineno">   98</span>        }</div>
+<div class="line"><span class="lineno">   99</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -548,17 +649,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00097">97</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   98</span>    {</div>
-<div class="line"><span class="lineno">   99</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">  100</span>        {</div>
-<div class="line"><span class="lineno">  101</span>            <span class="keywordflow">return</span> (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; 8) != 0;</div>
-<div class="line"><span class="lineno">  102</span>        }</div>
-<div class="line"><span class="lineno">  103</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00101">101</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  102</span>    {</div>
+<div class="line"><span class="lineno">  103</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">  104</span>        {</div>
-<div class="line"><span class="lineno">  105</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] = (value ? (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] | 8) : (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; -9));</div>
+<div class="line"><span class="lineno">  105</span>            <span class="keywordflow">return</span> (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; 8) != 0;</div>
 <div class="line"><span class="lineno">  106</span>        }</div>
-<div class="line"><span class="lineno">  107</span>    }</div>
+<div class="line"><span class="lineno">  107</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">  108</span>        {</div>
+<div class="line"><span class="lineno">  109</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] = (value ? (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] | 8) : (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; -9));</div>
+<div class="line"><span class="lineno">  110</span>        }</div>
+<div class="line"><span class="lineno">  111</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -582,7 +683,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00147">147</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00163">163</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="BaseTileMap_8cs_source.html#l00925">BaseTileMap.DrawTile()</a>, <a class="el" href="TileMapElona_8cs_source.html#l00115">TileMapElona.DrawTile()</a>, <a class="el" href="RecipeUpdater_8cs_source.html#l00066">RecipeUpdater.RunRecipe()</a>, and <a class="el" href="Map_8cs_source.html#l01141">Map.SetBlock()</a>.</p>
 
@@ -608,17 +709,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00073">73</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   74</span>    {</div>
-<div class="line"><span class="lineno">   75</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   76</span>        {</div>
-<div class="line"><span class="lineno">   77</span>            <span class="keywordflow">return</span> (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; 2) != 0;</div>
-<div class="line"><span class="lineno">   78</span>        }</div>
-<div class="line"><span class="lineno">   79</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00077">77</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   78</span>    {</div>
+<div class="line"><span class="lineno">   79</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">   80</span>        {</div>
-<div class="line"><span class="lineno">   81</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] = (value ? (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] | 2) : (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; -3));</div>
+<div class="line"><span class="lineno">   81</span>            <span class="keywordflow">return</span> (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; 2) != 0;</div>
 <div class="line"><span class="lineno">   82</span>        }</div>
-<div class="line"><span class="lineno">   83</span>    }</div>
+<div class="line"><span class="lineno">   83</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">   84</span>        {</div>
+<div class="line"><span class="lineno">   85</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] = (value ? (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] | 2) : (<a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[5] &amp; -3));</div>
+<div class="line"><span class="lineno">   86</span>        }</div>
+<div class="line"><span class="lineno">   87</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -642,17 +743,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00149">149</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  150</span>    {</div>
-<div class="line"><span class="lineno">  151</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">  152</span>        {</div>
-<div class="line"><span class="lineno">  153</span>            <span class="keywordflow">if</span> (<span class="keywordtype">id</span> != 1 &amp;&amp; <span class="keywordtype">id</span> != 2)</div>
-<div class="line"><span class="lineno">  154</span>            {</div>
-<div class="line"><span class="lineno">  155</span>                <span class="keywordflow">return</span> <span class="keywordtype">id</span> == 4;</div>
-<div class="line"><span class="lineno">  156</span>            }</div>
-<div class="line"><span class="lineno">  157</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  158</span>        }</div>
-<div class="line"><span class="lineno">  159</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00165">165</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  166</span>    {</div>
+<div class="line"><span class="lineno">  167</span>        <span class="keyword">get</span></div>
+<div class="line"><span class="lineno">  168</span>        {</div>
+<div class="line"><span class="lineno">  169</span>            <span class="keywordflow">if</span> (<span class="keywordtype">id</span> != 1 &amp;&amp; <span class="keywordtype">id</span> != 2)</div>
+<div class="line"><span class="lineno">  170</span>            {</div>
+<div class="line"><span class="lineno">  171</span>                <span class="keywordflow">return</span> <span class="keywordtype">id</span> == 4;</div>
+<div class="line"><span class="lineno">  172</span>            }</div>
+<div class="line"><span class="lineno">  173</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  174</span>        }</div>
+<div class="line"><span class="lineno">  175</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="BaseTileMap_8cs_source.html#l00925">BaseTileMap.DrawTile()</a>, and <a class="el" href="TileMapElona_8cs_source.html#l00115">TileMapElona.DrawTile()</a>.</p>
 
@@ -678,18 +779,18 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00173">173</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  174</span>    {</div>
-<div class="line"><span class="lineno">  175</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">  176</span>        {</div>
-<div class="line"><span class="lineno">  177</span>            <span class="keywordflow">if</span> (!<a class="code hl_property" href="classCellEffect.html#ac13f25095b06cced2990699fc3d37414">IsLiquid</a>)</div>
-<div class="line"><span class="lineno">  178</span>            {</div>
-<div class="line"><span class="lineno">  179</span>                <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  180</span>            }</div>
-<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">return</span> <a class="code hl_property" href="classCellEffect.html#a074221be8d3e7414a28fde7b018dd39e">amount</a>;</div>
-<div class="line"><span class="lineno">  182</span>        }</div>
-<div class="line"><span class="lineno">  183</span>    }</div>
-<div class="ttc" id="aclassCellEffect_html_ac13f25095b06cced2990699fc3d37414"><div class="ttname"><a href="classCellEffect.html#ac13f25095b06cced2990699fc3d37414">CellEffect.IsLiquid</a></div><div class="ttdeci">bool IsLiquid</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00149">CellEffect.cs:150</a></div></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00189">189</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  190</span>    {</div>
+<div class="line"><span class="lineno">  191</span>        <span class="keyword">get</span></div>
+<div class="line"><span class="lineno">  192</span>        {</div>
+<div class="line"><span class="lineno">  193</span>            <span class="keywordflow">if</span> (!<a class="code hl_property" href="classCellEffect.html#ac13f25095b06cced2990699fc3d37414">IsLiquid</a>)</div>
+<div class="line"><span class="lineno">  194</span>            {</div>
+<div class="line"><span class="lineno">  195</span>                <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  196</span>            }</div>
+<div class="line"><span class="lineno">  197</span>            <span class="keywordflow">return</span> <a class="code hl_property" href="classCellEffect.html#a074221be8d3e7414a28fde7b018dd39e">amount</a>;</div>
+<div class="line"><span class="lineno">  198</span>        }</div>
+<div class="line"><span class="lineno">  199</span>    }</div>
+<div class="ttc" id="aclassCellEffect_html_ac13f25095b06cced2990699fc3d37414"><div class="ttname"><a href="classCellEffect.html#ac13f25095b06cced2990699fc3d37414">CellEffect.IsLiquid</a></div><div class="ttdeci">bool IsLiquid</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00165">CellEffect.cs:166</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -713,18 +814,58 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00133">133</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  134</span>    {</div>
-<div class="line"><span class="lineno">  135</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">  136</span>        {</div>
-<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#a611b9cc2d44714b5d7625955dced5553">strs</a>[0];</div>
-<div class="line"><span class="lineno">  138</span>        }</div>
-<div class="line"><span class="lineno">  139</span>        <span class="keyword">set</span></div>
-<div class="line"><span class="lineno">  140</span>        {</div>
-<div class="line"><span class="lineno">  141</span>            <a class="code hl_variable" href="classCellEffect.html#a611b9cc2d44714b5d7625955dced5553">strs</a>[0] = value;</div>
-<div class="line"><span class="lineno">  142</span>        }</div>
-<div class="line"><span class="lineno">  143</span>    }</div>
-<div class="ttc" id="aclassCellEffect_html_a611b9cc2d44714b5d7625955dced5553"><div class="ttname"><a href="classCellEffect.html#a611b9cc2d44714b5d7625955dced5553">CellEffect.strs</a></div><div class="ttdeci">string[] strs</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00009">CellEffect.cs:9</a></div></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00149">149</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  150</span>    {</div>
+<div class="line"><span class="lineno">  151</span>        <span class="keyword">get</span></div>
+<div class="line"><span class="lineno">  152</span>        {</div>
+<div class="line"><span class="lineno">  153</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#a611b9cc2d44714b5d7625955dced5553">strs</a>[0];</div>
+<div class="line"><span class="lineno">  154</span>        }</div>
+<div class="line"><span class="lineno">  155</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">  156</span>        {</div>
+<div class="line"><span class="lineno">  157</span>            <a class="code hl_variable" href="classCellEffect.html#a611b9cc2d44714b5d7625955dced5553">strs</a>[0] = value;</div>
+<div class="line"><span class="lineno">  158</span>        }</div>
+<div class="line"><span class="lineno">  159</span>    }</div>
+<div class="ttc" id="aclassCellEffect_html_a611b9cc2d44714b5d7625955dced5553"><div class="ttname"><a href="classCellEffect.html#a611b9cc2d44714b5d7625955dced5553">CellEffect.strs</a></div><div class="ttdeci">string[] strs</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00011">CellEffect.cs:11</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a64fde0dc4d65ae657490706b7a9d78ce" name="a64fde0dc4d65ae657490706b7a9d78ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64fde0dc4d65ae657490706b7a9d78ce">&#9670;&#160;</a></span>Owner</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classChara.html">Chara</a> CellEffect.Owner</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00203">203</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  204</span>    {</div>
+<div class="line"><span class="lineno">  205</span>        <span class="keyword">get</span></div>
+<div class="line"><span class="lineno">  206</span>        {</div>
+<div class="line"><span class="lineno">  207</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classCellEffect.html#ac663d9225877a571ad5c80989ce8e338">_owner</a> == <span class="keyword">null</span> || !<a class="code hl_variable" href="classCellEffect.html#ac663d9225877a571ad5c80989ce8e338">_owner</a>.<a class="code hl_property" href="classCard.html#a600593316390a7d873cb5ff53f269517">ExistsOnMap</a>)</div>
+<div class="line"><span class="lineno">  208</span>            {</div>
+<div class="line"><span class="lineno">  209</span>                <a class="code hl_variable" href="classCellEffect.html#ac663d9225877a571ad5c80989ce8e338">_owner</a> = ((<a class="code hl_property" href="classCellEffect.html#aede8f6e304c5b9b9bfe746421a379355">idOwner</a> != 0) ? <a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#a5e6e42d05529c1e46f61791f51d08195">_map</a>.<a class="code hl_function" href="classMap.html#a12e741633a9867a460ce372592e59b3a">FindChara</a>(<a class="code hl_property" href="classCellEffect.html#aede8f6e304c5b9b9bfe746421a379355">idOwner</a>) : <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno">  210</span>            }</div>
+<div class="line"><span class="lineno">  211</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#ac663d9225877a571ad5c80989ce8e338">_owner</a>;</div>
+<div class="line"><span class="lineno">  212</span>        }</div>
+<div class="line"><span class="lineno">  213</span>    }</div>
+<div class="ttc" id="aclassCard_html_a600593316390a7d873cb5ff53f269517"><div class="ttname"><a href="classCard.html#a600593316390a7d873cb5ff53f269517">Card.ExistsOnMap</a></div><div class="ttdeci">bool ExistsOnMap</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l02149">Card.cs:2149</a></div></div>
+<div class="ttc" id="aclassCellEffect_html_ac663d9225877a571ad5c80989ce8e338"><div class="ttname"><a href="classCellEffect.html#ac663d9225877a571ad5c80989ce8e338">CellEffect._owner</a></div><div class="ttdeci">Chara _owner</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00015">CellEffect.cs:15</a></div></div>
+<div class="ttc" id="aclassCellEffect_html_aede8f6e304c5b9b9bfe746421a379355"><div class="ttname"><a href="classCellEffect.html#aede8f6e304c5b9b9bfe746421a379355">CellEffect.idOwner</a></div><div class="ttdeci">int idOwner</div><div class="ttdef"><b>Definition:</b> <a href="CellEffect_8cs_source.html#l00137">CellEffect.cs:138</a></div></div>
+<div class="ttc" id="aclassEClass_html"><div class="ttname"><a href="classEClass.html">EClass</a></div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00005">EClass.cs:6</a></div></div>
+<div class="ttc" id="aclassEClass_html_a5e6e42d05529c1e46f61791f51d08195"><div class="ttname"><a href="classEClass.html#a5e6e42d05529c1e46f61791f51d08195">EClass._map</a></div><div class="ttdeci">static Map _map</div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00019">EClass.cs:19</a></div></div>
+<div class="ttc" id="aclassMap_html_a12e741633a9867a460ce372592e59b3a"><div class="ttname"><a href="classMap.html#a12e741633a9867a460ce372592e59b3a">Map.FindChara</a></div><div class="ttdeci">Chara FindChara(string id)</div><div class="ttdef"><b>Definition:</b> <a href="Map_8cs_source.html#l02778">Map.cs:2778</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -748,17 +889,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00049">49</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   50</span>    {</div>
-<div class="line"><span class="lineno">   51</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   52</span>        {</div>
-<div class="line"><span class="lineno">   53</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[3];</div>
-<div class="line"><span class="lineno">   54</span>        }</div>
-<div class="line"><span class="lineno">   55</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00053">53</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   54</span>    {</div>
+<div class="line"><span class="lineno">   55</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">   56</span>        {</div>
-<div class="line"><span class="lineno">   57</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[3] = value;</div>
+<div class="line"><span class="lineno">   57</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[3];</div>
 <div class="line"><span class="lineno">   58</span>        }</div>
-<div class="line"><span class="lineno">   59</span>    }</div>
+<div class="line"><span class="lineno">   59</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">   60</span>        {</div>
+<div class="line"><span class="lineno">   61</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[3] = value;</div>
+<div class="line"><span class="lineno">   62</span>        }</div>
+<div class="line"><span class="lineno">   63</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="Chara_8cs_source.html#l03013">Chara._Move()</a>.</p>
 
@@ -784,17 +925,17 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00121">121</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  122</span>    {</div>
-<div class="line"><span class="lineno">  123</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">  124</span>        {</div>
-<div class="line"><span class="lineno">  125</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[7];</div>
-<div class="line"><span class="lineno">  126</span>        }</div>
-<div class="line"><span class="lineno">  127</span>        <span class="keyword">set</span></div>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00125">125</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  126</span>    {</div>
+<div class="line"><span class="lineno">  127</span>        <span class="keyword">get</span></div>
 <div class="line"><span class="lineno">  128</span>        {</div>
-<div class="line"><span class="lineno">  129</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[7] = value;</div>
+<div class="line"><span class="lineno">  129</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[7];</div>
 <div class="line"><span class="lineno">  130</span>        }</div>
-<div class="line"><span class="lineno">  131</span>    }</div>
+<div class="line"><span class="lineno">  131</span>        <span class="keyword">set</span></div>
+<div class="line"><span class="lineno">  132</span>        {</div>
+<div class="line"><span class="lineno">  133</span>            <a class="code hl_variable" href="classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff">ints</a>[7] = value;</div>
+<div class="line"><span class="lineno">  134</span>        }</div>
+<div class="line"><span class="lineno">  135</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -818,9 +959,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00145">145</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00161">161</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="Chara_8cs_source.html#l05721">Chara.Die()</a>, <a class="el" href="BaseTileMap_8cs_source.html#l00925">BaseTileMap.DrawTile()</a>, and <a class="el" href="TileMapElona_8cs_source.html#l00115">TileMapElona.DrawTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="Chara_8cs_source.html#l05725">Chara.Die()</a>, <a class="el" href="BaseTileMap_8cs_source.html#l00925">BaseTileMap.DrawTile()</a>, and <a class="el" href="TileMapElona_8cs_source.html#l00115">TileMapElona.DrawTile()</a>.</p>
 
 </div>
 </div>
@@ -844,7 +985,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00185">185</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CellEffect_8cs_source.html#l00201">201</a> of file <a class="el" href="CellEffect_8cs_source.html">CellEffect.cs</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="GameUpdater_8cs_source.html#l00144">GameUpdater.FastSurfaceUpdater.FixedUpdate()</a>.</p>
 

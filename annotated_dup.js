@@ -2167,6 +2167,7 @@ var annotated_dup =
     [ "TraitTrapMine", "classTraitTrapMine.html", "classTraitTrapMine" ],
     [ "TraitTrapSister", "classTraitTrapSister.html", "classTraitTrapSister" ],
     [ "TraitTravel", "classTraitTravel.html", null ],
+    [ "TraitTreeCherry", "classTraitTreeCherry.html", null ],
     [ "TraitTreeEther", "classTraitTreeEther.html", "classTraitTreeEther" ],
     [ "TraitTrolley", "classTraitTrolley.html", "classTraitTrolley" ],
     [ "TraitTrolleyBig", "classTraitTrolleyBig.html", "classTraitTrolleyBig" ],

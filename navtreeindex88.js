@@ -1,5 +1,13 @@
 var NAVTREEINDEX88 =
 {
+"classListPeople.html#a6c167e43338f147af5a833457a97cb38":[1,0,940,0],
+"classListPeople.html#a86eab98d47ae7e14a68d0fe5f563299b":[1,0,940,5],
+"classListPeople.html#aa35cf221d376b738dfa80f84f4300de0":[1,0,940,1],
+"classListPeople.html#ac82ac885f6aae8e44a02129e87f50311":[1,0,940,2],
+"classListPeople.html#af6af5e8ff0356a2cc32b566e24bc8f7d":[1,0,940,3],
+"classListPeopleBed.html":[1,0,941],
+"classListPeopleBed.html#a21d3c5400b8d6d46305693bd71d240fb":[1,0,941,5],
+"classListPeopleBed.html#a384b0ec5a75b759cdb1e629710b5f81f":[1,0,941,3],
 "classListPeopleBed.html#a480712d3223f934f305dcbcc9a940762":[1,0,941,4],
 "classListPeopleBed.html#aaa5e1fe02580aa964273a53cb22df1f7":[1,0,941,2],
 "classListPeopleBed.html#aaedab255ec9850dd3ae7978ac3b15323":[1,0,941,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX88 =
 "classMUTATION.html#ad9b2da0b56fa6ec5b87a52a0bb4f5322":[1,0,1004,9],
 "classMUTATION.html#adb8f97b0756a5aa51147b16547aceea4":[1,0,1004,39],
 "classMUTATION.html#af747982122e1a0e87cbb52ad11db0736":[1,0,1004,20],
-"classMUTATION.html#af87210c711007eff708af9b89449a2cf":[1,0,1004,14],
-"classMUTATION.html#afa470a268f2e6e51c64580e669a30292":[1,0,1004,13],
-"classManlySingleton.html":[1,0,959],
-"classManlySingleton.html#a004039b47825dd581650b3c60a225d17":[1,0,959,5],
-"classManlySingleton.html#a2de8cbab7a5fd0a54bb0a06aa3f67dce":[1,0,959,1],
-"classManlySingleton.html#a42a2d2827622077f2e75908d58c899cf":[1,0,959,7],
-"classManlySingleton.html#a538b1040b509a24bff1552ea8f3c9fd5":[1,0,959,9],
-"classManlySingleton.html#a59a9ef7cd0e3ccc2e410762ec51bd53c":[1,0,959,6],
-"classManlySingleton.html#a98a489a66769e276e2e3fac55a61d7cb":[1,0,959,0]
+"classMUTATION.html#af87210c711007eff708af9b89449a2cf":[1,0,1004,14]
 };

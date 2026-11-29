@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.363.1 Nightly</span>
+   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.364 Nightly</span>
    </div>
   </td>
  </tr>
@@ -407,7 +407,7 @@ $(document).ready(function(){initNavTree('ElementContainer_8cs_source.html','');
 <div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>                }</div>
 <div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>            }</div>
 <div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>        }</div>
-<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>        element.vExp += (int)a;</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>        element.vExp += (int)Mathf.Clamp(a, -element.<a class="code hl_property" href="classElement.html#afa12f0d8a433d337c586b352faf2e520">ExpToNext</a> * 10, element.<a class="code hl_property" href="classElement.html#afa12f0d8a433d337c586b352faf2e520">ExpToNext</a> * 10);</div>
 <div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>        <span class="keywordflow">if</span> (element.<a class="code hl_variable" href="classElement.html#a40dd06484489c213ed55187a21d13fc6">vExp</a> &gt;= element.<a class="code hl_property" href="classElement.html#afa12f0d8a433d337c586b352faf2e520">ExpToNext</a>)</div>
 <div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>        {</div>
 <div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>            <span class="keywordtype">int</span> num = element.vExp - element.<a class="code hl_property" href="classElement.html#afa12f0d8a433d337c586b352faf2e520">ExpToNext</a>;</div>
@@ -576,7 +576,7 @@ $(document).ready(function(){initNavTree('ElementContainer_8cs_source.html','');
 <div class="line"><a id="l00482" name="l00482"></a><span class="lineno"><a class="line" href="classElementContainer.html#aed6ac4cf2bb631a6b30f1663e7149023">  482</a></span>    <span class="keyword">public</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classElementContainer.html#aed6ac4cf2bb631a6b30f1663e7149023">GetSpellExp</a>(<a class="code hl_class" href="classChara.html">Chara</a> c, <a class="code hl_class" href="classElement.html">Element</a> e, <span class="keywordtype">int</span> costMod = 100)</div>
 <div class="line"><a id="l00483" name="l00483"></a><span class="lineno">  483</span>    {</div>
 <div class="line"><a id="l00484" name="l00484"></a><span class="lineno">  484</span>        <a class="code hl_struct" href="structAct_1_1Cost.html">Act.Cost</a> cost = e.<a class="code hl_function" href="classElement.html#a8ef0315fd456856fc442d460c5f7e310">GetCost</a>(c);</div>
-<div class="line"><a id="l00485" name="l00485"></a><span class="lineno">  485</span>        <span class="keywordtype">int</span> num = cost.cost * ((cost.type == <a class="code hl_class" href="classAct.html">Act</a>.<a class="code hl_enumeration" href="classAct.html#a0756316fcd4405ff0d88cde345a290c1">CostType</a>.SP) ? 20 : 5) * (100 + c.<a class="code hl_function" href="classCard.html#abc8aac2488d18ebc899393231f7032c8">Evalue</a>(1208) * 30) / 100 + 10;</div>
+<div class="line"><a id="l00485" name="l00485"></a><span class="lineno">  485</span>        <span class="keywordtype">long</span> num = cost.cost * ((cost.type == <a class="code hl_class" href="classAct.html">Act</a>.<a class="code hl_enumeration" href="classAct.html#a0756316fcd4405ff0d88cde345a290c1">CostType</a>.SP) ? 20 : 5) * (100 + c.<a class="code hl_function" href="classCard.html#abc8aac2488d18ebc899393231f7032c8">Evalue</a>(1208) * 30) / 100 + 10;</div>
 <div class="line"><a id="l00486" name="l00486"></a><span class="lineno">  486</span>        num = num * costMod / 100;</div>
 <div class="line"><a id="l00487" name="l00487"></a><span class="lineno">  487</span>        <span class="keywordflow">if</span> (!e.<a class="code hl_property" href="classElement.html#a3eb853993ffbe07f393e80bcf4e0f5c6">source</a>.aliasParent.IsEmpty())</div>
 <div class="line"><a id="l00488" name="l00488"></a><span class="lineno">  488</span>        {</div>
@@ -589,9 +589,9 @@ $(document).ready(function(){initNavTree('ElementContainer_8cs_source.html','');
 <div class="line"><a id="l00495" name="l00495"></a><span class="lineno">  495</span>        }</div>
 <div class="line"><a id="l00496" name="l00496"></a><span class="lineno">  496</span>        <span class="keywordflow">if</span> (num &lt; 0)</div>
 <div class="line"><a id="l00497" name="l00497"></a><span class="lineno">  497</span>        {</div>
-<div class="line"><a id="l00498" name="l00498"></a><span class="lineno">  498</span>            num = 0;</div>
+<div class="line"><a id="l00498" name="l00498"></a><span class="lineno">  498</span>            num = 0L;</div>
 <div class="line"><a id="l00499" name="l00499"></a><span class="lineno">  499</span>        }</div>
-<div class="line"><a id="l00500" name="l00500"></a><span class="lineno">  500</span>        <span class="keywordflow">return</span> num;</div>
+<div class="line"><a id="l00500" name="l00500"></a><span class="lineno">  500</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="classMathEx.html">MathEx</a>.<a class="code hl_function" href="classMathEx.html#af7ce525e0762481f8ca0b15d17aba736">ClampToInt</a>(num, 1000000);</div>
 <div class="line"><a id="l00501" name="l00501"></a><span class="lineno">  501</span>    }</div>
 <div class="line"><a id="l00502" name="l00502"></a><span class="lineno">  502</span> </div>
 <div class="line"><a id="l00503" name="l00503"></a><span class="lineno"><a class="line" href="classElementContainer.html#af89e7a757ada52d39be78e0508ea17e2">  503</a></span>    <span class="keyword">public</span> <a class="code hl_class" href="classElement.html">Element</a> <a class="code hl_function" href="classElementContainer.html#af89e7a757ada52d39be78e0508ea17e2">GetElement</a>(<span class="keywordtype">string</span> alias)</div>
@@ -852,7 +852,7 @@ $(document).ready(function(){initNavTree('ElementContainer_8cs_source.html','');
 <div class="ttc" id="aContainerFlag_8cs_html_a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc"><div class="ttname"><a href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">ContainerFlag.item</a></div><div class="ttdeci">@ item</div></div>
 <div class="ttc" id="aHomeResourceType_8cs_html_a8a524f62499a0c993c0ec2374329fa9caeec34d804c9ce6c89cff596be555e6a4"><div class="ttname"><a href="HomeResourceType_8cs.html#a8a524f62499a0c993c0ec2374329fa9caeec34d804c9ce6c89cff596be555e6a4">HomeResourceType.material</a></div><div class="ttdeci">@ material</div></div>
 <div class="ttc" id="aSourceValueType_8cs_html_a35f4cafd6783c747f55b3b7ff42d7d27"><div class="ttname"><a href="SourceValueType_8cs.html#a35f4cafd6783c747f55b3b7ff42d7d27">SourceValueType</a></div><div class="ttdeci">SourceValueType</div><div class="ttdef"><b>Definition:</b> <a href="SourceValueType_8cs_source.html#l00001">SourceValueType.cs:2</a></div></div>
-<div class="ttc" id="aclassAbility_html"><div class="ttname"><a href="classAbility.html">Ability</a></div><div class="ttdef"><b>Definition:</b> <a href="ABILITY_8cs_source.html#l00324">ABILITY.cs:325</a></div></div>
+<div class="ttc" id="aclassAbility_html"><div class="ttname"><a href="classAbility.html">Ability</a></div><div class="ttdef"><b>Definition:</b> <a href="ABILITY_8cs_source.html#l00327">ABILITY.cs:328</a></div></div>
 <div class="ttc" id="aclassAct_html"><div class="ttname"><a href="classAct.html">Act</a></div><div class="ttdef"><b>Definition:</b> <a href="ACT_8cs_source.html#l00061">ACT.cs:62</a></div></div>
 <div class="ttc" id="aclassAct_html_a0756316fcd4405ff0d88cde345a290c1"><div class="ttname"><a href="classAct.html#a0756316fcd4405ff0d88cde345a290c1">Act.CostType</a></div><div class="ttdeci">CostType</div><div class="ttdef"><b>Definition:</b> <a href="ACT_8cs_source.html#l00063">ACT.cs:64</a></div></div>
 <div class="ttc" id="aclassCard_html"><div class="ttname"><a href="classCard.html">Card</a></div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l00010">Card.cs:11</a></div></div>
@@ -978,6 +978,8 @@ $(document).ready(function(){initNavTree('ElementContainer_8cs_source.html','');
 <div class="ttc" id="aclassFaction_html_a1b34df7d18b957867edae88d72282499"><div class="ttname"><a href="classFaction.html#a1b34df7d18b957867edae88d72282499">Faction.charaElements</a></div><div class="ttdeci">ElementContainerFaction charaElements</div><div class="ttdef"><b>Definition:</b> <a href="FACTION_8cs_source.html#l00146">FACTION.cs:146</a></div></div>
 <div class="ttc" id="aclassFeat_html"><div class="ttname"><a href="classFeat.html">Feat</a></div><div class="ttdef"><b>Definition:</b> <a href="FEAT_8cs_source.html#l00344">FEAT.cs:345</a></div></div>
 <div class="ttc" id="aclassFeat_html_a983fe1d6fb9e8dd5e01353d6ed5b075a"><div class="ttname"><a href="classFeat.html#a983fe1d6fb9e8dd5e01353d6ed5b075a">Feat.featRef</a></div><div class="ttdeci">static string[] featRef</div><div class="ttdef"><b>Definition:</b> <a href="FEAT_8cs_source.html#l00348">FEAT.cs:348</a></div></div>
+<div class="ttc" id="aclassMathEx_html"><div class="ttname"><a href="classMathEx.html">MathEx</a></div><div class="ttdef"><b>Definition:</b> <a href="MathEx_8cs_source.html#l00001">MathEx.cs:2</a></div></div>
+<div class="ttc" id="aclassMathEx_html_af7ce525e0762481f8ca0b15d17aba736"><div class="ttname"><a href="classMathEx.html#af7ce525e0762481f8ca0b15d17aba736">MathEx.ClampToInt</a></div><div class="ttdeci">static int ClampToInt(long a)</div><div class="ttdef"><b>Definition:</b> <a href="MathEx_8cs_source.html#l00025">MathEx.cs:25</a></div></div>
 <div class="ttc" id="aclassRand_html"><div class="ttname"><a href="classRand.html">Rand</a></div><div class="ttdef"><b>Definition:</b> <a href="Rand_8cs_source.html#l00003">Rand.cs:4</a></div></div>
 <div class="ttc" id="aclassRand_html_aedb43adb5963433dd4098a0d2514c599"><div class="ttname"><a href="classRand.html#aedb43adb5963433dd4098a0d2514c599">Rand.SetSeed</a></div><div class="ttdeci">static void SetSeed(int a=-1)</div><div class="ttdef"><b>Definition:</b> <a href="Rand_8cs_source.html#l00044">Rand.cs:44</a></div></div>
 <div class="ttc" id="aclassSourceElement_1_1Row_html"><div class="ttname"><a href="classSourceElement_1_1Row.html">SourceElement.Row</a></div><div class="ttdef"><b>Definition:</b> <a href="SourceElement_8cs_source.html#l00010">SourceElement.cs:11</a></div></div>

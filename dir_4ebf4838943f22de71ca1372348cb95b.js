@@ -1980,6 +1980,7 @@ var dir_4ebf4838943f22de71ca1372348cb95b =
     [ "TraitTrapMine.cs", "TraitTrapMine_8cs.html", "TraitTrapMine_8cs" ],
     [ "TraitTrapSister.cs", "TraitTrapSister_8cs.html", "TraitTrapSister_8cs" ],
     [ "TraitTravel.cs", "TraitTravel_8cs.html", "TraitTravel_8cs" ],
+    [ "TraitTreeCherry.cs", "TraitTreeCherry_8cs.html", "TraitTreeCherry_8cs" ],
     [ "TraitTreeEther.cs", "TraitTreeEther_8cs.html", "TraitTreeEther_8cs" ],
     [ "TraitTrolley.cs", "TraitTrolley_8cs.html", "TraitTrolley_8cs" ],
     [ "TraitTrolleyBig.cs", "TraitTrolleyBig_8cs.html", "TraitTrolleyBig_8cs" ],

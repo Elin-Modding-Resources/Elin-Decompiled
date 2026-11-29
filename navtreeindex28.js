@@ -1,5 +1,8 @@
 var NAVTREEINDEX28 =
 {
+"classAI__Massage.html":[1,0,105],
+"classAI__Massage.html#a2e3c640874ac8c2e3ac048eba4361ddd":[1,0,105,3],
+"classAI__Massage.html#a3f94ce998042516adb64b7d3eff3a28a":[1,0,105,5],
 "classAI__Massage.html#a5c36a06e3525ec420e2a45953cf3a453":[1,0,105,2],
 "classAI__Massage.html#a7962019b762b950106661f3f8a78c3f3":[1,0,105,0],
 "classAI__Massage.html#a9717c6415de8a2eb44200411849debf8":[1,0,105,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX28 =
 "classAM__Adv.html#a5131211b082ee5c9d3390f4994e77288":[1,0,145,58],
 "classAM__Adv.html#a5653dec7261002dfb19fbe25f4c31c37":[1,0,145,32],
 "classAM__Adv.html#a58f8b21c76ad81653c4d4696566fd45c":[1,0,145,48],
-"classAM__Adv.html#a645a8d932250628799888c5d955d6545":[1,0,145,4],
-"classAM__Adv.html#a6aa32451de919cb95fe74e3b312e79f1":[1,0,145,11],
-"classAM__Adv.html#a6c4035ccdfcb331e62f45c725b03f539":[1,0,145,16],
-"classAM__Adv.html#a78cd298219e3d2d51215c440bea5bad4":[1,0,145,60]
+"classAM__Adv.html#a645a8d932250628799888c5d955d6545":[1,0,145,4]
 };

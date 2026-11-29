@@ -76,6 +76,7 @@ var classCoreDebug =
     [ "GetDebugContainer", "classCoreDebug.html#a2d0e4367bbb390cf7d2692f70ee93b00", null ],
     [ "GetOrCreateDebugContainer", "classCoreDebug.html#ac962b1f2588b6a16793b8b44182044d2", null ],
     [ "GodMode", "classCoreDebug.html#a75c2a28ccc2a9994753e06a5b331ec0d", null ],
+    [ "HelpMeImStuck", "classCoreDebug.html#a0ff705e409c0188a2e8593a060401bf7", null ],
     [ "Init", "classCoreDebug.html#a0b8be10ec4de5a0b29350b0d451d495f", null ],
     [ "InitDebugCommands", "classCoreDebug.html#a7583c0a633820738845b2a24b29008af", null ],
     [ "LastWish", "classCoreDebug.html#ad89ff243ff5fae22bf5c7ca34bab011b", null ],

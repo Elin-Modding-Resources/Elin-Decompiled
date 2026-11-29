@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.363.1 Nightly</span>
+   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.364 Nightly</span>
    </div>
   </td>
  </tr>
@@ -119,8 +119,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a410f2d069e8973571a4916ec0e39a8d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa4cbb1ad2ee053541ee98f36e6b4fdc8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConDeathSentense.html#aa4cbb1ad2ee053541ee98f36e6b4fdc8">SetChara</a> (<a class="el" href="classChara.html">Chara</a> c)</td></tr>
 <tr class="separator:aa4cbb1ad2ee053541ee98f36e6b4fdc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a256fffe4abe9db1d6ba418ddd77f6ae0"><td class="memItemLeft" align="right" valign="top">override void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConDeathSentense.html#a256fffe4abe9db1d6ba418ddd77f6ae0">OnRemoved</a> ()</td></tr>
-<tr class="separator:a256fffe4abe9db1d6ba418ddd77f6ae0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a816035a75f009ee1f8d02a1392cd85ed"><td class="memItemLeft" align="right" valign="top">override void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConDeathSentense.html#a816035a75f009ee1f8d02a1392cd85ed">OnStart</a> ()</td></tr>
+<tr class="separator:a816035a75f009ee1f8d02a1392cd85ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classBaseDebuff"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classBaseDebuff')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classBaseDebuff.html">BaseDebuff</a></td></tr>
 <tr class="memitem:a8e8592420ddc6293ef175e8c36580e52 inherit pub_methods_classBaseDebuff"><td class="memItemLeft" align="right" valign="top">override bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classBaseDebuff.html#a8e8592420ddc6293ef175e8c36580e52">ShouldOverride</a> (<a class="el" href="classCondition.html">Condition</a> c)</td></tr>
 <tr class="separator:a8e8592420ddc6293ef175e8c36580e52 inherit pub_methods_classBaseDebuff"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -452,8 +452,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock">
 <p class="definition">Definition at line <a class="el" href="ConDeathSentense_8cs_source.html#l00003">3</a> of file <a class="el" href="ConDeathSentense_8cs_source.html">ConDeathSentense.cs</a>.</p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a256fffe4abe9db1d6ba418ddd77f6ae0" name="a256fffe4abe9db1d6ba418ddd77f6ae0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a256fffe4abe9db1d6ba418ddd77f6ae0">&#9670;&#160;</a></span>OnRemoved()</h2>
+<a id="a816035a75f009ee1f8d02a1392cd85ed" name="a816035a75f009ee1f8d02a1392cd85ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a816035a75f009ee1f8d02a1392cd85ed">&#9670;&#160;</a></span>OnStart()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -462,7 +462,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">override void ConDeathSentense.OnRemoved </td>
+          <td class="memname">override void ConDeathSentense.OnStart </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -475,13 +475,24 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented from <a class="el" href="classBaseCondition.html#ab0dc2314a6e33d4561841e5a1f65c90e">BaseCondition</a>.</p>
+<p>Reimplemented from <a class="el" href="classBaseCondition.html#a5b906e1dde65d20a17f961c9fe57ba03">BaseCondition</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="ConDeathSentense_8cs_source.html#l00056">56</a> of file <a class="el" href="ConDeathSentense_8cs_source.html">ConDeathSentense.cs</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   57</span>    {</div>
-<div class="line"><span class="lineno">   58</span>        base.OnRemoved();</div>
-<div class="line"><span class="lineno">   59</span>    }</div>
+<div class="line"><span class="lineno">   58</span>        base.OnStart();</div>
+<div class="line"><span class="lineno">   59</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classBaseCondition.html#ae90044ea473ebbe7db39a525f51867cc">owner</a>.<a class="code hl_property" href="classChara.html#a4312c7c0a71d9e4709fdfa8b163ebda1">IsPCParty</a>)</div>
+<div class="line"><span class="lineno">   60</span>        {</div>
+<div class="line"><span class="lineno">   61</span>            <a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#aaf17e3ff62e9e834064c5d4b782a84cb">player</a>.<a class="code hl_function" href="classPlayer.html#ae27cb1a3eb8a9d534b41069e17ecd023">TryAbortAutoCombat</a>();</div>
+<div class="line"><span class="lineno">   62</span>        }</div>
+<div class="line"><span class="lineno">   63</span>    }</div>
+<div class="ttc" id="aclassBaseCondition_html_ae90044ea473ebbe7db39a525f51867cc"><div class="ttname"><a href="classBaseCondition.html#ae90044ea473ebbe7db39a525f51867cc">BaseCondition.owner</a></div><div class="ttdeci">Chara owner</div><div class="ttdef"><b>Definition:</b> <a href="BaseCondition_8cs_source.html#l00016">BaseCondition.cs:16</a></div></div>
+<div class="ttc" id="aclassChara_html_a4312c7c0a71d9e4709fdfa8b163ebda1"><div class="ttname"><a href="classChara.html#a4312c7c0a71d9e4709fdfa8b163ebda1">Chara.IsPCParty</a></div><div class="ttdeci">override bool IsPCParty</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l00634">Chara.cs:635</a></div></div>
+<div class="ttc" id="aclassEClass_html"><div class="ttname"><a href="classEClass.html">EClass</a></div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00005">EClass.cs:6</a></div></div>
+<div class="ttc" id="aclassEClass_html_aaf17e3ff62e9e834064c5d4b782a84cb"><div class="ttname"><a href="classEClass.html#aaf17e3ff62e9e834064c5d4b782a84cb">EClass.player</a></div><div class="ttdeci">static Player player</div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00013">EClass.cs:13</a></div></div>
+<div class="ttc" id="aclassPlayer_html_ae27cb1a3eb8a9d534b41069e17ecd023"><div class="ttname"><a href="classPlayer.html#ae27cb1a3eb8a9d534b41069e17ecd023">Player.TryAbortAutoCombat</a></div><div class="ttdeci">bool TryAbortAutoCombat(bool immediate=true)</div><div class="ttdef"><b>Definition:</b> <a href="Player_8cs_source.html#l02539">Player.cs:2539</a></div></div>
 </div><!-- fragment -->
+<p class="reference">References <a class="el" href="Chara_8cs_source.html#l00635">Chara.IsPCParty</a>, <a class="el" href="BaseCondition_8cs_source.html#l00016">BaseCondition.owner</a>, <a class="el" href="EClass_8cs_source.html#l00013">EClass.player</a>, and <a class="el" href="Player_8cs_source.html#l02539">Player.TryAbortAutoCombat()</a>.</p>
+
 </div>
 </div>
 <a id="aa4cbb1ad2ee053541ee98f36e6b4fdc8" name="aa4cbb1ad2ee053541ee98f36e6b4fdc8"></a>
@@ -572,23 +583,21 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">   35</span>        }</div>
 <div class="line"><span class="lineno">   36</span>    }</div>
 <div class="ttc" id="aAttackSource_8cs_html_a94a286604244a15021d28571897475a4"><div class="ttname"><a href="AttackSource_8cs.html#a94a286604244a15021d28571897475a4">AttackSource</a></div><div class="ttdeci">AttackSource</div><div class="ttdef"><b>Definition:</b> <a href="AttackSource_8cs_source.html#l00001">AttackSource.cs:2</a></div></div>
-<div class="ttc" id="aclassBaseCondition_html_aba9c7904f2e608799748dbb7947d48ea"><div class="ttname"><a href="classBaseCondition.html#aba9c7904f2e608799748dbb7947d48ea">BaseCondition.Mod</a></div><div class="ttdeci">void Mod(int a, bool force=false)</div><div class="ttdef"><b>Definition:</b> <a href="BaseCondition_8cs_source.html#l00455">BaseCondition.cs:455</a></div></div>
-<div class="ttc" id="aclassBaseCondition_html_ae90044ea473ebbe7db39a525f51867cc"><div class="ttname"><a href="classBaseCondition.html#ae90044ea473ebbe7db39a525f51867cc">BaseCondition.owner</a></div><div class="ttdeci">Chara owner</div><div class="ttdef"><b>Definition:</b> <a href="BaseCondition_8cs_source.html#l00016">BaseCondition.cs:16</a></div></div>
+<div class="ttc" id="aclassBaseCondition_html_aba9c7904f2e608799748dbb7947d48ea"><div class="ttname"><a href="classBaseCondition.html#aba9c7904f2e608799748dbb7947d48ea">BaseCondition.Mod</a></div><div class="ttdeci">void Mod(int a, bool force=false)</div><div class="ttdef"><b>Definition:</b> <a href="BaseCondition_8cs_source.html#l00451">BaseCondition.cs:451</a></div></div>
 <div class="ttc" id="aclassCard_html_a96fd379c6aa7c40ad8ace5682f0718f6"><div class="ttname"><a href="classCard.html#a96fd379c6aa7c40ad8ace5682f0718f6">Card.IsPowerful</a></div><div class="ttdeci">bool IsPowerful</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l02157">Card.cs:2158</a></div></div>
 <div class="ttc" id="aclassCard_html_aa300fa6820d441356548a0def458aea0"><div class="ttname"><a href="classCard.html#aa300fa6820d441356548a0def458aea0">Card.DamageHP</a></div><div class="ttdeci">void DamageHP(long dmg, AttackSource attackSource=AttackSource.None, Card origin=null)</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l04292">Card.cs:4292</a></div></div>
 <div class="ttc" id="aclassCard_html_afb333b988381db70039fd711fe25e035"><div class="ttname"><a href="classCard.html#afb333b988381db70039fd711fe25e035">Card.Say</a></div><div class="ttdeci">void Say(string lang, string ref1=null, string ref2=null)</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l07345">Card.cs:7345</a></div></div>
 <div class="ttc" id="aclassChara_html_a1302b8a7d86d3b8f62d46272264a4eb6"><div class="ttname"><a href="classChara.html#a1302b8a7d86d3b8f62d46272264a4eb6">Chara.IsAliveInCurrentZone</a></div><div class="ttdeci">override bool IsAliveInCurrentZone</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l00568">Chara.cs:569</a></div></div>
-<div class="ttc" id="aclassChara_html_a55dfb9ac67f1a3d3764ee6959da3e277"><div class="ttname"><a href="classChara.html#a55dfb9ac67f1a3d3764ee6959da3e277">Chara.HasCondition</a></div><div class="ttdeci">bool HasCondition(string alias)</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l10149">Chara.cs:10149</a></div></div>
-<div class="ttc" id="aclassChara_html_a85a6d23f34eb954e7e53dd72c353c59a"><div class="ttname"><a href="classChara.html#a85a6d23f34eb954e7e53dd72c353c59a">Chara.Die</a></div><div class="ttdeci">override void Die(Element e=null, Card origin=null, AttackSource attackSource=AttackSource.None, Chara originalTarget=null)</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l05721">Chara.cs:5721</a></div></div>
+<div class="ttc" id="aclassChara_html_a55dfb9ac67f1a3d3764ee6959da3e277"><div class="ttname"><a href="classChara.html#a55dfb9ac67f1a3d3764ee6959da3e277">Chara.HasCondition</a></div><div class="ttdeci">bool HasCondition(string alias)</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l10153">Chara.cs:10153</a></div></div>
+<div class="ttc" id="aclassChara_html_a85a6d23f34eb954e7e53dd72c353c59a"><div class="ttname"><a href="classChara.html#a85a6d23f34eb954e7e53dd72c353c59a">Chara.Die</a></div><div class="ttdeci">override void Die(Element e=null, Card origin=null, AttackSource attackSource=AttackSource.None, Chara originalTarget=null)</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l05725">Chara.cs:5725</a></div></div>
 <div class="ttc" id="aclassChara_html_a8a4be3d17b1563a969c61ae6a6cb9b2c"><div class="ttname"><a href="classChara.html#a8a4be3d17b1563a969c61ae6a6cb9b2c">Chara.MaxHP</a></div><div class="ttdeci">override int MaxHP</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l00728">Chara.cs:728</a></div></div>
 <div class="ttc" id="aclassConDeathSentense_html_a410f2d069e8973571a4916ec0e39a8d6"><div class="ttname"><a href="classConDeathSentense.html#a410f2d069e8973571a4916ec0e39a8d6">ConDeathSentense.TryRemove</a></div><div class="ttdeci">bool TryRemove()</div><div class="ttdef"><b>Definition:</b> <a href="ConDeathSentense_8cs_source.html#l00038">ConDeathSentense.cs:38</a></div></div>
 <div class="ttc" id="aclassConDeathSentense_html_ad29bb6aac81a7b47e342fce29eefaec5"><div class="ttname"><a href="classConDeathSentense.html#ad29bb6aac81a7b47e342fce29eefaec5">ConDeathSentense.euthanasia</a></div><div class="ttdeci">bool euthanasia</div><div class="ttdef"><b>Definition:</b> <a href="ConDeathSentense_8cs_source.html#l00009">ConDeathSentense.cs:9</a></div></div>
 <div class="ttc" id="aclassConRebirth_html"><div class="ttname"><a href="classConRebirth.html">ConRebirth</a></div><div class="ttdef"><b>Definition:</b> <a href="ConRebirth_8cs_source.html#l00001">ConRebirth.cs:2</a></div></div>
 <div class="ttc" id="aclassCoreDebug_html_a82b820078e1cf1bb70a502e39aa73bd3"><div class="ttname"><a href="classCoreDebug.html#a82b820078e1cf1bb70a502e39aa73bd3">CoreDebug.enable</a></div><div class="ttdeci">bool enable</div><div class="ttdef"><b>Definition:</b> <a href="CoreDebug_8cs_source.html#l00302">CoreDebug.cs:302</a></div></div>
-<div class="ttc" id="aclassEClass_html"><div class="ttname"><a href="classEClass.html">EClass</a></div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00005">EClass.cs:6</a></div></div>
 <div class="ttc" id="aclassEClass_html_af0467a0392813c1e8e5215fde409da07"><div class="ttname"><a href="classEClass.html#af0467a0392813c1e8e5215fde409da07">EClass.debug</a></div><div class="ttdeci">static CoreDebug debug</div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00049">EClass.cs:49</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Card_8cs_source.html#l04292">Card.DamageHP()</a>, <a class="el" href="EClass_8cs_source.html#l00049">EClass.debug</a>, <a class="el" href="Chara_8cs_source.html#l05721">Chara.Die()</a>, <a class="el" href="CoreDebug_8cs_source.html#l00302">CoreDebug.enable</a>, <a class="el" href="ConDeathSentense_8cs_source.html#l00009">euthanasia</a>, <a class="el" href="Chara_8cs_source.html#l10149">Chara.HasCondition()</a>, <a class="el" href="Chara_8cs_source.html#l00569">Chara.IsAliveInCurrentZone</a>, <a class="el" href="Card_8cs_source.html#l02158">Card.IsPowerful</a>, <a class="el" href="Chara_8cs_source.html#l00728">Chara.MaxHP</a>, <a class="el" href="BaseCondition_8cs_source.html#l00455">BaseCondition.Mod()</a>, <a class="el" href="BaseCondition_8cs_source.html#l00016">BaseCondition.owner</a>, <a class="el" href="Card_8cs_source.html#l07345">Card.Say()</a>, and <a class="el" href="ConDeathSentense_8cs_source.html#l00038">TryRemove()</a>.</p>
+<p class="reference">References <a class="el" href="Card_8cs_source.html#l04292">Card.DamageHP()</a>, <a class="el" href="EClass_8cs_source.html#l00049">EClass.debug</a>, <a class="el" href="Chara_8cs_source.html#l05725">Chara.Die()</a>, <a class="el" href="CoreDebug_8cs_source.html#l00302">CoreDebug.enable</a>, <a class="el" href="ConDeathSentense_8cs_source.html#l00009">euthanasia</a>, <a class="el" href="Chara_8cs_source.html#l10153">Chara.HasCondition()</a>, <a class="el" href="Chara_8cs_source.html#l00569">Chara.IsAliveInCurrentZone</a>, <a class="el" href="Card_8cs_source.html#l02158">Card.IsPowerful</a>, <a class="el" href="Chara_8cs_source.html#l00728">Chara.MaxHP</a>, <a class="el" href="BaseCondition_8cs_source.html#l00451">BaseCondition.Mod()</a>, <a class="el" href="BaseCondition_8cs_source.html#l00016">BaseCondition.owner</a>, <a class="el" href="Card_8cs_source.html#l07345">Card.Say()</a>, and <a class="el" href="ConDeathSentense_8cs_source.html#l00038">TryRemove()</a>.</p>
 
 </div>
 </div>

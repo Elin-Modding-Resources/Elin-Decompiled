@@ -1,5 +1,12 @@
 var NAVTREEINDEX51 =
 {
+"classCodexCreature.html#a58063c13c4320af8195fa35419d55d01":[1,0,310,5],
+"classCodexCreature.html#a704ac7b03e97fa4803a7e6db7bc62b5b":[1,0,310,9],
+"classCodexCreature.html#a7c4ffca759757b23c56ba8680a5f8d27":[1,0,310,10],
+"classCodexCreature.html#a81ac7ba6c24ffae71af742eb5f6d22d0":[1,0,310,3],
+"classCodexCreature.html#a8f278f37a2e35c847d54cf3a925a29fd":[1,0,310,0],
+"classCodexCreature.html#a909253583d6c402986b699a819754fb1":[1,0,310,6],
+"classCodexCreature.html#a950a88f7881ea6b652df6611beb20898":[1,0,310,7],
 "classCodexCreature.html#a9654bae57b5adc8d81055aebf817c48a":[1,0,310,2],
 "classCodexCreature.html#aa104f63d75aba89cabacbfa5d5296a2d":[1,0,310,1],
 "classCodexCreature.html#ac6b694c12306573a3537e09971e9e061":[1,0,310,11],
@@ -201,11 +208,11 @@ var NAVTREEINDEX51 =
 "classConDark.html#a50a30462420f4894783ebaadd2d1c9bb":[1,0,334,0],
 "classConDark.html#af950f4b785b7d1f0fd7ae9efd6546f3d":[1,0,334,2],
 "classConDeathSentense.html":[1,0,335],
-"classConDeathSentense.html#a256fffe4abe9db1d6ba418ddd77f6ae0":[1,0,335,0],
 "classConDeathSentense.html#a312c709b8b763a189631df627c9d75f6":[1,0,335,5],
 "classConDeathSentense.html#a410f2d069e8973571a4916ec0e39a8d6":[1,0,335,3],
 "classConDeathSentense.html#a43aab9b03d820744108fc9d28c720f62":[1,0,335,2],
 "classConDeathSentense.html#a470143d94270adac608a17849c5cae68":[1,0,335,6],
+"classConDeathSentense.html#a816035a75f009ee1f8d02a1392cd85ed":[1,0,335,0],
 "classConDeathSentense.html#aa4cbb1ad2ee053541ee98f36e6b4fdc8":[1,0,335,1],
 "classConDeathSentense.html#ad29bb6aac81a7b47e342fce29eefaec5":[1,0,335,4],
 "classConDim.html":[1,0,336],
@@ -242,12 +249,5 @@ var NAVTREEINDEX51 =
 "classConFaint.html#ad53e4873652814051e91b7e246c506b8":[1,0,347,2],
 "classConFaint.html#ae47670ce05a674f1bf38e90f91f29332":[1,0,347,3],
 "classConFaint.html#aecd51ad518af16f3d9464e0f411e9f89":[1,0,347,1],
-"classConFaint.html#aef568ab75891909a590d9e28b16dfbba":[1,0,347,0],
-"classConFaint.html#af1b0ffdfabf49bb3a522d815b9dd5a94":[1,0,347,4],
-"classConFear.html":[1,0,348],
-"classConFear.html#a633b53ed6271f550bff1c2b21bef1b15":[1,0,348,0],
-"classConFear.html#a6e1a1e99fb7c622d7c314f33da528fcc":[1,0,348,4],
-"classConFear.html#aa2d1745c891c7df6ea751b96157307cd":[1,0,348,2],
-"classConFear.html#ada8a00942fd4cb0054a6891fce9f3305":[1,0,348,1],
-"classConFear.html#af25cbf9169e418b43aa0454bf362cce1":[1,0,348,3]
+"classConFaint.html#aef568ab75891909a590d9e28b16dfbba":[1,0,347,0]
 };

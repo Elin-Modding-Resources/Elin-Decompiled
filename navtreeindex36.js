@@ -1,5 +1,8 @@
 var NAVTREEINDEX36 =
 {
+"classB83_1_1Win32_1_1Window.html#af5b696a93148d4e20d8748ee5b041c07":[0,4,3,0,6,5],
+"classB83_1_1Win32_1_1Window.html#af5b696a93148d4e20d8748ee5b041c07":[1,0,3,0,6,5],
+"classBLOCK.html":[1,0,243],
 "classBLOCK.html#a23de3ab68e86d6c6057c7f8384ab47f2":[1,0,243,4],
 "classBLOCK.html#a794af3f013ea2ec4583a24a7611d493f":[1,0,243,3],
 "classBLOCK.html#a7eb9b99c78875ebc57f32df10a2f7fce":[1,0,243,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX36 =
 "classBaseGameScreen.html#a713947cd2bbb40197db05c484c0e00d6":[1,0,220,15],
 "classBaseGameScreen.html#a71c578a57a6ecaf86b5a1b6218fc0d9c":[1,0,220,96],
 "classBaseGameScreen.html#a7277355b6ade729c8a7ae4acf9fa90c7":[1,0,220,80],
-"classBaseGameScreen.html#a732a2f6d829f4511fa5a769cdc26aee0":[1,0,220,66],
-"classBaseGameScreen.html#a737d22dbf739d099a5fc1218758c007e":[1,0,220,85],
-"classBaseGameScreen.html#a74ff8ee7c8ddbaf352152b301f2aec2b":[1,0,220,84],
-"classBaseGameScreen.html#a792d6455be3643c458b4eeae0258d3fc":[1,0,220,99]
+"classBaseGameScreen.html#a732a2f6d829f4511fa5a769cdc26aee0":[1,0,220,66]
 };

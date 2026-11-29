@@ -1,5 +1,7 @@
 var classCellEffect =
 [
+    [ "OnDeserialized", "classCellEffect.html#afead609ec1347cb0b03a570ca949d364", null ],
+    [ "_owner", "classCellEffect.html#ac663d9225877a571ad5c80989ce8e338", null ],
     [ "_source", "classCellEffect.html#a6d3997c8520c4cec26399c907dfc9674", null ],
     [ "ints", "classCellEffect.html#aa7231936deada21aeaeef3a4d0d891ff", null ],
     [ "strs", "classCellEffect.html#a611b9cc2d44714b5d7625955dced5553", null ],
@@ -9,6 +11,7 @@ var classCellEffect =
     [ "id", "classCellEffect.html#af3e3f841db87b35a1f25c3d9363445e2", null ],
     [ "idEffect", "classCellEffect.html#a89d5d0b65b022567fcdd9b1bfb56ed6f", null ],
     [ "idEle", "classCellEffect.html#ae2736067c94ef04de849d726d3e7a850", null ],
+    [ "idOwner", "classCellEffect.html#aede8f6e304c5b9b9bfe746421a379355", null ],
     [ "isBlessed", "classCellEffect.html#afb85c18c5d523f2df3b9072ec0ac0c6f", null ],
     [ "isCursed", "classCellEffect.html#ad19b6b681fbae404ae47ee37ceeb26b7", null ],
     [ "IsFire", "classCellEffect.html#abfa2b26bd734c2cc907d30998e335315", null ],
@@ -16,6 +19,7 @@ var classCellEffect =
     [ "IsLiquid", "classCellEffect.html#ac13f25095b06cced2990699fc3d37414", null ],
     [ "LiquidAmount", "classCellEffect.html#a57f1a43f5b3bb379abb6ffd0499b45d9", null ],
     [ "n1", "classCellEffect.html#a54e1a4d337ce20b591256682d5f864cf", null ],
+    [ "Owner", "classCellEffect.html#a64fde0dc4d65ae657490706b7a9d78ce", null ],
     [ "power", "classCellEffect.html#a40c4b8174b7cbc1521f997ce42b20187", null ],
     [ "refVal", "classCellEffect.html#aebed4bbf159e5f54f4b17d54d359a570", null ],
     [ "source", "classCellEffect.html#adae07f5cb0533fcf5607b1c22b7cb720", null ],

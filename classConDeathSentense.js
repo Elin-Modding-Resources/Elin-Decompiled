@@ -1,6 +1,6 @@
 var classConDeathSentense =
 [
-    [ "OnRemoved", "classConDeathSentense.html#a256fffe4abe9db1d6ba418ddd77f6ae0", null ],
+    [ "OnStart", "classConDeathSentense.html#a816035a75f009ee1f8d02a1392cd85ed", null ],
     [ "SetChara", "classConDeathSentense.html#aa4cbb1ad2ee053541ee98f36e6b4fdc8", null ],
     [ "Tick", "classConDeathSentense.html#a43aab9b03d820744108fc9d28c720f62", null ],
     [ "TryRemove", "classConDeathSentense.html#a410f2d069e8973571a4916ec0e39a8d6", null ],

@@ -1,5 +1,13 @@
 var NAVTREEINDEX71 =
 {
+"classGalleryFlattenAndRename.html#a6beb93e3492cffa0e4d3cf0f65b9f19b":[1,0,604,8],
+"classGalleryFlattenAndRename.html#a98fd7d6754d7450b963162c7cf3e39b5":[1,0,604,9],
+"classGalleryFlattenAndRename.html#aa6feb7bf3529c03097b1f277e0047cb9":[1,0,604,5],
+"classGalleryFlattenAndRename.html#aa7bcb0efcc09c3bbfbe19bef3d7703e2":[1,0,604,2],
+"classGalleryFlattenAndRename.html#ab580a8318730e9d05edad29aaad2b6c8":[1,0,604,6],
+"classGalleryFlattenAndRename.html#abf2d0b7e3a76c001aab315ddb806830c":[1,0,604,0],
+"classGalleryFlattenAndRename.html#ac48851e922d04b1371940ebcf20cfed2":[1,0,604,1],
+"classGalleryFlattenAndRename.html#ae3fe1946f29019ca49c154a031beb732":[1,0,604,3],
 "classGame.html":[1,0,605],
 "classGame.html#a02a28f0a82ac4c610a072faadca62556":[1,0,605,15],
 "classGame.html#a04c738690a3d2f0105f00fcaa52f1f27":[1,0,605,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX71 =
 "classGameScreenElona.html#aba0125cfc7824f989400bdf0bc62d7b5":[1,0,616,4],
 "classGameScreenElona.html#aead7fe8000698fddac7904765dcc874b":[1,0,616,1],
 "classGameScreenElona.html#af030d2e6165bccd32325dbc7d32d65b3":[1,0,616,10],
-"classGameScreenNoMap.html":[1,0,617],
-"classGameScreenNoMap.html#aae5fc6597cc05895ac584580b7f4d9ea":[1,0,617,0],
-"classGameSerializationBinder.html":[1,0,618],
-"classGameSerializationBinder.html#a36917781927c2601774a580d7f7fe82d":[1,0,618,0],
-"classGameSerializationBinder.html#a40986e40aa5235b1a918ded11e92cc9a":[1,0,618,1],
-"classGameSetting.html":[1,0,619],
-"classGameSetting.html#a02eff0a48b11e983f71eb91a52bb0a78":[1,0,619,34],
-"classGameSetting.html#a203996622993c5e8ee52e7dfe564a379":[1,0,619,22],
-"classGameSetting.html#a203d5edf6c4908c33d21eea1a4d90d67":[1,0,619,27]
+"classGameScreenNoMap.html":[1,0,617]
 };

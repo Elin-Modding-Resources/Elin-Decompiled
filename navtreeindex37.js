@@ -1,5 +1,8 @@
 var NAVTREEINDEX37 =
 {
+"classBaseGameScreen.html#a737d22dbf739d099a5fc1218758c007e":[1,0,220,85],
+"classBaseGameScreen.html#a74ff8ee7c8ddbaf352152b301f2aec2b":[1,0,220,84],
+"classBaseGameScreen.html#a792d6455be3643c458b4eeae0258d3fc":[1,0,220,99],
 "classBaseGameScreen.html#a7967fb8ac280efc7698dc0ac55496b83":[1,0,220,43],
 "classBaseGameScreen.html#a79b184c493b01f482ac7f076e5c1fc82":[1,0,220,111],
 "classBaseGameScreen.html#a7a1301b704634afc8477080ba8305b04":[1,0,220,10],
@@ -246,8 +249,5 @@ var NAVTREEINDEX37 =
 "classBaseModPackage.html#ab3003db72621a010f20f0c60ae4fc96a":[1,0,227,8],
 "classBaseModPackage.html#ab5c8be7739d21d0ed4c144fc43d2f23d":[1,0,227,24],
 "classBaseModPackage.html#abb95eb5472f6a9f829fbd6e2e663a681":[1,0,227,33],
-"classBaseModPackage.html#ac3c1d118478a980fdaacfc894a4aa0b9":[1,0,227,30],
-"classBaseModPackage.html#ac8db1161d65bde2ad9f23b20d6ba4976":[1,0,227,13],
-"classBaseModPackage.html#acc5486b8ef4f9ae6c9447c21946a1cb5":[1,0,227,15],
-"classBaseModPackage.html#ace70ef3c4e0f20052ecb40dbf34069bb":[1,0,227,43]
+"classBaseModPackage.html#ac3c1d118478a980fdaacfc894a4aa0b9":[1,0,227,30]
 };

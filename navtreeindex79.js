@@ -1,5 +1,13 @@
 var NAVTREEINDEX79 =
 {
+"classInvOwnerChangeRarity.html#aadc10cbf1ca43bee16dc89cd720e75bb":[1,0,782,0],
+"classInvOwnerChangeRarity.html#ac8824b4e3a5b57be6651e67f8740ba19":[1,0,782,4],
+"classInvOwnerChaosOffering.html":[1,0,783],
+"classInvOwnerChaosOffering.html#a1f4382d157224c2356eb4a385dec5264":[1,0,783,2],
+"classInvOwnerChaosOffering.html#a2b2762ef7166a7d3bcabf5e62a34eaa3":[1,0,783,3],
+"classInvOwnerChaosOffering.html#a3b3e3a85ca0315cf4d5f029e1712c841":[1,0,783,4],
+"classInvOwnerChaosOffering.html#a6887c4951282398bb4b65c4f8ae381da":[1,0,783,5],
+"classInvOwnerChaosOffering.html#a7a6fe88e205cf08000ad104571b0ea0e":[1,0,783,0],
 "classInvOwnerChaosOffering.html#a9c47d77d619e7f5b72cde61e538330b3":[1,0,783,6],
 "classInvOwnerChaosOffering.html#aea5ebf8a277cff1ae073186dee205550":[1,0,783,1],
 "classInvOwnerChoose.html":[1,0,784],
@@ -241,13 +249,5 @@ var NAVTREEINDEX79 =
 "classInvOwner_1_1Transaction.html#a5b03e99859db856c3051bb6c22ce3fd2":[1,0,777,4,18],
 "classInvOwner_1_1Transaction.html#a655b7399f737d4abdb6054d131f7899d":[1,0,777,4,19],
 "classInvOwner_1_1Transaction.html#a98a60c562e298491e981b826c56fc951":[1,0,777,4,5],
-"classInvOwner_1_1Transaction.html#a9ab3da1d38addd68c863483636207ce8":[1,0,777,4,4],
-"classInvOwner_1_1Transaction.html#aa30615ab0d72f3bb8b812dcc5ef7281c":[1,0,777,4,12],
-"classInvOwner_1_1Transaction.html#aa3a782e321d779e6cc4a85683dd4478b":[1,0,777,4,15],
-"classInvOwner_1_1Transaction.html#aa4f343da6e8d3126c096f6b041b82a9d":[1,0,777,4,14],
-"classInvOwner_1_1Transaction.html#ac2c8e58d33f6e8a55f85c730d43d3d0c":[1,0,777,4,6],
-"classInvOwner_1_1Transaction.html#acdd2c8f2a0b5e37badfc2e526a4eed89":[1,0,777,4,8],
-"classInvOwner_1_1Transaction.html#ad05f627b53e3427bf9263eb6a1b9f6b9":[1,0,777,4,10],
-"classInvOwner_1_1Transaction.html#ae83699d8be42e2b65634acda88613d96":[1,0,777,4,0],
-"classInvOwner_1_1Transaction.html#af6a4abac18ae4cd8c03875a027098250":[1,0,777,4,7]
+"classInvOwner_1_1Transaction.html#a9ab3da1d38addd68c863483636207ce8":[1,0,777,4,4]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX80 =
 {
+"classInvOwner_1_1Transaction.html#aa30615ab0d72f3bb8b812dcc5ef7281c":[1,0,777,4,12],
+"classInvOwner_1_1Transaction.html#aa3a782e321d779e6cc4a85683dd4478b":[1,0,777,4,15],
+"classInvOwner_1_1Transaction.html#aa4f343da6e8d3126c096f6b041b82a9d":[1,0,777,4,14],
+"classInvOwner_1_1Transaction.html#ac2c8e58d33f6e8a55f85c730d43d3d0c":[1,0,777,4,6],
+"classInvOwner_1_1Transaction.html#acdd2c8f2a0b5e37badfc2e526a4eed89":[1,0,777,4,8],
+"classInvOwner_1_1Transaction.html#ad05f627b53e3427bf9263eb6a1b9f6b9":[1,0,777,4,10],
+"classInvOwner_1_1Transaction.html#ae83699d8be42e2b65634acda88613d96":[1,0,777,4,0],
+"classInvOwner_1_1Transaction.html#af6a4abac18ae4cd8c03875a027098250":[1,0,777,4,7],
 "classItemCulture.html":[1,0,818],
 "classItemCulture.html#a11047667cdf1442e890443c853339ca8":[1,0,818,3],
 "classItemCulture.html#a24da0c0e5ca7c16e90e4a347c7cd0482":[1,0,818,5],
@@ -241,13 +249,5 @@ var NAVTREEINDEX80 =
 "classLangGeneral.html#aa4193c6d3928c7ce5ca15b57e5dca5cc":[1,0,846,3],
 "classLangGeneral_1_1Row.html":[1,0,846,0],
 "classLangGeneral_1_1Row.html#a6d3cd38f27556ce0dacd6130f9c7ce7a":[1,0,846,0,0],
-"classLangGeneral_1_1Row.html#aa0b98dcf071999aabf8b76ca44509ac1":[1,0,846,0,2],
-"classLangGeneral_1_1Row.html#acc848d4cdf6110544b80fb6b01a8ee96":[1,0,846,0,1],
-"classLangList.html":[1,0,847],
-"classLangList.html#a15192c27ae9a2193a586bfad8be50c57":[1,0,847,9],
-"classLangList.html#a202693b54d53506cb99c9b0d3c25c280":[1,0,847,4],
-"classLangList.html#a28a98edb0d9d38963dad6cb62ef8d9ff":[1,0,847,1],
-"classLangList.html#a35a3dae99f44523516dc705e32c99fc2":[1,0,847,3],
-"classLangList.html#a692888051cb379663e74133ce48b76b1":[1,0,847,8],
-"classLangList.html#a6fe9f10bcc6aaa61146c1e0353d5682b":[1,0,847,5]
+"classLangGeneral_1_1Row.html#aa0b98dcf071999aabf8b76ca44509ac1":[1,0,846,0,2]
 };

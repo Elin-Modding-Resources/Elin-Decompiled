@@ -1,5 +1,13 @@
 var NAVTREEINDEX96 =
 {
+"classPlayer_1_1Flags.html#acc7b8ca489691a8526d34707525cd9ef":[1,0,1043,0,44],
+"classPlayer_1_1Flags.html#acf3dc4c31ea9de11013410ead128b0c8":[1,0,1043,0,27],
+"classPlayer_1_1Flags.html#ad163f0cd9201311ea13e88672cfebacd":[1,0,1043,0,11],
+"classPlayer_1_1Flags.html#ad562e8c3ff18d18ade5b1f883ca704d3":[1,0,1043,0,30],
+"classPlayer_1_1Flags.html#aded06c5f4f0388591401b14a1fb1e4a6":[1,0,1043,0,29],
+"classPlayer_1_1Flags.html#ae2b0b1959e0e87d8279a45536c31ee74":[1,0,1043,0,26],
+"classPlayer_1_1Flags.html#ae4bfabe331ca0829b8f5a1b091697c99":[1,0,1043,0,23],
+"classPlayer_1_1Flags.html#ae528e64957ae5b285b7ae15b043e322e":[1,0,1043,0,59],
 "classPlayer_1_1Flags.html#ae90e608b09597b709bc72706172c887c":[1,0,1043,0,46],
 "classPlayer_1_1Flags.html#aefeb6e9d52e378c8a49a0d5fefe6f7f3":[1,0,1043,0,43],
 "classPlayer_1_1Flags.html#af478a3f834f95c71c3e79d0f2f03225d":[1,0,1043,0,50],
@@ -241,13 +249,5 @@ var NAVTREEINDEX96 =
 "classPointTarget.html#a5c716fdd1b39a4e6675fbf6747f2388c":[1,0,1048,2],
 "classPointTarget.html#a5d42bde567c99bc6e9fa4d3baec046ac":[1,0,1048,5],
 "classPointTarget.html#a64c09f621c3a58a52cc3b6d6b7387ad5":[1,0,1048,8],
-"classPointTarget.html#a67d87a195940dc5bda448c6af397dba0":[1,0,1048,10],
-"classPointTarget.html#a6b5fbaed00b249d00a5080383157b441":[1,0,1048,1],
-"classPointTarget.html#a707b924c5bb05e5c3765d2900416f784":[1,0,1048,15],
-"classPointTarget.html#a77437e0c404be1e592e2943e83ff4f9c":[1,0,1048,6],
-"classPointTarget.html#a8e3f9431c0938d6d92565e1a9d7a7d3c":[1,0,1048,20],
-"classPointTarget.html#ab656a254066668829acd3e3f436aed91":[1,0,1048,13],
-"classPointTarget.html#ac46814161b98425b11dcce2f6473b63d":[1,0,1048,7],
-"classPointTarget.html#ae1ac0dc08e53bbb8e6227cb1305b916d":[1,0,1048,0],
-"classPointTarget.html#ae7124fcc36d21e8d881d1148cbe09d57":[1,0,1048,23]
+"classPointTarget.html#a67d87a195940dc5bda448c6af397dba0":[1,0,1048,10]
 };

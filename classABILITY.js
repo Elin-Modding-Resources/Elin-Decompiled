@@ -97,6 +97,7 @@ var classABILITY =
     [ "AI_TendAnimal", "classABILITY.html#a48936e8e4b10e56ccf6ee5e1e2c58177", null ],
     [ "breathe_", "classABILITY.html#a9de4d8f8574a673e43c419ed21075cc1", null ],
     [ "breathe_Acid", "classABILITY.html#a41d12db50d89515caa2655c92440638a", null ],
+    [ "breathe_Cat", "classABILITY.html#a74b074873ae99f7ef272a7ddfe8dac2d", null ],
     [ "breathe_Chaos", "classABILITY.html#affa3fa943efdadc3c3a65804f869e2f7", null ],
     [ "breathe_Cold", "classABILITY.html#adb223efed59d1869fd383358212fec62", null ],
     [ "breathe_Cut", "classABILITY.html#aaed984638cef5ccf4f2c66758a14d1c2", null ],
