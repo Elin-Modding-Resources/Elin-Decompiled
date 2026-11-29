@@ -33,7 +33,7 @@ public class ActPray : Act
 					if (member != c)
 					{
 						member.Say("pray2", member, member.faith.Name);
-						member.ModExp(306, 200);
+						member.ModExp(306, 200f);
 					}
 				}
 			}
@@ -47,7 +47,7 @@ public class ActPray : Act
 				{
 					EClass.player.prayed = true;
 				}
-				c.ModExp(306, 100);
+				c.ModExp(306, 100f);
 			}
 			return true;
 		}
@@ -91,7 +91,7 @@ public class ActPray : Act
 		{
 			if (member == c || (passive && c.Evalue(1655) >= 2))
 			{
-				member.ModExp(306, 200);
+				member.ModExp(306, 200f);
 			}
 		}
 		if (!passive)

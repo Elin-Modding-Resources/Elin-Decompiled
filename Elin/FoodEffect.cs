@@ -394,14 +394,14 @@ public class FoodEffect : EClass
 		bool flag = food.HasElement(709);
 		if ((food.IsDecayed || flag) && !c.HasElement(480))
 		{
-			c.ModExp(70, -300);
-			c.ModExp(71, -300);
-			c.ModExp(72, -200);
-			c.ModExp(73, -200);
-			c.ModExp(74, -200);
-			c.ModExp(75, 500);
-			c.ModExp(76, -200);
-			c.ModExp(77, -300);
+			c.ModExp(70, -300f);
+			c.ModExp(71, -300f);
+			c.ModExp(72, -200f);
+			c.ModExp(73, -200f);
+			c.ModExp(74, -200f);
+			c.ModExp(75, 500f);
+			c.ModExp(76, -200f);
+			c.ModExp(77, -300f);
 			return;
 		}
 		effP = effP * validFill / 10f;
@@ -453,8 +453,8 @@ public class FoodEffect : EClass
 			case "exp":
 			{
 				id = ((foodEffect.Length > 1) ? EClass.sources.elements.alias[foodEffect[1]].id : value.id);
-				int a = (int)(v * (float)((foodEffect.Length > 2) ? foodEffect[2].ToInt() : 4)) * 2 / 3;
-				c.ModExp(id, a);
+				int num3 = (int)(v * (float)((foodEffect.Length > 2) ? foodEffect[2].ToInt() : 4)) * 2 / 3;
+				c.ModExp(id, num3);
 				break;
 			}
 			case "pot":
@@ -513,9 +513,9 @@ public class FoodEffect : EClass
 			void AddPotential(int idEle)
 			{
 				int vTempPotential = c.elements.GetElement(idEle).vTempPotential;
-				int num3 = EClass.rndHalf((int)(v / 5f) + 1);
-				num3 = num3 * 100 / Mathf.Max(100, vTempPotential * 2 / 3);
-				c.elements.ModTempPotential(idEle, num3, 8);
+				int num4 = EClass.rndHalf((int)(v / 5f) + 1);
+				num4 = num4 * 100 / Mathf.Max(100, vTempPotential * 2 / 3);
+				c.elements.ModTempPotential(idEle, num4, 8);
 			}
 		}
 	}

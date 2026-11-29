@@ -2265,6 +2265,25 @@ public class CoreDebug : EScriptable
 	}
 
 	[ConsoleCommand("")]
+	public static string HelpMeImStuck()
+	{
+		if (EClass._zone.IsRegion)
+		{
+			return "Really?";
+		}
+		EClass.pc.Teleport(EClass._map.GetRandomSurface(centered: false, walkable: true, allowWater: true), silent: false, force: true);
+		if (!EClass.pc.HasCondition<ConDim>())
+		{
+			EClass.pc.AddCondition<ConDim>(100, force: true);
+		}
+		if (!EClass.pc.HasCondition<ConConfuse>())
+		{
+			EClass.pc.AddCondition<ConConfuse>(100, force: true);
+		}
+		return "Done.";
+	}
+
+	[ConsoleCommand("")]
 	public static string FlyMode()
 	{
 		if (!CheatEnabled())

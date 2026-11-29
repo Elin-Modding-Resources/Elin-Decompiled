@@ -57,6 +57,6 @@ public class AI_Pray : AIAct
 			c.PlaySound("pray");
 			c.PlayEffect("revive");
 		}
-		c.ModExp(306, 200);
+		c.ModExp(306, 200f);
 	}
 }

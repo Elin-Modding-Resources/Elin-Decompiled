@@ -192,7 +192,7 @@ public class ActThrow : ActBaseAttack
 				t.trait.OnThrowGround(c.Chara, Act.TP);
 			}
 			t.Die(null, null, AttackSource.Throw);
-			c.ModExp(108, 50);
+			c.ModExp(108, 50f);
 			break;
 		case ThrowType.Dice:
 			t.SetDir(EClass.rnd(6));
@@ -209,7 +209,7 @@ public class ActThrow : ActBaseAttack
 				}
 				Act.TC.Chara.AddCondition<ConWet>(50);
 				t.Die(null, null, AttackSource.Throw);
-				c.ModExp(108, 50);
+				c.ModExp(108, 50f);
 			}
 			break;
 		case ThrowType.Ball:
@@ -224,7 +224,7 @@ public class ActThrow : ActBaseAttack
 				}
 				Act.TC.Say("ball_hit");
 				Act.TC.Chara?.Pick(t, msg: false);
-				c.ModExp(108, 50);
+				c.ModExp(108, 50f);
 			}
 			break;
 		case ThrowType.Flyer:
@@ -234,7 +234,7 @@ public class ActThrow : ActBaseAttack
 			{
 				Act.TC.Say("throw_hit", t, Act.TC);
 				c.Chara.GiveGift(Act.TC.Chara, t);
-				c.ModExp(108, 50);
+				c.ModExp(108, 50f);
 			}
 			break;
 		case ThrowType.MonsterBall:
@@ -375,7 +375,7 @@ public class ActThrow : ActBaseAttack
 				chara4.UnmakeMinion();
 				EClass._zone.RemoveCard(chara4);
 				chara4.homeZone = null;
-				c.ModExp(108, 100);
+				c.ModExp(108, 100f);
 				if (traitMonsterBall.IsDuponneBall && EClass.game.quests.GetPhase<QuestNegotiationDarkness>() == 3)
 				{
 					EClass._zone.SetBGM(120, refresh: true, 3f);

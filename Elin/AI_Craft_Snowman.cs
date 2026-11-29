@@ -22,7 +22,7 @@ public class AI_Craft_Snowman : AI_Craft
 				owner.PlaySound(MATERIAL.sourceSnow.GetSoundDead());
 				owner.PlayAnime(AnimeID.Jump);
 				pos.TalkWitnesses(EClass.pc, (EClass.rnd(2) == 0) ? "nice_statue" : "ding_other", 5);
-				owner.ModExp(258, 50);
+				owner.ModExp(258, 50f);
 				if (EClass.rnd(3) != 0)
 				{
 					owner.stamina.Mod(-1);

@@ -12,4 +12,9 @@ public class TraitSlotMachine : TraitGamble
 		MiniGame.Activate(MiniGame.Type.Slot);
 		return false;
 	}
+
+	public override void OnDie()
+	{
+		EClass._zone.AddCard(ThingGen.Create("casino_coin").SetNum(EClass.rnd(EClass.rnd(EClass.rnd(EClass.rnd(1000)))) + 1), owner.pos);
+	}
 }

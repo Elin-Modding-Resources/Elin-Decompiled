@@ -2790,12 +2790,12 @@ public class Card : BaseCard, IReservable, ICardParent, IRenderSource, IGlobalVa
 		return num;
 	}
 
-	public void ModExp(string alias, int a)
+	public void ModExp(string alias, float a)
 	{
 		ModExp(EClass.sources.elements.alias[alias].id, a);
 	}
 
-	public void ModExp(int ele, int a)
+	public void ModExp(int ele, float a)
 	{
 		if (isChara)
 		{
@@ -2803,7 +2803,7 @@ public class Card : BaseCard, IReservable, ICardParent, IRenderSource, IGlobalVa
 		}
 	}
 
-	public void ModExpParty(int ele, int a)
+	public void ModExpParty(int ele, float a)
 	{
 		if (isChara)
 		{

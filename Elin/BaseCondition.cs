@@ -107,15 +107,11 @@ public class BaseCondition : BaseStats
 	{
 		get
 		{
-			if (_giver != null && _giver.ExistsOnMap)
+			if (_giver == null || !_giver.ExistsOnMap)
 			{
-				return _giver;
+				_giver = ((idGiver != 0) ? EClass._map.FindChara(idGiver) : null);
 			}
-			if (idGiver != 0 && _giver == null)
-			{
-				_giver = EClass._map.FindChara(idGiver);
-			}
-			return null;
+			return _giver;
 		}
 	}
 

@@ -88,7 +88,18 @@ public class AI_PassTime : AIAct
 			{
 				if (EClass.rnd(10) == 0)
 				{
-					owner.AddCondition<ConBleed>(50);
+					if (!owner.HasCondition<ConBleed>())
+					{
+						owner.AddCondition<ConBleed>(50);
+					}
+					else if (EClass.rnd(2) == 0)
+					{
+						owner.AddCondition<ConDim>(50, force: true);
+					}
+					else
+					{
+						owner.AddCondition<ConConfuse>(50, force: true);
+					}
 				}
 				else if (EClass.rnd(10) == 0)
 				{

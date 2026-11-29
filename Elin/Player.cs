@@ -2499,7 +2499,7 @@ public class Player : EClass
 		EClass.pc.c_daysWithGod++;
 		if (EClass.pc.Evalue(85) > 0)
 		{
-			EClass.pc.ModExp(85, 10);
+			EClass.pc.ModExp(85, 10f);
 		}
 		EClass.pc.RefreshFaithElement();
 		prayed = false;

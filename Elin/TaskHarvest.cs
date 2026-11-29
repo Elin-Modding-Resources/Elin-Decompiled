@@ -486,7 +486,7 @@ public class TaskHarvest : BaseTaskHarvest
 			owner.elements.ModExp(idEle, exp);
 			if (wasReapSeed)
 			{
-				owner.ModExp(286, 20);
+				owner.ModExp(286, 20f);
 			}
 			owner.stamina.Mod(-num2);
 			if (owner != null && owner.IsPC)

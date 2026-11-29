@@ -12,7 +12,10 @@ public class TraitFoodMeat : TraitFood
 		c.Say("bury", owner, tg);
 		c.PlaySound("mud");
 		owner.Destroy();
-		tg.ModEncLv(1);
+		if (EClass.rnd(tg.encLV + 2) == 0)
+		{
+			tg.ModEncLv(1);
+		}
 		return true;
 	}
 }

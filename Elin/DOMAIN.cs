@@ -2,17 +2,17 @@ using UnityEngine;
 
 public class DOMAIN
 {
-	public const int domHarvest = 808;
-
-	public const int domMachine = 809;
-
 	public const int domHarmony = 815;
-
-	public const int domHealing = 811;
 
 	public const int domEyth = 814;
 
+	public const int domHealing = 811;
+
 	public const int domLuck = 810;
+
+	public const int domMachine = 809;
+
+	public const int domHarvest = 808;
 
 	public const int domTest = 800;
 
@@ -36,7 +36,7 @@ public class DOMAIN
 
 	public static readonly int[] IDS = new int[16]
 	{
-		808, 809, 815, 811, 814, 810, 800, 812, 802, 806,
+		815, 814, 811, 810, 809, 808, 800, 812, 802, 806,
 		807, 813, 805, 804, 803, 801
 	};
 }

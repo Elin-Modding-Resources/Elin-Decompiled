@@ -313,7 +313,7 @@ public class ElementContainer : EClass
 				}
 			}
 		}
-		element.vExp += (int)a;
+		element.vExp += (int)Mathf.Clamp(a, -element.ExpToNext * 10, element.ExpToNext * 10);
 		if (element.vExp >= element.ExpToNext)
 		{
 			int num = element.vExp - element.ExpToNext;
@@ -482,7 +482,7 @@ public class ElementContainer : EClass
 	public int GetSpellExp(Chara c, Element e, int costMod = 100)
 	{
 		Act.Cost cost = e.GetCost(c);
-		int num = cost.cost * ((cost.type == Act.CostType.SP) ? 20 : 5) * (100 + c.Evalue(1208) * 30) / 100 + 10;
+		long num = cost.cost * ((cost.type == Act.CostType.SP) ? 20 : 5) * (100 + c.Evalue(1208) * 30) / 100 + 10;
 		num = num * costMod / 100;
 		if (!e.source.aliasParent.IsEmpty())
 		{
@@ -495,9 +495,9 @@ public class ElementContainer : EClass
 		}
 		if (num < 0)
 		{
-			num = 0;
+			num = 0L;
 		}
-		return num;
+		return MathEx.ClampToInt(num, 1000000);
 	}
 
 	public Element GetElement(string alias)

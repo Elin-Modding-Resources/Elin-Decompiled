@@ -108,7 +108,7 @@ public class ENC
 
 	public const int basher = 381;
 
-	public const int redirect_blaser = 383;
+	public const int rusher = 382;
 
 	public const int negateTeleport = 400;
 
@@ -152,7 +152,7 @@ public class ENC
 
 	public const int sustain_CHA = 447;
 
-	public const int rusher = 382;
+	public const int redirect_blaser = 383;
 
 	public const int bane_dragon = 460;
 
@@ -170,11 +170,9 @@ public class ENC
 
 	public const int mod_precision = 605;
 
-	public const int music_drunk = 489;
+	public const int deathagony = 488;
 
 	public const int farsee = 490;
-
-	public const int negateGravity = 491;
 
 	public const int shiawaseStep = 492;
 
@@ -190,11 +188,11 @@ public class ENC
 
 	public const int mod_rapid = 602;
 
-	public const int deathagony = 488;
+	public const int negateGravity = 491;
 
 	public const int creativeChef = 487;
 
-	public const int mod_ammo_recover = 604;
+	public const int music_drunk = 489;
 
 	public const int nonLethal = 485;
 
@@ -208,17 +206,15 @@ public class ENC
 
 	public const int bane_machine = 465;
 
-	public const int mod_chaser = 620;
-
 	public const int bane_god = 466;
+
+	public const int mod_chaser = 620;
 
 	public const int bane_fish = 467;
 
 	public const int bane_all = 468;
 
 	public const int strongStomach = 480;
-
-	public const int safetyMeasure = 486;
 
 	public const int revealFaith = 481;
 
@@ -228,6 +224,10 @@ public class ENC
 
 	public const int slot_rune = 484;
 
+	public const int safetyMeasure = 486;
+
+	public const int mod_ammo_recover = 604;
+
 	public static readonly int[] IDS = new int[114]
 	{
 		655, 654, 653, 652, 651, 641, 650, 656, 640, 660,
@@ -235,12 +235,12 @@ public class ENC
 		852, 661, 623, 864, 621, 423, 424, 425, 426, 427,
 		428, 429, 430, 431, 432, 422, 433, 436, 437, 438,
 		439, 440, 441, 442, 443, 444, 445, 435, 421, 420,
-		419, 622, 380, 381, 383, 400, 401, 402, 403, 404,
+		419, 622, 380, 381, 382, 400, 401, 402, 403, 404,
 		405, 406, 407, 408, 409, 410, 411, 412, 413, 414,
-		415, 416, 417, 418, 446, 447, 382, 460, 603, 609,
-		608, 607, 606, 450, 605, 489, 490, 491, 492, 493,
-		494, 495, 600, 601, 602, 488, 487, 604, 485, 461,
-		462, 463, 464, 465, 620, 466, 467, 468, 480, 486,
-		481, 482, 483, 484
+		415, 416, 417, 418, 446, 447, 383, 460, 603, 609,
+		608, 607, 606, 450, 605, 488, 490, 492, 493, 494,
+		495, 600, 601, 602, 491, 487, 489, 485, 461, 462,
+		463, 464, 465, 466, 620, 467, 468, 480, 481, 482,
+		483, 484, 486, 604
 	};
 }

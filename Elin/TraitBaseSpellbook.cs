@@ -252,10 +252,10 @@ public class TraitBaseSpellbook : TraitScroll
 			ModCharge(c, a);
 			break;
 		}
-		c.ModExp(285, 180);
+		c.ModExp(285, 180f);
 		if (flag)
 		{
-			c.ModExp(307, 200);
+			c.ModExp(307, 200f);
 		}
 		if (c.IsPC)
 		{

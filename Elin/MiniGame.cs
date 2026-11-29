@@ -130,13 +130,13 @@ public class MiniGame
 			switch (layer.type)
 			{
 			case Type.Basket:
-				EClass.pc.ModExp(108, 15);
+				EClass.pc.ModExp(108, 15f);
 				break;
 			case Type.Blackjack:
-				EClass.pc.ModExp(135, 10);
+				EClass.pc.ModExp(135, 10f);
 				break;
 			case Type.Slot:
-				EClass.pc.ModExp(134, 10);
+				EClass.pc.ModExp(134, 10f);
 				break;
 			}
 		}

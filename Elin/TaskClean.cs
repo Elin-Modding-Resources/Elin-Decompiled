@@ -80,7 +80,7 @@ public class TaskClean : Task
 				EClass._map.SetDecal(p.x, p.z);
 				EClass._map.SetLiquid(p.x, p.z, 0, 0);
 				p.PlayEffect("vanish");
-				owner.ModExp(293, 30);
+				owner.ModExp(293, 30f);
 				if (owner.IsPC)
 				{
 					EClass.player.stats.clean++;

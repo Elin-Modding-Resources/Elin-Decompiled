@@ -100,7 +100,7 @@ public class TaskWater : Task
 		{
 			if (ShouldWater(point))
 			{
-				owner.ModExp(286, 15);
+				owner.ModExp(286, 15f);
 			}
 			point.cell.isWatered = true;
 			if (!point.cell.blocked && EClass.rnd(5) == 0)

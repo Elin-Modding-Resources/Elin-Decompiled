@@ -137,6 +137,10 @@ public class AI_Fuck : AIAct
 		for (i = 0; i < maxProgress; i++)
 		{
 			progress = i;
+			if (owner == null)
+			{
+				break;
+			}
 			if (owner.host != target)
 			{
 				yield return DoGoto(target.pos, destDist, ignoreConnection: true);
@@ -241,6 +245,10 @@ public class AI_Fuck : AIAct
 				}
 				break;
 			}
+		}
+		if (owner == null)
+		{
+			yield return Cancel();
 		}
 		Finish();
 		void Brush(Chara c)
@@ -355,9 +363,9 @@ public class AI_Fuck : AIAct
 					{
 						chara3.AddCondition<ConDisease>(200);
 					}
-					chara3.ModExp(77, 250);
-					chara3.ModExp(71, 250);
-					chara3.ModExp(75, 250);
+					chara3.ModExp(77, 250f);
+					chara3.ModExp(71, 250f);
+					chara3.ModExp(75, 250f);
 				}
 				if (!chara2.HasElement(1216))
 				{

@@ -111,7 +111,12 @@ public class CharaRenderer : CardRenderer
 
 	public override void Draw(RenderParam p, ref Vector3 v, bool drawShadow)
 	{
+		bool num = skip || sync == RenderObject.syncFrame;
 		base.Draw(p, ref v, drawShadow);
+		if (num)
+		{
+			return;
+		}
 		if ((Zone.sourceHat != null || owner.hat != null) && owner.host == null)
 		{
 			DrawHat();

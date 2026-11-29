@@ -311,6 +311,10 @@ public class AttackProcess : EClass
 			dMulti = dMulti * 1.5f + 0.1f * Mathf.Sqrt(Mathf.Max(0, CC.Evalue(130)));
 		}
 		dMulti = dMulti * (float)distMod / 100f;
+		if (attackStyle == AttackStyle.TwoHand)
+		{
+			toHitFix += 25 + (int)Mathf.Sqrt(Mathf.Max(0, CC.Evalue(130)) * 2);
+		}
 		toHit = (toHitBase + toHitFix) * (100 + CC.Evalue(414)) / 100;
 		toHit = toHit * distMod / 100;
 		if (CC.HasCondition<ConBane>())
@@ -340,11 +344,7 @@ public class AttackProcess : EClass
 				toHit = toHit * 100 / (100 + 2000 / Mathf.Max(5, 10 + CC.DEX));
 			}
 		}
-		if (attackStyle == AttackStyle.TwoHand)
-		{
-			toHit += 25 + (int)Mathf.Sqrt(Mathf.Max(0, CC.Evalue(130)) * 2);
-		}
-		else if (attackStyle == AttackStyle.TwoWield)
+		if (attackStyle == AttackStyle.TwoWield)
 		{
 			int num4 = CC.EvalueMax(131, -10);
 			int num5 = ((num4 >= 50) ? 10 : ((num4 >= 25) ? 12 : 15));
@@ -896,7 +896,7 @@ public class AttackProcess : EClass
 				}
 				if (CC.IsAliveInCurrentZone)
 				{
-					CC.ModExp(123, 50);
+					CC.ModExp(123, 50f);
 				}
 			}
 		}
@@ -911,19 +911,19 @@ public class AttackProcess : EClass
 				Thing thing = weapon;
 				if (thing == null || !thing.HasElement(486))
 				{
-					goto IL_0f19;
+					goto IL_0f1c;
 				}
 			}
 			if (!CC.IsPCFactionOrMinion)
 			{
-				goto IL_0f19;
+				goto IL_0f1c;
 			}
 		}
-		goto IL_0f3c;
-		IL_0f19:
+		goto IL_0f3f;
+		IL_0f1c:
 		TC.DamageHP(num7 / 10, 916, 100, AttackSource.None, CC);
-		goto IL_0f3c;
-		IL_0f3c:
+		goto IL_0f3f;
+		IL_0f3f:
 		if (!CC.IsAliveInCurrentZone || !TC.IsAliveInCurrentZone)
 		{
 			return true;

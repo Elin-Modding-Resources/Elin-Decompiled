@@ -1072,8 +1072,8 @@ public class Trait : EClass
 		{
 			return LockOpenState.Fail;
 		}
-		cc.ModExp(280, 20);
-		cc.ModExp(70, 30);
+		cc.ModExp(280, 20f);
+		cc.ModExp(70, 30f);
 		int a = Mathf.Clamp(20 * tool.material.hardness / material.hardness, 10, 150);
 		owner.hp -= EClass.rnd(a);
 		int num = (int)Mathf.Clamp(20L * (long)(owner.c_lockLv + 20) / cc.STR, 5f, 50f);
@@ -2028,7 +2028,7 @@ public class Trait : EClass
 						{
 							for (int num11 = 0; num11 < 20; num11++)
 							{
-								owner.Chara.ModExp(287, 1000);
+								owner.Chara.ModExp(287, 1000f);
 							}
 						}
 						Thing thing4 = CraftUtil.MakeLoveLunch(owner.Chara);

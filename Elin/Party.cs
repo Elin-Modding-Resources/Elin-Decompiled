@@ -150,7 +150,7 @@ public class Party : EClass
 		return GetBestSkill(ele);
 	}
 
-	public void ModExp(int ele, int a)
+	public void ModExp(int ele, float a)
 	{
 		foreach (Chara member in members)
 		{

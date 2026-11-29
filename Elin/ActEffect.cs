@@ -559,10 +559,10 @@ public class ActEffect : EClass
 			EffectMeteor.Create(cc.pos, 10, 10, delegate
 			{
 			});
-			List<Point> list3 = EClass._map.ListPointsInCircle(CC.pos, 10f);
-			if (list3.Count == 0)
+			List<Point> list8 = EClass._map.ListPointsInCircle(CC.pos, 10f);
+			if (list8.Count == 0)
 			{
-				list3.Add(CC.pos.Copy());
+				list8.Add(CC.pos.Copy());
 			}
 			CC.Say("spell_ball", CC, element.Name.ToLower());
 			TryDelay(delegate
@@ -574,7 +574,7 @@ public class ActEffect : EClass
 				Shaker.ShakeCam("ball");
 			}
 			EClass.Wait(1f, CC);
-			DamageEle(CC, id, power, element, list3, actRef, "spell_ball");
+			DamageEle(CC, id, power, element, list8, actRef, "spell_ball");
 			return;
 		}
 		case EffectId.Comet:
@@ -582,10 +582,10 @@ public class ActEffect : EClass
 			EffectMeteor.CreateComet(tp, delegate
 			{
 			}, matColor * 2f);
-			List<Point> list9 = EClass._map.ListPointsInCircle(tp, 7f);
-			if (list9.Count == 0)
+			List<Point> list10 = EClass._map.ListPointsInCircle(tp, 7f);
+			if (list10.Count == 0)
 			{
-				list9.Add(tp.Copy());
+				list10.Add(tp.Copy());
 			}
 			CC.Say("spell_ball", CC, element.Name.ToLower());
 			TryDelay(delegate
@@ -597,7 +597,7 @@ public class ActEffect : EClass
 				Shaker.ShakeCam("ball");
 			}
 			EClass.Wait(1f, CC);
-			DamageEle(CC, id, power, element, list9, actRef, "spell_ball", tp);
+			DamageEle(CC, id, power, element, list10, actRef, "spell_ball", tp);
 			return;
 		}
 		case EffectId.Hand:
@@ -605,20 +605,20 @@ public class ActEffect : EClass
 		case EffectId.DrainMana:
 		case EffectId.Sword:
 		{
-			List<Point> list4 = new List<Point>();
-			list4.Add(tp.Copy());
+			List<Point> list6 = new List<Point>();
+			list6.Add(tp.Copy());
 			EClass.Wait(0.3f, CC);
 			TryDelay(delegate
 			{
 				CC.PlaySound("spell_hand");
 			});
-			if (!DamageEle(CC, id, power, element, list4, actRef, (id == EffectId.DrainBlood || id == EffectId.DrainMana) ? "" : ((id == EffectId.Sword) ? "spell_sword" : "spell_hand")))
+			if (!DamageEle(CC, id, power, element, list6, actRef, (id == EffectId.DrainBlood || id == EffectId.DrainMana) ? "" : ((id == EffectId.Sword) ? "spell_sword" : "spell_hand")))
 			{
 				CC.Say("spell_hand_miss", CC, element.Name.ToLower());
 			}
 			if (id == EffectId.Sword && CC.ExistsOnMap)
 			{
-				CC.ModExp(101, 50);
+				CC.ModExp(101, 50f);
 			}
 			return;
 		}
@@ -626,15 +626,15 @@ public class ActEffect : EClass
 		case EffectId.MoonSpear:
 		case EffectId.MoonArrow:
 		{
-			List<Point> list7 = new List<Point>();
-			list7.Add(tp.Copy());
+			List<Point> list3 = new List<Point>();
+			list3.Add(tp.Copy());
 			CC.Say((id == EffectId.MoonSpear) ? "spell_spear" : "spell_arrow", CC, element.Name.ToLower());
 			EClass.Wait(0.5f, CC);
 			TryDelay(delegate
 			{
 				CC.PlaySound((id == EffectId.MoonSpear) ? "spell_moonspear" : "spell_arrow");
 			});
-			DamageEle(CC, id, power, element, list7, actRef, (id == EffectId.MoonSpear) ? "spell_spear" : "spell_arrow");
+			DamageEle(CC, id, power, element, list3, actRef, (id == EffectId.MoonSpear) ? "spell_spear" : "spell_arrow");
 			return;
 		}
 		case EffectId.Missile:
@@ -709,9 +709,9 @@ public class ActEffect : EClass
 			string id3 = actRef.n1;
 			int num4 = 1;
 			int num5 = -1;
-			int radius2 = 3;
-			bool flag4 = false;
-			bool flag5 = actRef.n1 == "special";
+			int radius = 3;
+			bool flag3 = false;
+			bool flag4 = actRef.n1 == "special";
 			int num6 = -1;
 			string text = "";
 			bool notMeAgain = CC.HasTag(CTAG.notMeAgain);
@@ -733,7 +733,7 @@ public class ActEffect : EClass
 				break;
 			case "tentacle":
 				num5 = 20 + EClass.rnd(10);
-				radius2 = 1;
+				radius = 1;
 				break;
 			case "special":
 				CC.SetInt(70, EClass.world.date.GetRaw() + 1440);
@@ -753,12 +753,12 @@ public class ActEffect : EClass
 					break;
 				}
 				Point point = null;
-				point = ((!(actRef.n1 == "special2")) ? tp.GetRandomPoint(radius2)?.GetNearestPoint(allowBlock: false, allowChara: false) : EClass._map.GetRandomSurface(centered: false, walkable: true, allowWater: true)?.GetNearestPoint(allowBlock: false, allowChara: false));
+				point = ((!(actRef.n1 == "special2")) ? tp.GetRandomPoint(radius)?.GetNearestPoint(allowBlock: false, allowChara: false) : EClass._map.GetRandomSurface(centered: false, walkable: true, allowWater: true)?.GetNearestPoint(allowBlock: false, allowChara: false));
 				if (point == null || !point.IsValid)
 				{
 					continue;
 				}
-				Chara chara2 = null;
+				Chara chara = null;
 				CardBlueprint.Set(new CardBlueprint());
 				if (num6 != -1)
 				{
@@ -773,63 +773,63 @@ public class ActEffect : EClass
 				case "special":
 					if (num7 == 0 && !CC.HasMinion("imolonac") && !CC.HasMinion("ygolonac"))
 					{
-						chara2 = CharaGen.Create((EClass.rnd(20) == 0) ? "imolonac" : "ygolonac");
+						chara = CharaGen.Create((EClass.rnd(20) == 0) ? "imolonac" : "ygolonac");
 						break;
 					}
-					chara2 = CharaGen.Create("hound", CC.LV);
+					chara = CharaGen.Create("hound", CC.LV);
 					if (text.IsEmpty())
 					{
-						text = chara2.MainElement.source.alias;
+						text = chara.MainElement.source.alias;
 					}
 					break;
 				case "special2":
-					chara2 = CharaGen.Create("cocoon");
+					chara = CharaGen.Create("cocoon");
 					break;
 				case "yeek":
-					chara2 = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_yeek", (SourceChara.Row r) => r.race == "yeek"), power / 10);
+					chara = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_yeek", (SourceChara.Row r) => r.race == "yeek"), power / 10);
 					break;
 				case "orc":
-					chara2 = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_orc", (SourceChara.Row r) => r.race == "orc"), power / 10);
+					chara = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_orc", (SourceChara.Row r) => r.race == "orc"), power / 10);
 					break;
 				case "dragon":
-					chara2 = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_dragon", (SourceChara.Row r) => r.race == "dragon" || r.race == "drake" || r.race == "wyvern"), power / 5);
+					chara = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_dragon", (SourceChara.Row r) => r.race == "dragon" || r.race == "drake" || r.race == "wyvern"), power / 5);
 					break;
 				case "undead":
-					chara2 = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_undead", (SourceChara.Row r) => (!notMeAgain || !(r.id == CC.id)) && (r.HasTag(CTAG.undead) || (EClass.sources.races.map.TryGetValue(r.race)?.IsUndead ?? false))), power / 5);
+					chara = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_undead", (SourceChara.Row r) => (!notMeAgain || !(r.id == CC.id)) && (r.HasTag(CTAG.undead) || (EClass.sources.races.map.TryGetValue(r.race)?.IsUndead ?? false))), power / 5);
 					break;
 				case "pawn":
-					chara2 = CharaGen.CreateFromFilter("c_pawn", power / 10);
+					chara = CharaGen.CreateFromFilter("c_pawn", power / 10);
 					break;
 				case "machine":
-					chara2 = CharaGen.CreateFromFilter("c_machine", power / 10);
+					chara = CharaGen.CreateFromFilter("c_machine", power / 10);
 					break;
 				case "monster":
-					chara2 = CharaGen.CreateFromFilter("c_dungeon", power / 10);
+					chara = CharaGen.CreateFromFilter("c_dungeon", power / 10);
 					break;
 				case "animal":
-					chara2 = CharaGen.CreateFromFilter("c_animal", power / 15);
+					chara = CharaGen.CreateFromFilter("c_animal", power / 15);
 					break;
 				case "fire":
-					chara2 = CharaGen.CreateFromElement("Fire", power / 10);
+					chara = CharaGen.CreateFromElement("Fire", power / 10);
 					break;
 				case "fish":
-					chara2 = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_fish", (SourceChara.Row r) => r.ContainsTag("water") || r.model.Chara.race.tag.Contains("water")), power / 10);
+					chara = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_fish", (SourceChara.Row r) => r.ContainsTag("water") || r.model.Chara.race.tag.Contains("water")), power / 10);
 					break;
 				case "octopus":
-					chara2 = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_octopus", (SourceChara.Row r) => r.race == "octopus"), power / 10);
+					chara = CharaGen.CreateFromFilter(SpawnListChara.Get("summon_octopus", (SourceChara.Row r) => r.race == "octopus"), power / 10);
 					break;
 				case "putty":
-					chara2 = CharaGen.Create("putty");
+					chara = CharaGen.Create("putty");
 					break;
 				default:
-					chara2 = CharaGen.Create(id3, power / 10);
+					chara = CharaGen.Create(id3, power / 10);
 					break;
 				}
-				if (chara2 == null)
+				if (chara == null)
 				{
 					continue;
 				}
-				if (chara2.rarity >= Rarity.Legendary && !flag5)
+				if (chara.rarity >= Rarity.Legendary && !flag4)
 				{
 					num7--;
 					continue;
@@ -851,7 +851,7 @@ public class ActEffect : EClass
 						}
 						if (num6 == -1)
 						{
-							num8 = chara2.LV * (100 + power / 10) / 100 + power / 30;
+							num8 = chara.LV * (100 + power / 10) / 100 + power / 30;
 						}
 						if (num8 < num9)
 						{
@@ -867,47 +867,47 @@ public class ActEffect : EClass
 				{
 					num8 = power / 10 + 1;
 				}
-				if (chara2.LV < num8)
+				if (chara.LV < num8)
 				{
-					chara2.SetLv((int)num8);
+					chara.SetLv((int)num8);
 				}
-				chara2.interest = 0;
-				if (chara2.HaveFur())
+				chara.interest = 0;
+				if (chara.HaveFur())
 				{
-					chara2.c_fur = -1;
+					chara.c_fur = -1;
 				}
 				n = actRef.n1;
 				if (!(n == "shadow"))
 				{
 					if (n == "special_force")
 					{
-						chara2.homeZone = EClass._zone;
+						chara.homeZone = EClass._zone;
 					}
 				}
 				else
 				{
-					chara2.hp = chara2.MaxHP / 2;
+					chara.hp = chara.MaxHP / 2;
 				}
-				EClass._zone.AddCard(chara2, point);
+				EClass._zone.AddCard(chara, point);
 				if (actRef.n1 == "special2")
 				{
-					chara2.SetHostility(Hostility.Enemy);
+					chara.SetHostility(Hostility.Enemy);
 				}
 				else if (flag)
 				{
-					chara2.SetHostility(Hostility.Enemy);
+					chara.SetHostility(Hostility.Enemy);
 				}
 				else if (!(actRef.n1 == "monster") || actRef.refThing == null)
 				{
-					chara2.MakeMinion(CC);
+					chara.MakeMinion(CC);
 				}
 				if (num5 != -1)
 				{
-					chara2.SetSummon(num5);
+					chara.SetSummon(num5);
 				}
-				flag4 = true;
+				flag3 = true;
 			}
-			if (!flag4)
+			if (!flag3)
 			{
 				CC.Say("summon_ally_fail", CC);
 			}
@@ -923,22 +923,22 @@ public class ActEffect : EClass
 			}
 			CC.Say("spell_funnel", CC, element.Name.ToLower());
 			CC.PlaySound("spell_funnel");
-			Chara chara = CharaGen.Create((id == EffectId.Bit) ? "bit2" : "bit");
-			chara.SetMainElement(element.source.alias, element.Value, elemental: true);
-			chara.SetSummon(20 + power / 20 + EClass.rnd(10));
-			chara.SetLv(Mathf.Abs(power) / 15);
-			chara.interest = 0;
-			EClass._zone.AddCard(chara, tp.GetNearestPoint(allowBlock: false, allowChara: false));
-			chara.PlayEffect("teleport");
-			chara.MakeMinion(CC);
+			Chara chara2 = CharaGen.Create((id == EffectId.Bit) ? "bit2" : "bit");
+			chara2.SetMainElement(element.source.alias, element.Value, elemental: true);
+			chara2.SetSummon(20 + power / 20 + EClass.rnd(10));
+			chara2.SetLv(Mathf.Abs(power) / 15);
+			chara2.interest = 0;
+			EClass._zone.AddCard(chara2, tp.GetNearestPoint(allowBlock: false, allowChara: false));
+			chara2.PlayEffect("teleport");
+			chara2.MakeMinion(CC);
 			return;
 		}
 		case EffectId.Breathe:
 		{
-			List<Point> list6 = EClass._map.ListPointsInArc(CC.pos, tp, 7, 35f);
-			if (list6.Count == 0)
+			List<Point> list4 = EClass._map.ListPointsInArc(CC.pos, tp, 7, 35f);
+			if (list4.Count == 0)
 			{
-				list6.Add(CC.pos.Copy());
+				list4.Add(CC.pos.Copy());
 			}
 			CC.Say("spell_breathe", CC, element.Name.ToLower());
 			EClass.Wait(0.8f, CC);
@@ -950,7 +950,7 @@ public class ActEffect : EClass
 			{
 				Shaker.ShakeCam("breathe");
 			}
-			DamageEle(CC, id, power, element, list6, actRef, "spell_breathe");
+			DamageEle(CC, id, power, element, list4, actRef, "spell_breathe");
 			return;
 		}
 		case EffectId.Scream:
@@ -977,10 +977,10 @@ public class ActEffect : EClass
 		case EffectId.Flare:
 		case EffectId.GravityGun:
 		{
-			float radius = ((id == EffectId.GravityGun) ? 4f : ((id == EffectId.Rocket) ? 2.8f : ((id == EffectId.Suicide) ? 3.5f : ((id == EffectId.Flare) ? 2.1f : ((float)((id == EffectId.BallBubble) ? 2 : 5))))));
+			float radius2 = ((id == EffectId.GravityGun) ? 4f : ((id == EffectId.Rocket) ? 2.8f : ((id == EffectId.Suicide) ? 3.5f : ((id == EffectId.Flare) ? 2.1f : ((float)((id == EffectId.BallBubble) ? 2 : 5))))));
 			if ((id == EffectId.Explosive || id == EffectId.Rocket) && actRef.refThing != null)
 			{
-				radius = 2 + actRef.refThing.Evalue(666);
+				radius2 = 2 + actRef.refThing.Evalue(666);
 			}
 			if (id == EffectId.Suicide)
 			{
@@ -994,15 +994,15 @@ public class ActEffect : EClass
 				}
 				if (CC.HasTag(CTAG.kamikaze))
 				{
-					radius = 1.5f;
+					radius2 = 1.5f;
 				}
 				cc.SetBool(137, enable: true);
 			}
-			bool flag3 = id == EffectId.Explosive || id == EffectId.Suicide || id == EffectId.Rocket;
-			List<Point> list10 = EClass._map.ListPointsInCircle((id == EffectId.GravityGun || id == EffectId.Rocket || id == EffectId.Flare) ? tp : cc.pos, radius, !flag3, !flag3);
-			if (list10.Count == 0)
+			bool flag5 = id == EffectId.Explosive || id == EffectId.Suicide || id == EffectId.Rocket;
+			List<Point> list9 = EClass._map.ListPointsInCircle((id == EffectId.GravityGun || id == EffectId.Rocket || id == EffectId.Flare || id == EffectId.BallBubble) ? tp : cc.pos, radius2, !flag5, !flag5);
+			if (list9.Count == 0)
 			{
-				list10.Add(cc.pos.Copy());
+				list9.Add(cc.pos.Copy());
 			}
 			cc.Say((id == EffectId.Suicide) ? "abSuicide" : "spell_ball", cc, element.Name.ToLower());
 			EClass.Wait(0.8f, cc);
@@ -1021,7 +1021,7 @@ public class ActEffect : EClass
 			{
 				Shaker.ShakeCam("ball");
 			}
-			DamageEle(actRef.origin ?? cc, id, power, element, list10, actRef, (id == EffectId.Suicide) ? "suicide" : "spell_ball");
+			DamageEle(actRef.origin ?? cc, id, power, element, list9, actRef, (id == EffectId.Suicide) ? "suicide" : "spell_ball");
 			cc.SetBool(137, enable: false);
 			if (id == EffectId.Suicide && cc.IsAliveInCurrentZone)
 			{
@@ -1031,10 +1031,10 @@ public class ActEffect : EClass
 		}
 		case EffectId.Bolt:
 		{
-			List<Point> list8 = EClass._map.ListPointsInLine(CC.pos, tp, 10);
-			if (list8.Count == 0)
+			List<Point> list7 = EClass._map.ListPointsInLine(CC.pos, tp, 10);
+			if (list7.Count == 0)
 			{
-				list8.Add(CC.pos.Copy());
+				list7.Add(CC.pos.Copy());
 			}
 			CC.Say("spell_bolt", CC, element.Name.ToLower());
 			EClass.Wait(0.8f, CC);
@@ -1046,7 +1046,7 @@ public class ActEffect : EClass
 			{
 				Shaker.ShakeCam("bolt");
 			}
-			DamageEle(CC, id, power, element, list8, actRef, "spell_bolt");
+			DamageEle(CC, id, power, element, list7, actRef, "spell_bolt");
 			return;
 		}
 		case EffectId.Bubble:
@@ -1085,7 +1085,8 @@ public class ActEffect : EClass
 						idEle = element.id,
 						power = power,
 						isHostileAct = CC.IsPCParty,
-						color = BaseTileMap.GetColorInt(ref matColor, 100)
+						color = BaseTileMap.GetColorInt(ref matColor, 100),
+						idOwner = CC.uid
 					});
 				}
 			}

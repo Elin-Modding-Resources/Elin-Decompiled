@@ -211,7 +211,7 @@ public class GoalCombat : Goal
 				{
 					ActionMode.Adv.SetTurbo(EClass.game.config.autoCombat.turbo ? (-1) : 0);
 				}
-				owner.ModExp(135, 20);
+				owner.ModExp(135, 20f);
 			}
 			int dist = owner.Dist(tc);
 			bool move = owner.host == null && (tactics.ChanceMove > EClass.rnd(100) || (owner.IsPC && tc.HasCondition<ConFear>() && dist >= EClass.pc.GetSightRadius() - 1));

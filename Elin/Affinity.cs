@@ -199,13 +199,13 @@ public class Affinity : EClass
 			if (EClass.rnd(4) == 0)
 			{
 				CC.ModAffinity(EClass.pc, flag ? 1 : 0, show: false);
-				EClass.pc.ModExp(291, 5);
+				EClass.pc.ModExp(291, 5f);
 			}
 		}
 		else
 		{
 			CC.ModAffinity(EClass.pc, flag ? (EClass.rnd(4) + 1) : (-EClass.rnd(4) - 1), show: false);
-			EClass.pc.ModExp(291, 20);
+			EClass.pc.ModExp(291, 20f);
 		}
 	}
 

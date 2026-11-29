@@ -4034,11 +4034,11 @@ public class Chara : Card, IPathfindWalker
 		case 2:
 			if (parasite != null)
 			{
-				ModExp(227, (int)((EClass._zone.IsRegion ? 5 : 40) + parasite.affinity.CurrentStage));
+				ModExp(227, (float)((EClass._zone.IsRegion ? 5 : 40) + parasite.affinity.CurrentStage));
 			}
 			if (ride != null)
 			{
-				ModExp(226, (int)((EClass._zone.IsRegion ? 5 : 40) + ride.affinity.CurrentStage));
+				ModExp(226, (float)((EClass._zone.IsRegion ? 5 : 40) + ride.affinity.CurrentStage));
 			}
 			break;
 		case 3:
@@ -4128,7 +4128,7 @@ public class Chara : Card, IPathfindWalker
 				}
 				else
 				{
-					ModExp(207, 4);
+					ModExp(207, 4f);
 				}
 			}
 			if (IsPC)
@@ -4593,12 +4593,16 @@ public class Chara : Card, IPathfindWalker
 		{
 			if (e.idEffect != EffectId.None)
 			{
-				ActEffect.ProcAt(e.idEffect, e.power, e.isBlessed ? BlessedState.Blessed : (e.isCursed ? BlessedState.Cursed : BlessedState.Normal), this, this, new Point(pos), e.isHostileAct, new ActRef
+				ActEffect.ProcAt(e.idEffect, e.power, e.isBlessed ? BlessedState.Blessed : (e.isCursed ? BlessedState.Cursed : BlessedState.Normal), e.Owner ?? this, this, new Point(pos), e.isHostileAct, new ActRef
 				{
 					aliasEle = EClass.sources.elements.map[e.idEle].alias,
 					n1 = e.n1,
 					refVal = e.refVal
 				});
+				if (e.isHostileAct && e.Owner != null)
+				{
+					e.Owner.DoHostileAction(this);
+				}
 				ClearEffect();
 			}
 		}
@@ -5698,9 +5702,9 @@ public class Chara : Card, IPathfindWalker
 		}
 		if (HasCondition<ConAnorexia>())
 		{
-			ModExp(70, -50);
-			ModExp(71, -75);
-			ModExp(77, -100);
+			ModExp(70, -50f);
+			ModExp(71, -75f);
+			ModExp(77, -100f);
 		}
 		else if (base.c_vomit > 10)
 		{
@@ -6787,7 +6791,7 @@ public class Chara : Card, IPathfindWalker
 
 	public void TrySetEnemy(Chara c)
 	{
-		if ((!IsPC || !EClass.game.config.autoCombat.bDontChangeTarget) && (enemy == null || (EClass.rnd(5) == 0 && Dist(c) <= 1)) && ((!IsPCFaction && !IsPCFactionMinion) || (!c.IsPCFaction && !c.IsPCFactionMinion)) && (hostility != Hostility.Enemy || c.hostility != Hostility.Enemy) && (!c.IsPC || hostility < Hostility.Neutral))
+		if ((!IsPC || !EClass.game.config.autoCombat.bDontChangeTarget) && (enemy == null || (EClass.rnd(5) == 0 && Dist(c) <= 1)) && c != this && ((!IsPCFaction && !IsPCFactionMinion) || (!c.IsPCFaction && !c.IsPCFactionMinion)) && (hostility != Hostility.Enemy || c.hostility != Hostility.Enemy) && (!c.IsPC || hostility < Hostility.Neutral))
 		{
 			SetEnemy(c);
 		}

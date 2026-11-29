@@ -1,14 +1,18 @@
+using System;
+using System.Runtime.Serialization;
 using Newtonsoft.Json;
 
 public class CellEffect : EClass
 {
 	[JsonProperty]
-	public int[] ints = new int[8];
+	public int[] ints = new int[10];
 
 	[JsonProperty]
 	public string[] strs = new string[1];
 
 	public SourceCellEffect.Row _source;
+
+	public Chara _owner;
 
 	public int id
 	{
@@ -130,6 +134,18 @@ public class CellEffect : EClass
 		}
 	}
 
+	public int idOwner
+	{
+		get
+		{
+			return ints[8];
+		}
+		set
+		{
+			ints[8] = value;
+		}
+	}
+
 	public string n1
 	{
 		get
@@ -183,4 +199,25 @@ public class CellEffect : EClass
 	}
 
 	public bool WillFade => id >= 5;
+
+	public Chara Owner
+	{
+		get
+		{
+			if (_owner == null || !_owner.ExistsOnMap)
+			{
+				_owner = ((idOwner != 0) ? EClass._map.FindChara(idOwner) : null);
+			}
+			return _owner;
+		}
+	}
+
+	[OnDeserialized]
+	private void OnDeserialized(StreamingContext context)
+	{
+		if (ints.Length < 10)
+		{
+			Array.Resize(ref ints, 10);
+		}
+	}
 }

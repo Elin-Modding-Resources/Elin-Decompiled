@@ -335,7 +335,7 @@ public class ActMelee : ActBaseAttack
 						{
 							Act.TC.Say((Act.TC.isChara && Act.TC.Chara.IsHostile()) ? "parry_enemy" : "parry");
 							Act.TC.PlaySound("parry");
-							Act.TC.ModExp(ele, 20);
+							Act.TC.ModExp(ele, 20f);
 							parried = true;
 							return;
 						}

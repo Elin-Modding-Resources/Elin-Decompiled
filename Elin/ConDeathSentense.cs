@@ -53,8 +53,12 @@ public class ConDeathSentense : BaseDebuff
 		}
 	}
 
-	public override void OnRemoved()
+	public override void OnStart()
 	{
-		base.OnRemoved();
+		base.OnStart();
+		if (owner.IsPCParty)
+		{
+			EClass.player.TryAbortAutoCombat();
+		}
 	}
 }

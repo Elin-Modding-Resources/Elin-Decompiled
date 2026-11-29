@@ -901,7 +901,7 @@ public class FactionBranch : EClass
 				{
 					m.elements.SetBase(id, 1);
 				}
-				m.ModExp(id, 100);
+				m.ModExp(id, 100f);
 				for (int i = 0; i < h.source.things.Length; i += 2)
 				{
 					string text = h.source.things[i];
@@ -1586,6 +1586,7 @@ public class FactionBranch : EClass
 
 	public void BanishMember(Chara c, bool skipMsg = false, bool sendback = true)
 	{
+		c.memberType = FactionMemberType.Default;
 		if (c.IsPCParty)
 		{
 			EClass.pc.party.RemoveMember(c);

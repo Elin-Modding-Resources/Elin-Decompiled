@@ -94,7 +94,7 @@ public class TraitDrinkMilkMother : TraitDrinkMilk
 				c.PlaySound("ding_potential");
 			}
 			c.PlayEffect("buff");
-			(c.master ?? EClass.pc).ModExp(237, 100);
+			(c.master ?? EClass.pc).ModExp(237, 100f);
 		}
 		else
 		{

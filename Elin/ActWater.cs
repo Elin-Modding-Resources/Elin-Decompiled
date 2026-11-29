@@ -43,7 +43,7 @@ public class ActWater : Act
 		{
 			if (TaskWater.ShouldWater(pos))
 			{
-				Act.CC.ModExp(286, 15);
+				Act.CC.ModExp(286, 15f);
 			}
 			if (!pos.cell.IsTopWater && !pos.cell.IsSnowTile)
 			{

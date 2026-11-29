@@ -38,7 +38,7 @@ public class ActZap : Act
 			{
 				trait.owner.Thing.Identify(Act.CC.IsPCParty);
 			}
-			Act.CC.ModExp(305, 50);
+			Act.CC.ModExp(305, 50f);
 			return true;
 		}
 		Act.CC.Say("nothingHappens");

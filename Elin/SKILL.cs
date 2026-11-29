@@ -1,66 +1,68 @@
 public class SKILL
 {
-	public const int eyeofmind = 134;
-
 	public const int marksman = 133;
 
 	public const int tactics = 132;
 
 	public const int twowield = 131;
 
+	public const int twohand = 130;
+
 	public const int shield = 123;
 
 	public const int armorHeavy = 122;
 
-	public const int weaponCrossbow = 109;
+	public const int weaponScythe = 110;
 
 	public const int weaponBlunt = 111;
 
-	public const int weaponScythe = 110;
+	public const int weaponPolearm = 106;
+
+	public const int weaponCrossbow = 109;
 
 	public const int throwing = 108;
 
+	public const int eyeofmind = 134;
+
 	public const int weaponDagger = 107;
-
-	public const int strategy = 135;
-
-	public const int weaponPolearm = 106;
 
 	public const int armorLight = 120;
 
-	public const int evasion = 150;
+	public const int strategy = 135;
 
 	public const int digging = 230;
 
-	public const int stealth = 152;
-
-	public const int swimming = 200;
-
-	public const int weightlifting = 207;
-
-	public const int spotting = 210;
-
-	public const int mining = 220;
-
-	public const int lumberjack = 225;
-
-	public const int riding = 226;
-
-	public const int parasite = 227;
-
-	public const int milking = 235;
-
-	public const int taming = 237;
-
-	public const int travel = 240;
-
-	public const int music = 241;
+	public const int evasionPlus = 151;
 
 	public const int climbing = 242;
 
 	public const int weaponGun = 105;
 
-	public const int evasionPlus = 151;
+	public const int music = 241;
+
+	public const int travel = 240;
+
+	public const int taming = 237;
+
+	public const int milking = 235;
+
+	public const int evasion = 150;
+
+	public const int parasite = 227;
+
+	public const int lumberjack = 225;
+
+	public const int mining = 220;
+
+	public const int spotting = 210;
+
+	public const int weightlifting = 207;
+
+	public const int swimming = 200;
+
+	public const int stealth = 152;
+
+	public const int riding = 226;
 
 	public const int weaponBow = 104;
 
@@ -68,15 +70,15 @@ public class SKILL
 
 	public const int weaponAxe = 102;
 
-	public const int fireproof = 50;
-
-	public const int acidproof = 51;
-
-	public const int PDR = 55;
+	public const int evasionPerfect = 57;
 
 	public const int EDR = 56;
 
-	public const int evasionPerfect = 57;
+	public const int PDR = 55;
+
+	public const int acidproof = 51;
+
+	public const int fireproof = 50;
 
 	public const int life = 60;
 
@@ -134,7 +136,7 @@ public class SKILL
 
 	public const int gathering = 250;
 
-	public const int twohand = 130;
+	public const int anatomy = 290;
 
 	public const int blacksmith = 256;
 
@@ -146,7 +148,7 @@ public class SKILL
 
 	public const int eleChaos = 920;
 
-	public const int eleMagic = 921;
+	public const int carpentry = 255;
 
 	public const int eleEther = 922;
 
@@ -172,27 +174,27 @@ public class SKILL
 
 	public const int resPoison = 955;
 
-	public const int resDecay = 970;
-
-	public const int carpentry = 255;
-
-	public const int resDamage = 971;
+	public const int resCat = 973;
 
 	public const int resCurse = 972;
 
-	public const int resCat = 973;
+	public const int resDamage = 971;
+
+	public const int resDecay = 970;
 
 	public const int resImpact = 965;
 
-	public const int eleNether = 916;
-
 	public const int resCut = 964;
 
-	public const int resEther = 962;
+	public const int eleNether = 916;
+
+	public const int resAcid = 963;
 
 	public const int resMagic = 961;
 
 	public const int resHoly = 960;
+
+	public const int resChaos = 959;
 
 	public const int resNerve = 958;
 
@@ -200,21 +202,23 @@ public class SKILL
 
 	public const int resNether = 956;
 
-	public const int resAcid = 963;
+	public const int resEther = 962;
 
 	public const int elePoison = 915;
 
-	public const int resChaos = 959;
+	public const int eleMagic = 921;
 
 	public const int eleDarkness = 913;
+
+	public const int alchemy = 257;
+
+	public const int sculpture = 258;
+
+	public const int jewelry = 259;
 
 	public const int weaving = 260;
 
 	public const int handicraft = 261;
-
-	public const int eleMind = 914;
-
-	public const int alchemy = 257;
 
 	public const int lockpicking = 280;
 
@@ -222,15 +226,13 @@ public class SKILL
 
 	public const int reading = 285;
 
-	public const int farming = 286;
+	public const int eleMind = 914;
 
 	public const int cooking = 287;
 
 	public const int building = 288;
 
-	public const int jewelry = 259;
-
-	public const int anatomy = 290;
+	public const int appraising = 289;
 
 	public const int negotiation = 291;
 
@@ -238,56 +240,54 @@ public class SKILL
 
 	public const int disarmTrap = 293;
 
-	public const int appraising = 289;
+	public const int farming = 286;
 
 	public const int meditation = 301;
 
-	public const int eleLightning = 912;
-
-	public const int eleCold = 911;
-
 	public const int eleFire = 910;
-
-	public const int env = 313;
 
 	public const int regeneration = 300;
 
-	public const int fun = 312;
+	public const int eleCold = 911;
 
-	public const int bladder = 311;
+	public const int eleLightning = 912;
+
+	public const int fun = 312;
 
 	public const int hygine = 310;
 
-	public const int sculpture = 258;
+	public const int bladder = 311;
 
 	public const int faith = 306;
 
-	public const int controlmana = 302;
-
-	public const int manaCapacity = 303;
+	public const int magicDevice = 305;
 
 	public const int casting = 304;
 
-	public const int magicDevice = 305;
+	public const int manaCapacity = 303;
+
+	public const int controlmana = 302;
 
 	public const int memorization = 307;
 
+	public const int env = 313;
+
 	public static readonly int[] IDS = new int[136]
 	{
-		134, 133, 132, 131, 123, 122, 109, 111, 110, 108,
-		107, 135, 106, 120, 150, 230, 152, 200, 207, 210,
-		220, 225, 226, 227, 235, 237, 240, 241, 242, 105,
-		151, 104, 68, 102, 50, 51, 55, 56, 57, 60,
-		61, 62, 64, 65, 66, 67, 245, 70, 71, 72,
-		73, 101, 100, 94, 93, 92, 91, 103, 90, 79,
-		78, 77, 76, 75, 74, 80, 250, 130, 256, 917,
-		918, 919, 920, 921, 922, 923, 924, 925, 926, 927,
-		950, 951, 952, 953, 954, 955, 970, 255, 971, 972,
-		973, 965, 916, 964, 962, 961, 960, 958, 957, 956,
-		963, 915, 959, 913, 260, 261, 914, 257, 280, 281,
-		285, 286, 287, 288, 259, 290, 291, 292, 293, 289,
-		301, 912, 911, 910, 313, 300, 312, 311, 310, 258,
-		306, 302, 303, 304, 305, 307
+		133, 132, 131, 130, 123, 122, 110, 111, 106, 109,
+		108, 134, 107, 120, 135, 230, 151, 242, 105, 241,
+		240, 237, 235, 150, 227, 225, 220, 210, 207, 200,
+		152, 226, 104, 68, 102, 57, 56, 55, 51, 50,
+		60, 61, 62, 64, 65, 66, 67, 245, 70, 71,
+		72, 73, 101, 100, 94, 93, 92, 91, 103, 90,
+		79, 78, 77, 76, 75, 74, 80, 250, 290, 256,
+		917, 918, 919, 920, 255, 922, 923, 924, 925, 926,
+		927, 950, 951, 952, 953, 954, 955, 973, 972, 971,
+		970, 965, 964, 916, 963, 961, 960, 959, 958, 957,
+		956, 962, 915, 921, 913, 257, 258, 259, 260, 261,
+		280, 281, 285, 914, 287, 288, 289, 291, 292, 293,
+		286, 301, 910, 300, 911, 912, 312, 310, 311, 306,
+		305, 304, 303, 302, 307, 313
 	};
 }
 public class Skill : Element

@@ -198,7 +198,8 @@ public class TraitDrink : Trait
 				idEle = IdEle,
 				n1 = N1,
 				isBlessed = (owner.blessedState >= BlessedState.Blessed),
-				isCursed = (owner.blessedState <= BlessedState.Cursed)
+				isCursed = (owner.blessedState <= BlessedState.Cursed),
+				idOwner = c.uid
 			};
 			if (IdEffect == EffectId.TransBlood)
 			{
