@@ -107,7 +107,7 @@ public struct Version
 		}
 		if (major == v.major)
 		{
-			return minor >= 21;
+			return v.minor >= 21;
 		}
 		return false;
 	}
