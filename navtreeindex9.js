@@ -1,5 +1,6 @@
 var NAVTREEINDEX9 =
 {
+"HealSource_8cs.html#a3111b7c56697622ac9831636c9d40f0bac429fde8b1b986d42f84ba63dbfef6ac":[2,0,0,662,0,2],
 "HealSource_8cs_source.html":[2,0,0,662],
 "HeuristicFormula_8cs.html":[2,0,0,0,1],
 "HeuristicFormula_8cs.html#a53b8d14b2d24c1ec77f42620b2171e4f":[2,0,0,0,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "IInspect_8cs.html":[2,0,0,723],
 "IInspect_8cs_source.html":[2,0,0,723],
 "IModConfig_8cs.html":[2,0,0,724],
-"IModConfig_8cs_source.html":[2,0,0,724],
-"IMouseHint_8cs.html":[2,0,0,725]
+"IModConfig_8cs_source.html":[2,0,0,724]
 };

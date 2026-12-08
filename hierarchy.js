@@ -146,7 +146,9 @@ var hierarchy =
     [ "BLOCK", "classBLOCK.html", null ],
     [ "ColorProfile.BlockColors", "classColorProfile_1_1BlockColors.html", null ],
     [ "Element.BonusInfo", "classElement_1_1BonusInfo.html", null ],
-    [ "Net.BookData", "classNet_1_1BookData.html", null ],
+    [ "ENet.BookData", null, [
+      [ "Net.BookData", "classNet_1_1BookData.html", null ]
+    ] ],
     [ "BookList", "classBookList.html", null ],
     [ "BottleMessageList", "classBottleMessageList.html", null ],
     [ "Window.Setting.BottomAction", "classWindow_1_1Setting_1_1BottomAction.html", null ],
@@ -179,7 +181,9 @@ var hierarchy =
     [ "POIMap.Cell", "classPOIMap_1_1Cell.html", null ],
     [ "CellDetail", "classCellDetail.html", null ],
     [ "CharaExtension", "classCharaExtension.html", null ],
-    [ "Net.ChatLog", "classNet_1_1ChatLog.html", null ],
+    [ "ENet.ChatLog", null, [
+      [ "Net.ChatLog", "classNet_1_1ChatLog.html", null ]
+    ] ],
     [ "CheckExtension", "classCheckExtension.html", null ],
     [ "CINT", "classCINT.html", null ],
     [ "ClassCache< T >", "classClassCache.html", null ],
@@ -194,6 +198,7 @@ var hierarchy =
     [ "CMOD", "classCMOD.html", null ],
     [ "COBJ", "classCOBJ.html", null ],
     [ "TableData.Col", "classTableData_1_1Col.html", null ],
+    [ "GameSetting.UISetting.OrbitColor.COLOR", "classGameSetting_1_1UISetting_1_1OrbitColor_1_1COLOR.html", null ],
     [ "ColorComparer", "classColorComparer.html", null ],
     [ "ColorConverter", "classColorConverter.html", null ],
     [ "Empyrean.Utils.Colorist", "classEmpyrean_1_1Utils_1_1Colorist.html", null ],
@@ -233,7 +238,8 @@ var hierarchy =
     ] ],
     [ "CoreRef.DefaultRoof", "classCoreRef_1_1DefaultRoof.html", null ],
     [ "DefaultSerializationBinder", null, [
-      [ "GameSerializationBinder", "classGameSerializationBinder.html", null ]
+      [ "GameSerializationBinder", "classGameSerializationBinder.html", null ],
+      [ "ImportSerializationBinder", "classImportSerializationBinder.html", null ]
     ] ],
     [ "DesignationList< TaskBuild >", "classDesignationList.html", null ],
     [ "DesignationList< TaskCut >", "classDesignationList.html", null ],
@@ -248,8 +254,6 @@ var hierarchy =
       [ "SpatialManager.GlobalSpatialList", "classSpatialManager_1_1GlobalSpatialList.html", null ]
     ] ],
     [ "DOMAIN", "classDOMAIN.html", null ],
-    [ "Net.DownloadCahce", "classNet_1_1DownloadCahce.html", null ],
-    [ "Net.DownloadMeta", "classNet_1_1DownloadMeta.html", null ],
     [ "DragItemCard.DragInfo", "classDragItemCard_1_1DragInfo.html", null ],
     [ "DramaChoice", "classDramaChoice.html", null ],
     [ "DramaInvokeDetail", "classDramaInvokeDetail.html", null ],
@@ -2251,8 +2255,8 @@ var hierarchy =
       [ "ZoneEventManager", "classZoneEventManager.html", null ],
       [ "ZoneExportData", "classZoneExportData.html", null ],
       [ "ZoneInstance", "classZoneInstance.html", [
-        [ "ZoneInsstanceMoongate", "classZoneInsstanceMoongate.html", null ],
         [ "ZoneInstanceBout", "classZoneInstanceBout.html", null ],
+        [ "ZoneInstanceMoongate", "classZoneInstanceMoongate.html", null ],
         [ "ZoneInstanceRandomQuest", "classZoneInstanceRandomQuest.html", [
           [ "ZoneInstanceDefense", "classZoneInstanceDefense.html", null ],
           [ "ZoneInstanceMusic", "classZoneInstanceMusic.html", null ],
@@ -2764,6 +2768,7 @@ var hierarchy =
           [ "LayerMiniGame", "classLayerMiniGame.html", null ],
           [ "LayerMod", "classLayerMod.html", null ],
           [ "LayerModConfig", "classLayerModConfig.html", null ],
+          [ "LayerMoongate", "classLayerMoongate.html", null ],
           [ "LayerNewZone", "classLayerNewZone.html", null ],
           [ "LayerNewspaper", "classLayerNewspaper.html", null ],
           [ "LayerPause", "classLayerPause.html", null ],
@@ -2790,6 +2795,7 @@ var hierarchy =
           [ "LayerUploader", "classLayerUploader.html", null ],
           [ "LayerWidget", "classLayerWidget.html", null ],
           [ "LayerWorldSetting", "classLayerWorldSetting.html", null ],
+          [ "LayerWriteLetter", "classLayerWriteLetter.html", null ],
           [ "UI", "classUI.html", null ],
           [ "UIInspector", "classUIInspector.html", null ]
         ] ]
@@ -2839,6 +2845,9 @@ var hierarchy =
     [ "GameSetting.RenderSetting.MapBGSetting", "classGameSetting_1_1RenderSetting_1_1MapBGSetting.html", null ],
     [ "MapExportSetting", "classMapExportSetting.html", null ],
     [ "ZoneBlueprint.MapGenSetting", "structZoneBlueprint_1_1MapGenSetting.html", null ],
+    [ "ENet.MapMeta", null, [
+      [ "Net.DownloadMeta", "classNet_1_1DownloadMeta.html", null ]
+    ] ],
     [ "MapPiece.MapPath", "classMapPiece_1_1MapPath.html", null ],
     [ "MaskableGraphic", null, [
       [ "PrimitiveUI.PrimitiveCanvas", "classPrimitiveUI_1_1PrimitiveCanvas.html", null ]
@@ -3120,6 +3129,7 @@ var hierarchy =
       [ "UIItem", "classUIItem.html", [
         [ "ItemCulture", "classItemCulture.html", null ],
         [ "ItemGeneral", "classItemGeneral.html", null ],
+        [ "ItemMoongate", "classItemMoongate.html", null ],
         [ "ItemResearch", "classItemResearch.html", null ]
       ] ],
       [ "UIListDragItem", "classUIListDragItem.html", null ],
@@ -3179,6 +3189,7 @@ var hierarchy =
     ] ],
     [ "Layer.Option", "classLayer_1_1Option.html", null ],
     [ "UICurrency.Options", "classUICurrency_1_1Options.html", null ],
+    [ "GameSetting.UISetting.OrbitColor", "classGameSetting_1_1UISetting_1_1OrbitColor.html", null ],
     [ "CoreRef.OrbitIcons", "classCoreRef_1_1OrbitIcons.html", null ],
     [ "CoreConfig.OtherSetting", "classCoreConfig_1_1OtherSetting.html", null ],
     [ "LayerInteraction.Page", "classLayerInteraction_1_1Page.html", null ],
@@ -3481,6 +3492,9 @@ var hierarchy =
     [ "CoreDebug.StartSetting", "classCoreDebug_1_1StartSetting.html", null ],
     [ "GameSetting.StartSetting", "classGameSetting_1_1StartSetting.html", null ],
     [ "CoreRef.StateIcons", "classCoreRef_1_1StateIcons.html", null ],
+    [ "Stream", null, [
+      [ "IO.LimitedStream", "classIO_1_1LimitedStream.html", null ]
+    ] ],
     [ "PrimitiveUI.StrokeStyle", "classPrimitiveUI_1_1StrokeStyle.html", null ],
     [ "SubPassData", "classSubPassData.html", null ],
     [ "UIInventory.Tab", "classUIInventory_1_1Tab.html", null ],
@@ -3586,7 +3600,9 @@ var hierarchy =
     [ "UPair< T >", "classUPair.html", null ],
     [ "Util", "classUtil.html", null ],
     [ "Version", "structVersion.html", null ],
-    [ "Net.VoteLog", "classNet_1_1VoteLog.html", null ],
+    [ "ENet.VoteLog", null, [
+      [ "Net.VoteLog", "classNet_1_1VoteLog.html", null ]
+    ] ],
     [ "Wall", "structWall.html", null ],
     [ "Weather.WeatherForecast", "classWeather_1_1WeatherForecast.html", null ],
     [ "GameSetting.WeatherSetting", "classGameSetting_1_1WeatherSetting.html", null ],

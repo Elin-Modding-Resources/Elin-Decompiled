@@ -4,6 +4,8 @@ var GameSetting_8cs =
     [ "GameSetting.TransData", "classGameSetting_1_1TransData.html", "classGameSetting_1_1TransData" ],
     [ "GameSetting.AudioSetting", "classGameSetting_1_1AudioSetting.html", "classGameSetting_1_1AudioSetting" ],
     [ "GameSetting.UISetting", "classGameSetting_1_1UISetting.html", "classGameSetting_1_1UISetting" ],
+    [ "GameSetting.UISetting.OrbitColor", "classGameSetting_1_1UISetting_1_1OrbitColor.html", "classGameSetting_1_1UISetting_1_1OrbitColor" ],
+    [ "GameSetting.UISetting.OrbitColor.COLOR", "classGameSetting_1_1UISetting_1_1OrbitColor_1_1COLOR.html", "classGameSetting_1_1UISetting_1_1OrbitColor_1_1COLOR" ],
     [ "GameSetting.RenderSetting", "classGameSetting_1_1RenderSetting.html", "classGameSetting_1_1RenderSetting" ],
     [ "GameSetting.RenderSetting.ZSetting", "classGameSetting_1_1RenderSetting_1_1ZSetting.html", "classGameSetting_1_1RenderSetting_1_1ZSetting" ],
     [ "GameSetting.RenderSetting.AnimeSetting", "classGameSetting_1_1RenderSetting_1_1AnimeSetting.html", "classGameSetting_1_1RenderSetting_1_1AnimeSetting" ],

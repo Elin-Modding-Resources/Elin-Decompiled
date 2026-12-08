@@ -1,5 +1,16 @@
 var NAVTREEINDEX52 =
 {
+"classConEntangle.html#ae77d05cda6139fa2f75bd4d5f1caec4c":[1,0,344,1],
+"classConEuphoric.html":[1,0,345],
+"classConExcommunication.html":[1,0,346],
+"classConExcommunication.html#a8d8f6da32338bc0bf6c40bf2e2d07cf4":[1,0,346,0],
+"classConExcommunication.html#a91a2fc70525688f3aa694564f7fc8755":[1,0,346,1],
+"classConExcommunication.html#aeb4b487f70e6a73064577459f103e21d":[1,0,346,2],
+"classConFaint.html":[1,0,347],
+"classConFaint.html#ad53e4873652814051e91b7e246c506b8":[1,0,347,2],
+"classConFaint.html#ae47670ce05a674f1bf38e90f91f29332":[1,0,347,3],
+"classConFaint.html#aecd51ad518af16f3d9464e0f411e9f89":[1,0,347,1],
+"classConFaint.html#aef568ab75891909a590d9e28b16dfbba":[1,0,347,0],
 "classConFaint.html#af1b0ffdfabf49bb3a522d815b9dd5a94":[1,0,347,4],
 "classConFear.html":[1,0,348],
 "classConFear.html#a633b53ed6271f550bff1c2b21bef1b15":[1,0,348,0],
@@ -238,16 +249,5 @@ var NAVTREEINDEX52 =
 "classConWeapon.html#a19d89d5302482a64ba0fc4ca9a5547bd":[1,0,429,4],
 "classConWeapon.html#a67f041b4924a9b7714b9f6c23f5f71df":[1,0,429,6],
 "classConWeapon.html#a78014d205880f0aff39457469afc0272":[1,0,429,0],
-"classConWeapon.html#a83c2446cdf2064c5a5024bff09a8bfea":[1,0,429,5],
-"classConWeapon.html#ae39082a80649916c8d37d8f6ceaea2b8":[1,0,429,1],
-"classConWeapon.html#ae56b62ab1b833b2c37e0188105a7b202":[1,0,429,3],
-"classConWeapon.html#afa5c3bdf235e8f8bc9e64c28ec120006":[1,0,429,2],
-"classConWet.html":[1,0,430],
-"classConWet.html#a06230376e3e51455384ee8e0581ff506":[1,0,430,4],
-"classConWet.html#a932a2c1be321764e1dd1910956ec68ee":[1,0,430,2],
-"classConWet.html#aa3870f2c1fdbf51345e087e460013891":[1,0,430,1],
-"classConWet.html#aeee74cc0eef973f46565fed93e932c8d":[1,0,430,0],
-"classConWet.html#aefa09eb61bd604b8c38a56cf8d36e6ee":[1,0,430,3],
-"classConWrath.html":[1,0,431],
-"classConWrath.html#a615e3e7df72c9db31fccfa40b5cade41":[1,0,431,2]
+"classConWeapon.html#a83c2446cdf2064c5a5024bff09a8bfea":[1,0,429,5]
 };

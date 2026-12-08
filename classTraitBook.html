@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.364.1 Nightly</span>
+   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.365 Nightly</span>
    </div>
   </td>
  </tr>
@@ -91,6 +91,7 @@ $(document).ready(function(){initNavTree('classTraitBook.html',''); initResizabl
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#properties">Properties</a> &#124;
 <a href="classTraitBook-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">TraitBook Class Reference</div></div>
@@ -124,6 +125,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a18586bbf8c3c844aa673755a8a5bc8fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5221e67f4814bb1aecd73c548e83d43d"><td class="memItemLeft" align="right" valign="top">override void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTraitBook.html#a5221e67f4814bb1aecd73c548e83d43d">OnRead</a> (<a class="el" href="classChara.html">Chara</a> c)</td></tr>
 <tr class="separator:a5221e67f4814bb1aecd73c548e83d43d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7918b9008895776268c0ec0b9623f804"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTraitBook.html#a7918b9008895776268c0ec0b9623f804">SetNetBook</a> (<a class="el" href="classNet_1_1BookData.html">Net.BookData</a> b)</td></tr>
+<tr class="separator:a7918b9008895776268c0ec0b9623f804"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classTraitScroll"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classTraitScroll')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classTraitScroll.html">TraitScroll</a></td></tr>
 <tr class="memitem:a0e073abdcec7d8ab46d4835511d90bc0 inherit pub_methods_classTraitScroll"><td class="memItemLeft" align="right" valign="top">override <a class="el" href="classSourceElement_1_1Row.html">SourceElement.Row</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTraitScroll.html#a0e073abdcec7d8ab46d4835511d90bc0">GetRefElement</a> ()</td></tr>
 <tr class="separator:a0e073abdcec7d8ab46d4835511d90bc0 inherit pub_methods_classTraitScroll"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -342,6 +345,11 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:aab6a3b0ebcf39f0e3e2e1902d3c7f7eb inherit pub_methods_classTrait"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4b04ca74c54bb2fad488c295278265dd inherit pub_methods_classTrait"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classThing.html">Thing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTrait.html#a4b04ca74c54bb2fad488c295278265dd">CreateStock</a> ()</td></tr>
 <tr class="separator:a4b04ca74c54bb2fad488c295278265dd inherit pub_methods_classTrait"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a6180930017786349fc5e64baf169ff62"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBookList_1_1Item.html">BookList.Item</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTraitBook.html#a6180930017786349fc5e64baf169ff62">GetNetItem</a> (<a class="el" href="classBookList_1_1Item.html">BookList.Item</a> <a class="el" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>)</td></tr>
+<tr class="separator:a6180930017786349fc5e64baf169ff62"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -753,7 +761,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00001">1</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00005">5</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="aea450206978dd2aca9fd6a4ce36ab468" name="aea450206978dd2aca9fd6a4ce36ab468"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aea450206978dd2aca9fd6a4ce36ab468">&#9670;&#160;</a></span>CanStackTo()</h2>
@@ -781,14 +789,86 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classTrait.html#a4b2d59088504ce0145c3096fb99645fc">Trait</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00021">21</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   22</span>    {</div>
-<div class="line"><span class="lineno">   23</span>        <span class="keywordflow">return</span> to.<a class="code hl_function" href="classCard.html#a7bce49851a4520966a9c6ecd8f7b60ea">GetStr</a>(53) == <a class="code hl_property" href="classTraitBook.html#ab8f2a6b72ddd8dde717f425e076ca20c">IdItem</a>;</div>
-<div class="line"><span class="lineno">   24</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00025">25</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   26</span>    {</div>
+<div class="line"><span class="lineno">   27</span>        <span class="keywordflow">if</span> (to.<a class="code hl_function" href="classCard.html#a7bce49851a4520966a9c6ecd8f7b60ea">GetStr</a>(53) == <a class="code hl_property" href="classTraitBook.html#ab8f2a6b72ddd8dde717f425e076ca20c">IdItem</a>)</div>
+<div class="line"><span class="lineno">   28</span>        {</div>
+<div class="line"><span class="lineno">   29</span>            <span class="keywordflow">return</span> to.<a class="code hl_function" href="classCard.html#a7bce49851a4520966a9c6ecd8f7b60ea">GetStr</a>(56) == <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#a7bce49851a4520966a9c6ecd8f7b60ea">GetStr</a>(56);</div>
+<div class="line"><span class="lineno">   30</span>        }</div>
+<div class="line"><span class="lineno">   31</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   32</span>    }</div>
 <div class="ttc" id="aclassCard_html_a7bce49851a4520966a9c6ecd8f7b60ea"><div class="ttname"><a href="classCard.html#a7bce49851a4520966a9c6ecd8f7b60ea">Card.GetStr</a></div><div class="ttdeci">string GetStr(string id, string defaultStr=null)</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l02607">Card.cs:2607</a></div></div>
-<div class="ttc" id="aclassTraitBook_html_ab8f2a6b72ddd8dde717f425e076ca20c"><div class="ttname"><a href="classTraitBook.html#ab8f2a6b72ddd8dde717f425e076ca20c">TraitBook.IdItem</a></div><div class="ttdeci">string IdItem</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00005">TraitBook.cs:5</a></div></div>
+<div class="ttc" id="aclassTraitBook_html_ab8f2a6b72ddd8dde717f425e076ca20c"><div class="ttname"><a href="classTraitBook.html#ab8f2a6b72ddd8dde717f425e076ca20c">TraitBook.IdItem</a></div><div class="ttdeci">string IdItem</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00009">TraitBook.cs:9</a></div></div>
+<div class="ttc" id="aclassTrait_html_ac0d6248b0468917710ad9bc9020f8e35"><div class="ttname"><a href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">Trait.owner</a></div><div class="ttdeci">Card owner</div><div class="ttdef"><b>Definition:</b> <a href="Trait_8cs_source.html#l00028">Trait.cs:28</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Card_8cs_source.html#l02607">Card.GetStr()</a>, and <a class="el" href="TraitBook_8cs_source.html#l00005">IdItem</a>.</p>
+<p class="reference">References <a class="el" href="Card_8cs_source.html#l02607">Card.GetStr()</a>, <a class="el" href="TraitBook_8cs_source.html#l00009">IdItem</a>, and <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>.</p>
+
+</div>
+</div>
+<a id="a6180930017786349fc5e64baf169ff62" name="a6180930017786349fc5e64baf169ff62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6180930017786349fc5e64baf169ff62">&#9670;&#160;</a></span>GetNetItem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classBookList_1_1Item.html">BookList.Item</a> TraitBook.GetNetItem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classBookList_1_1Item.html">BookList::Item</a>&#160;</td>
+          <td class="paramname"><em>item</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00097">97</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   98</span>    {</div>
+<div class="line"><span class="lineno">   99</span>        <span class="keywordtype">string</span> str = <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#a7bce49851a4520966a9c6ecd8f7b60ea">GetStr</a>(56);</div>
+<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">if</span> (str.IsEmpty() || !<a class="code hl_class" href="classNet.html">Net</a>.<a class="code hl_property" href="classNet.html#a232c068b2b788fee7836890d2fa0f776">UGC</a> || !<a class="code hl_class" href="classNet.html">Net</a>.<a class="code hl_function" href="classNet.html#a513217edfd7fb7d93f6c10036e2eb382">IsFeatureEnabled</a>(<span class="stringliteral">&quot;book&quot;</span>))</div>
+<div class="line"><span class="lineno">  101</span>        {</div>
+<div class="line"><span class="lineno">  102</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>;</div>
+<div class="line"><span class="lineno">  103</span>        }</div>
+<div class="line"><span class="lineno">  104</span>        <span class="keywordtype">string</span>[] array = str.Split(<span class="keyword">new</span> <span class="keywordtype">char</span>[1] { <span class="charliteral">&#39;\n&#39;</span> }, 3);</div>
+<div class="line"><span class="lineno">  105</span>        <span class="keywordflow">if</span> (array.Length != 3)</div>
+<div class="line"><span class="lineno">  106</span>        {</div>
+<div class="line"><span class="lineno">  107</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>;</div>
+<div class="line"><span class="lineno">  108</span>        }</div>
+<div class="line"><span class="lineno">  109</span>        List&lt;string&gt; list = <span class="keyword">new</span> List&lt;string&gt; { <span class="stringliteral">&quot;&quot;</span>, <span class="stringliteral">&quot;&quot;</span> };</div>
+<div class="line"><span class="lineno">  110</span>        <span class="keywordtype">string</span>[] array2 = array[2].Split(<span class="keyword">new</span> <span class="keywordtype">char</span>[1] { <span class="charliteral">&#39;\n&#39;</span> }, 14);</div>
+<div class="line"><span class="lineno">  111</span>        array2[^1] = <span class="keywordtype">string</span>.Join(<span class="charliteral">&#39; &#39;</span>, array2[^1].Split(<span class="keyword">new</span> <span class="keywordtype">char</span>[1] { <span class="charliteral">&#39;\n&#39;</span> }, StringSplitOptions.RemoveEmptyEntries));</div>
+<div class="line"><span class="lineno">  112</span>        list.Add(<span class="stringliteral">&quot;{center}&quot;</span>);</div>
+<div class="line"><span class="lineno">  113</span>        list.AddRange(array2.Select((<span class="keywordtype">string</span> l) =&gt; (!l.IsEmpty()) ? Sanitize(l) : <span class="stringliteral">&quot;&quot;</span>));</div>
+<div class="line"><span class="lineno">  114</span>        list.Add(<span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  115</span>        list.Add(array[1].IsEmpty() ? <span class="stringliteral">&quot;unknownAuthor&quot;</span>.lang() : Sanitize(array[1]));</div>
+<div class="line"><span class="lineno">  116</span>        <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_class" href="classBookList_1_1Item.html">BookList.Item</a></div>
+<div class="line"><span class="lineno">  117</span>        {</div>
+<div class="line"><span class="lineno">  118</span>            <span class="keywordtype">id</span> = <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.id,</div>
+<div class="line"><span class="lineno">  119</span>            skin = <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.skin,</div>
+<div class="line"><span class="lineno">  120</span>            <a class="code hl_variable" href="UIBook_8cs.html#a270e3896fe3ee5b1a258e8c8091a1945">title</a> = <span class="stringliteral">&quot;&quot;</span>,</div>
+<div class="line"><span class="lineno">  121</span>            author = <span class="stringliteral">&quot;&quot;</span>,</div>
+<div class="line"><span class="lineno">  122</span>            lines = list.ToArray()</div>
+<div class="line"><span class="lineno">  123</span>        };</div>
+<div class="line"><span class="lineno">  124</span>        <span class="keyword">static</span> <span class="keywordtype">string</span> Sanitize(<span class="keywordtype">string</span> t)</div>
+<div class="line"><span class="lineno">  125</span>        {</div>
+<div class="line"><span class="lineno">  126</span>            <span class="keywordflow">return</span> <span class="stringliteral">&quot;\u200b&quot;</span> + t.Replace(<span class="stringliteral">&quot;#&quot;</span>, <span class="stringliteral">&quot;#\u200b&quot;</span>).Replace(<span class="stringliteral">&quot;&lt;&quot;</span>, <span class="stringliteral">&quot;&lt;\u200b&quot;</span>);</div>
+<div class="line"><span class="lineno">  127</span>        }</div>
+<div class="line"><span class="lineno">  128</span>    }</div>
+<div class="ttc" id="aContainerFlag_8cs_html_a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc"><div class="ttname"><a href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">ContainerFlag.item</a></div><div class="ttdeci">@ item</div></div>
+<div class="ttc" id="aUIBook_8cs_html_a270e3896fe3ee5b1a258e8c8091a1945"><div class="ttname"><a href="UIBook_8cs.html#a270e3896fe3ee5b1a258e8c8091a1945">title</a></div><div class="ttdeci">item3. title</div><div class="ttdef"><b>Definition:</b> <a href="UIBook_8cs_source.html#l00640">UIBook.cs:640</a></div></div>
+<div class="ttc" id="aclassBookList_1_1Item_html"><div class="ttname"><a href="classBookList_1_1Item.html">BookList.Item</a></div><div class="ttdef"><b>Definition:</b> <a href="BookList_8cs_source.html#l00009">BookList.cs:10</a></div></div>
+<div class="ttc" id="aclassNet_html"><div class="ttname"><a href="classNet.html">Net</a></div><div class="ttdef"><b>Definition:</b> <a href="Net_8cs_source.html#l00010">Net.cs:11</a></div></div>
+<div class="ttc" id="aclassNet_html_a232c068b2b788fee7836890d2fa0f776"><div class="ttname"><a href="classNet.html#a232c068b2b788fee7836890d2fa0f776">Net.UGC</a></div><div class="ttdeci">static bool UGC</div><div class="ttdef"><b>Definition:</b> <a href="Net_8cs_source.html#l00129">Net.cs:130</a></div></div>
+<div class="ttc" id="aclassNet_html_a513217edfd7fb7d93f6c10036e2eb382"><div class="ttname"><a href="classNet.html#a513217edfd7fb7d93f6c10036e2eb382">Net.IsFeatureEnabled</a></div><div class="ttdeci">static bool IsFeatureEnabled(string f)</div><div class="ttdef"><b>Definition:</b> <a href="Net_8cs_source.html#l00175">Net.cs:175</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="Card_8cs_source.html#l02607">Card.GetStr()</a>, <a class="el" href="Net_8cs_source.html#l00175">Net.IsFeatureEnabled()</a>, <a class="el" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, <a class="el" href="UIBook_8cs_source.html#l00640">title</a>, and <a class="el" href="Net_8cs_source.html#l00130">Net.UGC</a>.</p>
 
 </div>
 </div>
@@ -820,28 +900,27 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented in <a class="el" href="classTraitParchmentBottle.html#ab53b457227f881574f9d4dd876051b74">TraitParchmentBottle</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00026">26</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   27</span>    {</div>
-<div class="line"><span class="lineno">   28</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1) != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">   29</span>        {</div>
-<div class="line"><span class="lineno">   30</span>            <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(53, <a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1));</div>
-<div class="line"><span class="lineno">   31</span>        }</div>
-<div class="line"><span class="lineno">   32</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_property" href="classTraitBook.html#ab8f2a6b72ddd8dde717f425e076ca20c">IdItem</a>.IsEmpty())</div>
-<div class="line"><span class="lineno">   33</span>        {</div>
-<div class="line"><span class="lineno">   34</span>            <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(53, <a class="code hl_class" href="classBookList.html">BookList</a>.<a class="code hl_function" href="classBookList.html#a981eaa16191524e3acd51790950a8e13">GetRandomItem</a>(<a class="code hl_property" href="classTraitBook.html#a0a1171837e959a3a759bc04126b5fec6">IdCat</a>).<a class="code hl_variable" href="classBookList_1_1Item.html#ac849648b68f648e3c8c639c064123bd6">id</a>);</div>
-<div class="line"><span class="lineno">   35</span>        }</div>
-<div class="line"><span class="lineno">   36</span>        owner.idSkin = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.skin;</div>
-<div class="line"><span class="lineno">   37</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00034">34</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   35</span>    {</div>
+<div class="line"><span class="lineno">   36</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1) != <span class="keyword">null</span>)</div>
+<div class="line"><span class="lineno">   37</span>        {</div>
+<div class="line"><span class="lineno">   38</span>            <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(53, <a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1));</div>
+<div class="line"><span class="lineno">   39</span>        }</div>
+<div class="line"><span class="lineno">   40</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_property" href="classTraitBook.html#ab8f2a6b72ddd8dde717f425e076ca20c">IdItem</a>.IsEmpty())</div>
+<div class="line"><span class="lineno">   41</span>        {</div>
+<div class="line"><span class="lineno">   42</span>            <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(53, <a class="code hl_class" href="classBookList.html">BookList</a>.<a class="code hl_function" href="classBookList.html#a981eaa16191524e3acd51790950a8e13">GetRandomItem</a>(<a class="code hl_property" href="classTraitBook.html#a0a1171837e959a3a759bc04126b5fec6">IdCat</a>).<a class="code hl_variable" href="classBookList_1_1Item.html#ac849648b68f648e3c8c639c064123bd6">id</a>);</div>
+<div class="line"><span class="lineno">   43</span>        }</div>
+<div class="line"><span class="lineno">   44</span>        owner.idSkin = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.skin;</div>
+<div class="line"><span class="lineno">   45</span>    }</div>
 <div class="ttc" id="aclassBookList_1_1Item_html_ac849648b68f648e3c8c639c064123bd6"><div class="ttname"><a href="classBookList_1_1Item.html#ac849648b68f648e3c8c639c064123bd6">BookList.Item.id</a></div><div class="ttdeci">string id</div><div class="ttdef"><b>Definition:</b> <a href="BookList_8cs_source.html#l00017">BookList.cs:17</a></div></div>
 <div class="ttc" id="aclassBookList_html"><div class="ttname"><a href="classBookList.html">BookList</a></div><div class="ttdef"><b>Definition:</b> <a href="BookList_8cs_source.html#l00007">BookList.cs:8</a></div></div>
 <div class="ttc" id="aclassBookList_html_a981eaa16191524e3acd51790950a8e13"><div class="ttname"><a href="classBookList.html#a981eaa16191524e3acd51790950a8e13">BookList.GetRandomItem</a></div><div class="ttdeci">static Item GetRandomItem(string idCat=&quot;Book&quot;)</div><div class="ttdef"><b>Definition:</b> <a href="BookList_8cs_source.html#l00089">BookList.cs:89</a></div></div>
 <div class="ttc" id="aclassCard_html_aace9260c6f214f00e77571b9e85b458a"><div class="ttname"><a href="classCard.html#aace9260c6f214f00e77571b9e85b458a">Card.SetStr</a></div><div class="ttdeci">void SetStr(string id, string value=null)</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l02612">Card.cs:2612</a></div></div>
-<div class="ttc" id="aclassTraitBook_html_a0a1171837e959a3a759bc04126b5fec6"><div class="ttname"><a href="classTraitBook.html#a0a1171837e959a3a759bc04126b5fec6">TraitBook.IdCat</a></div><div class="ttdeci">string IdCat</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00007">TraitBook.cs:8</a></div></div>
-<div class="ttc" id="aclassTraitBook_html_abcc6a9c538ad2a8ea014d3697b088ede"><div class="ttname"><a href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">TraitBook.Item</a></div><div class="ttdeci">virtual BookList.Item Item</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00019">TraitBook.cs:19</a></div></div>
+<div class="ttc" id="aclassTraitBook_html_a0a1171837e959a3a759bc04126b5fec6"><div class="ttname"><a href="classTraitBook.html#a0a1171837e959a3a759bc04126b5fec6">TraitBook.IdCat</a></div><div class="ttdeci">string IdCat</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00011">TraitBook.cs:12</a></div></div>
+<div class="ttc" id="aclassTraitBook_html_abcc6a9c538ad2a8ea014d3697b088ede"><div class="ttname"><a href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">TraitBook.Item</a></div><div class="ttdeci">virtual BookList.Item Item</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00023">TraitBook.cs:23</a></div></div>
 <div class="ttc" id="aclassTrait_html_a7db8c514710fbb74b2f471cf9e6fe0af"><div class="ttname"><a href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">Trait.GetParam</a></div><div class="ttdeci">string GetParam(int i, string def=null)</div><div class="ttdef"><b>Definition:</b> <a href="Trait_8cs_source.html#l00593">Trait.cs:593</a></div></div>
-<div class="ttc" id="aclassTrait_html_ac0d6248b0468917710ad9bc9020f8e35"><div class="ttname"><a href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">Trait.owner</a></div><div class="ttdeci">Card owner</div><div class="ttdef"><b>Definition:</b> <a href="Trait_8cs_source.html#l00028">Trait.cs:28</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Trait_8cs_source.html#l00593">Trait.GetParam()</a>, <a class="el" href="BookList_8cs_source.html#l00089">BookList.GetRandomItem()</a>, <a class="el" href="BookList_8cs_source.html#l00017">BookList.Item.id</a>, <a class="el" href="TraitBook_8cs_source.html#l00008">IdCat</a>, <a class="el" href="TraitBook_8cs_source.html#l00005">IdItem</a>, <a class="el" href="TraitBook_8cs_source.html#l00019">Item</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, and <a class="el" href="Card_8cs_source.html#l02612">Card.SetStr()</a>.</p>
+<p class="reference">References <a class="el" href="Trait_8cs_source.html#l00593">Trait.GetParam()</a>, <a class="el" href="BookList_8cs_source.html#l00089">BookList.GetRandomItem()</a>, <a class="el" href="BookList_8cs_source.html#l00017">BookList.Item.id</a>, <a class="el" href="TraitBook_8cs_source.html#l00012">IdCat</a>, <a class="el" href="TraitBook_8cs_source.html#l00009">IdItem</a>, <a class="el" href="TraitBook_8cs_source.html#l00023">Item</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, and <a class="el" href="Card_8cs_source.html#l02612">Card.SetStr()</a>.</p>
 
 </div>
 </div>
@@ -870,16 +949,17 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classTrait.html#a01114b762877593444f784e64c4421de">Trait</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00044">44</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   45</span>    {</div>
-<div class="line"><span class="lineno">   46</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1) != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno">   47</span>        {</div>
-<div class="line"><span class="lineno">   48</span>            <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(53, <a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1));</div>
-<div class="line"><span class="lineno">   49</span>        }</div>
-<div class="line"><span class="lineno">   50</span>        owner.idSkin = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.skin;</div>
-<div class="line"><span class="lineno">   51</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00052">52</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   53</span>    {</div>
+<div class="line"><span class="lineno">   54</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1) != <span class="keyword">null</span>)</div>
+<div class="line"><span class="lineno">   55</span>        {</div>
+<div class="line"><span class="lineno">   56</span>            <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(53, <a class="code hl_function" href="classTrait.html#a7db8c514710fbb74b2f471cf9e6fe0af">GetParam</a>(1));</div>
+<div class="line"><span class="lineno">   57</span>        }</div>
+<div class="line"><span class="lineno">   58</span>        <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(56);</div>
+<div class="line"><span class="lineno">   59</span>        owner.idSkin = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.skin;</div>
+<div class="line"><span class="lineno">   60</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Trait_8cs_source.html#l00593">Trait.GetParam()</a>, <a class="el" href="TraitBook_8cs_source.html#l00019">Item</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, and <a class="el" href="Card_8cs_source.html#l02612">Card.SetStr()</a>.</p>
+<p class="reference">References <a class="el" href="Trait_8cs_source.html#l00593">Trait.GetParam()</a>, <a class="el" href="TraitBook_8cs_source.html#l00023">Item</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, and <a class="el" href="Card_8cs_source.html#l02612">Card.SetStr()</a>.</p>
 
 </div>
 </div>
@@ -909,42 +989,42 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classTrait.html#a3536e5d336611ddb31db73dd27e15265">Trait</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00058">58</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   59</span>    {</div>
-<div class="line"><span class="lineno">   60</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_property" href="classCard.html#a47bf1787110a3285ebb050be305c315e">c_lockLv</a> &gt; 0)</div>
-<div class="line"><span class="lineno">   61</span>        {</div>
-<div class="line"><span class="lineno">   62</span>            owner.c_lockLv = 0;</div>
-<div class="line"><span class="lineno">   63</span>            c.<a class="code hl_function" href="classCard.html#afb333b988381db70039fd711fe25e035">Say</a>(<span class="stringliteral">&quot;unseal&quot;</span>, c, <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>);</div>
-<div class="line"><span class="lineno">   64</span>            c.<a class="code hl_function" href="classCard.html#a3d6c93c9e7f81b70be407db5d4d8f871">PlaySound</a>(<span class="stringliteral">&quot;open_bottle&quot;</span>);</div>
-<div class="line"><span class="lineno">   65</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_variable" href="classCard.html#aad0881624a8ae1acf65e28b256c8d287">things</a>.Count == 0)</div>
-<div class="line"><span class="lineno">   66</span>            {</div>
-<div class="line"><span class="lineno">   67</span>                c.<a class="code hl_function" href="classCard.html#afb333b988381db70039fd711fe25e035">Say</a>(<span class="stringliteral">&quot;empty&quot;</span>);</div>
-<div class="line"><span class="lineno">   68</span>            }</div>
-<div class="line"><span class="lineno">   69</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   70</span>            {</div>
-<div class="line"><span class="lineno">   71</span>                <a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#ab6ee3269cfd4fb7292d9f39b859b9b07">pc</a>.<a class="code hl_function" href="classChara.html#a7090c2ec2037f2fad4198f59e9d9a7d4">PickOrDrop</a>(<a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#ab6ee3269cfd4fb7292d9f39b859b9b07">pc</a>.<a class="code hl_variable" href="classCard.html#a81dd8816d5fa0cadcb97054d64eda4d4">pos</a>, <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_variable" href="classCard.html#aad0881624a8ae1acf65e28b256c8d287">things</a>[0]);</div>
-<div class="line"><span class="lineno">   72</span>            }</div>
-<div class="line"><span class="lineno">   73</span>        }</div>
-<div class="line"><span class="lineno">   74</span>        <a class="code hl_class" href="classBookList_1_1Item.html">BookList.Item</a> <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a> = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>;</div>
-<div class="line"><span class="lineno">   75</span>        <a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#af23c8bf694ef75cda88e6b272597bf92">ui</a>.<a class="code hl_function" href="classLayer.html#a8f3352f9d82ea51dd18490338991e819">AddLayer</a>&lt;<a class="code hl_class" href="classLayerHelp.html">LayerHelp</a>&gt;(<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a> ? <span class="stringliteral">&quot;LayerParchment&quot;</span> : <span class="stringliteral">&quot;LayerBook&quot;</span>).<a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba821f03288846297c2cf43c34766a38f7">book</a>.Show((<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a> ? <span class="stringliteral">&quot;Scroll/&quot;</span> : <span class="stringliteral">&quot;Book/&quot;</span>) + <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.id, <span class="keyword">null</span>, <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.title, <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>);</div>
-<div class="line"><span class="lineno">   76</span>    }</div>
-<div class="ttc" id="aContainerFlag_8cs_html_a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc"><div class="ttname"><a href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">ContainerFlag.item</a></div><div class="ttdeci">@ item</div></div>
+<p>Reimplemented in <a class="el" href="classTraitParchmentBottle.html#a15d7f368ecfa18861142a0b4efcab755">TraitParchmentBottle</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00071">71</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   72</span>    {</div>
+<div class="line"><span class="lineno">   73</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_property" href="classCard.html#a47bf1787110a3285ebb050be305c315e">c_lockLv</a> &gt; 0)</div>
+<div class="line"><span class="lineno">   74</span>        {</div>
+<div class="line"><span class="lineno">   75</span>            owner.c_lockLv = 0;</div>
+<div class="line"><span class="lineno">   76</span>            c.<a class="code hl_function" href="classCard.html#afb333b988381db70039fd711fe25e035">Say</a>(<span class="stringliteral">&quot;unseal&quot;</span>, c, <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>);</div>
+<div class="line"><span class="lineno">   77</span>            c.<a class="code hl_function" href="classCard.html#a3d6c93c9e7f81b70be407db5d4d8f871">PlaySound</a>(<span class="stringliteral">&quot;open_bottle&quot;</span>);</div>
+<div class="line"><span class="lineno">   78</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_variable" href="classCard.html#aad0881624a8ae1acf65e28b256c8d287">things</a>.Count == 0)</div>
+<div class="line"><span class="lineno">   79</span>            {</div>
+<div class="line"><span class="lineno">   80</span>                c.<a class="code hl_function" href="classCard.html#afb333b988381db70039fd711fe25e035">Say</a>(<span class="stringliteral">&quot;empty&quot;</span>);</div>
+<div class="line"><span class="lineno">   81</span>            }</div>
+<div class="line"><span class="lineno">   82</span>            <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">   83</span>            {</div>
+<div class="line"><span class="lineno">   84</span>                <a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#ab6ee3269cfd4fb7292d9f39b859b9b07">pc</a>.<a class="code hl_function" href="classChara.html#a7090c2ec2037f2fad4198f59e9d9a7d4">PickOrDrop</a>(<a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#ab6ee3269cfd4fb7292d9f39b859b9b07">pc</a>.<a class="code hl_variable" href="classCard.html#a81dd8816d5fa0cadcb97054d64eda4d4">pos</a>, <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_variable" href="classCard.html#aad0881624a8ae1acf65e28b256c8d287">things</a>[0]);</div>
+<div class="line"><span class="lineno">   85</span>            }</div>
+<div class="line"><span class="lineno">   86</span>        }</div>
+<div class="line"><span class="lineno">   87</span>        <a class="code hl_class" href="classBookList_1_1Item.html">BookList.Item</a> <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a> = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>;</div>
+<div class="line"><span class="lineno">   88</span>        <a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#af23c8bf694ef75cda88e6b272597bf92">ui</a>.AddLayer&lt;<a class="code hl_class" href="classLayerHelp.html">LayerHelp</a>&gt;(<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a> ? <span class="stringliteral">&quot;LayerParchment&quot;</span> : <span class="stringliteral">&quot;LayerBook&quot;</span>).<a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba821f03288846297c2cf43c34766a38f7">book</a>.Show((<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a> ? <span class="stringliteral">&quot;Scroll/&quot;</span> : <span class="stringliteral">&quot;Book/&quot;</span>) + <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.id, <span class="keyword">null</span>, <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.title.IsEmpty(<a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_property" href="classCard.html#ab26296d070ce8c9c91090956c59f59b8">NameSimple</a>), <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>);</div>
+<div class="line"><span class="lineno">   89</span>    }</div>
 <div class="ttc" id="aContainerFlag_8cs_html_a904f9c4e16903183de9d3829a3d3a85ba821f03288846297c2cf43c34766a38f7"><div class="ttname"><a href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba821f03288846297c2cf43c34766a38f7">ContainerFlag.book</a></div><div class="ttdeci">@ book</div></div>
-<div class="ttc" id="aclassBookList_1_1Item_html"><div class="ttname"><a href="classBookList_1_1Item.html">BookList.Item</a></div><div class="ttdef"><b>Definition:</b> <a href="BookList_8cs_source.html#l00009">BookList.cs:10</a></div></div>
 <div class="ttc" id="aclassCard_html_a3d6c93c9e7f81b70be407db5d4d8f871"><div class="ttname"><a href="classCard.html#a3d6c93c9e7f81b70be407db5d4d8f871">Card.PlaySound</a></div><div class="ttdeci">SoundSource PlaySound(string id, float v=1f, bool spatial=true)</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l06667">Card.cs:6667</a></div></div>
 <div class="ttc" id="aclassCard_html_a47bf1787110a3285ebb050be305c315e"><div class="ttname"><a href="classCard.html#a47bf1787110a3285ebb050be305c315e">Card.c_lockLv</a></div><div class="ttdeci">int c_lockLv</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l01002">Card.cs:1003</a></div></div>
 <div class="ttc" id="aclassCard_html_a81dd8816d5fa0cadcb97054d64eda4d4"><div class="ttname"><a href="classCard.html#a81dd8816d5fa0cadcb97054d64eda4d4">Card.pos</a></div><div class="ttdeci">Point pos</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l00060">Card.cs:60</a></div></div>
 <div class="ttc" id="aclassCard_html_aad0881624a8ae1acf65e28b256c8d287"><div class="ttname"><a href="classCard.html#aad0881624a8ae1acf65e28b256c8d287">Card.things</a></div><div class="ttdeci">ThingContainer things</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l00039">Card.cs:39</a></div></div>
+<div class="ttc" id="aclassCard_html_ab26296d070ce8c9c91090956c59f59b8"><div class="ttname"><a href="classCard.html#ab26296d070ce8c9c91090956c59f59b8">Card.NameSimple</a></div><div class="ttdeci">string NameSimple</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l02205">Card.cs:2205</a></div></div>
 <div class="ttc" id="aclassCard_html_afb333b988381db70039fd711fe25e035"><div class="ttname"><a href="classCard.html#afb333b988381db70039fd711fe25e035">Card.Say</a></div><div class="ttdeci">void Say(string lang, string ref1=null, string ref2=null)</div><div class="ttdef"><b>Definition:</b> <a href="Card_8cs_source.html#l07345">Card.cs:7345</a></div></div>
 <div class="ttc" id="aclassChara_html_a7090c2ec2037f2fad4198f59e9d9a7d4"><div class="ttname"><a href="classChara.html#a7090c2ec2037f2fad4198f59e9d9a7d4">Chara.PickOrDrop</a></div><div class="ttdeci">void PickOrDrop(Point p, string idThing, int idMat=-1, int num=1, bool msg=true)</div><div class="ttdef"><b>Definition:</b> <a href="Chara_8cs_source.html#l04639">Chara.cs:4639</a></div></div>
 <div class="ttc" id="aclassEClass_html"><div class="ttname"><a href="classEClass.html">EClass</a></div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00005">EClass.cs:6</a></div></div>
 <div class="ttc" id="aclassEClass_html_ab6ee3269cfd4fb7292d9f39b859b9b07"><div class="ttname"><a href="classEClass.html#ab6ee3269cfd4fb7292d9f39b859b9b07">EClass.pc</a></div><div class="ttdeci">static Chara pc</div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00015">EClass.cs:15</a></div></div>
 <div class="ttc" id="aclassEClass_html_af23c8bf694ef75cda88e6b272597bf92"><div class="ttname"><a href="classEClass.html#af23c8bf694ef75cda88e6b272597bf92">EClass.ui</a></div><div class="ttdeci">static UI ui</div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00017">EClass.cs:17</a></div></div>
 <div class="ttc" id="aclassLayerHelp_html"><div class="ttname"><a href="classLayerHelp.html">LayerHelp</a></div><div class="ttdef"><b>Definition:</b> <a href="LayerHelp_8cs_source.html#l00001">LayerHelp.cs:2</a></div></div>
-<div class="ttc" id="aclassLayer_html_a8f3352f9d82ea51dd18490338991e819"><div class="ttname"><a href="classLayer.html#a8f3352f9d82ea51dd18490338991e819">Layer.AddLayer</a></div><div class="ttdeci">Layer AddLayer(string id)</div><div class="ttdef"><b>Definition:</b> <a href="Layer_8cs_source.html#l00337">Layer.cs:337</a></div></div>
-<div class="ttc" id="aclassTraitBook_html_a8cbf583a8d833195bc063e4a827e4c6e"><div class="ttname"><a href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">TraitBook.IsParchment</a></div><div class="ttdeci">bool IsParchment</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00003">TraitBook.cs:3</a></div></div>
+<div class="ttc" id="aclassTraitBook_html_a8cbf583a8d833195bc063e4a827e4c6e"><div class="ttname"><a href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">TraitBook.IsParchment</a></div><div class="ttdeci">bool IsParchment</div><div class="ttdef"><b>Definition:</b> <a href="TraitBook_8cs_source.html#l00007">TraitBook.cs:7</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Layer_8cs_source.html#l00337">Layer.AddLayer()</a>, <a class="el" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba821f03288846297c2cf43c34766a38f7">book</a>, <a class="el" href="Card_8cs_source.html#l01003">Card.c_lockLv</a>, <a class="el" href="TraitBook_8cs_source.html#l00003">IsParchment</a>, <a class="el" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>, <a class="el" href="TraitBook_8cs_source.html#l00019">Item</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, <a class="el" href="EClass_8cs_source.html#l00015">EClass.pc</a>, <a class="el" href="Chara_8cs_source.html#l04639">Chara.PickOrDrop()</a>, <a class="el" href="Card_8cs_source.html#l06667">Card.PlaySound()</a>, <a class="el" href="Card_8cs_source.html#l00060">Card.pos</a>, <a class="el" href="Card_8cs_source.html#l07345">Card.Say()</a>, <a class="el" href="Card_8cs_source.html#l00039">Card.things</a>, and <a class="el" href="EClass_8cs_source.html#l00017">EClass.ui</a>.</p>
+<p class="reference">References <a class="el" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba821f03288846297c2cf43c34766a38f7">book</a>, <a class="el" href="Card_8cs_source.html#l01003">Card.c_lockLv</a>, <a class="el" href="TraitBook_8cs_source.html#l00007">IsParchment</a>, <a class="el" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>, <a class="el" href="TraitBook_8cs_source.html#l00023">Item</a>, <a class="el" href="Card_8cs_source.html#l02205">Card.NameSimple</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, <a class="el" href="EClass_8cs_source.html#l00015">EClass.pc</a>, <a class="el" href="Chara_8cs_source.html#l04639">Chara.PickOrDrop()</a>, <a class="el" href="Card_8cs_source.html#l06667">Card.PlaySound()</a>, <a class="el" href="Card_8cs_source.html#l00060">Card.pos</a>, <a class="el" href="Card_8cs_source.html#l07345">Card.Say()</a>, <a class="el" href="Card_8cs_source.html#l00039">Card.things</a>, and <a class="el" href="EClass_8cs_source.html#l00017">EClass.ui</a>.</p>
 
 </div>
 </div>
@@ -973,12 +1053,12 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classTrait.html#ac8a7b0424ba2861d77e4a3320ced075e">Trait</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00039">39</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   40</span>    {</div>
-<div class="line"><span class="lineno">   41</span>        owner.idSkin = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.skin;</div>
-<div class="line"><span class="lineno">   42</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00047">47</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   48</span>    {</div>
+<div class="line"><span class="lineno">   49</span>        owner.idSkin = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.skin;</div>
+<div class="line"><span class="lineno">   50</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="TraitBook_8cs_source.html#l00019">Item</a>.</p>
+<p class="reference">References <a class="el" href="TraitBook_8cs_source.html#l00023">Item</a>.</p>
 
 </div>
 </div>
@@ -1010,12 +1090,54 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented in <a class="el" href="classTraitParchmentBottle.html#a1ecbd27e21ab0836bb4d68bf711cb31c">TraitParchmentBottle</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00053">53</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   54</span>    {</div>
-<div class="line"><span class="lineno">   55</span>        s = (<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a> ? <span class="stringliteral">&quot;_parchment&quot;</span> : <span class="stringliteral">&quot;_book&quot;</span>).lang(s, <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.title);</div>
-<div class="line"><span class="lineno">   56</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00062">62</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   63</span>    {</div>
+<div class="line"><span class="lineno">   64</span>        <span class="keywordtype">string</span> <a class="code hl_variable" href="UIBook_8cs.html#a270e3896fe3ee5b1a258e8c8091a1945">title</a> = <a class="code hl_property" href="classTraitBook.html#abcc6a9c538ad2a8ea014d3697b088ede">Item</a>.title;</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="UIBook_8cs.html#a270e3896fe3ee5b1a258e8c8091a1945">title</a>.IsEmpty())</div>
+<div class="line"><span class="lineno">   66</span>        {</div>
+<div class="line"><span class="lineno">   67</span>            s = (<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a> ? <span class="stringliteral">&quot;_parchment&quot;</span> : <span class="stringliteral">&quot;_book&quot;</span>).lang(s, <a class="code hl_variable" href="UIBook_8cs.html#a270e3896fe3ee5b1a258e8c8091a1945">title</a>);</div>
+<div class="line"><span class="lineno">   68</span>        }</div>
+<div class="line"><span class="lineno">   69</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="TraitBook_8cs_source.html#l00003">IsParchment</a>, and <a class="el" href="TraitBook_8cs_source.html#l00019">Item</a>.</p>
+<p class="reference">References <a class="el" href="TraitBook_8cs_source.html#l00007">IsParchment</a>, <a class="el" href="TraitBook_8cs_source.html#l00023">Item</a>, and <a class="el" href="UIBook_8cs_source.html#l00640">title</a>.</p>
+
+</div>
+</div>
+<a id="a7918b9008895776268c0ec0b9623f804" name="a7918b9008895776268c0ec0b9623f804"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7918b9008895776268c0ec0b9623f804">&#9670;&#160;</a></span>SetNetBook()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TraitBook.SetNetBook </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classNet_1_1BookData.html">Net::BookData</a>&#160;</td>
+          <td class="paramname"><em>b</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00091">91</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   92</span>    {</div>
+<div class="line"><span class="lineno">   93</span>        <a class="code hl_variable" href="classTrait.html#ac0d6248b0468917710ad9bc9020f8e35">owner</a>.<a class="code hl_function" href="classCard.html#aace9260c6f214f00e77571b9e85b458a">SetStr</a>(56, b.id + <span class="stringliteral">&quot;\n&quot;</span> + b.name + <span class="stringliteral">&quot;\n&quot;</span> + b.msg);</div>
+<div class="line"><span class="lineno">   94</span>        <a class="code hl_class" href="classEClass.html">EClass</a>.<a class="code hl_property" href="classEClass.html#aaf17e3ff62e9e834064c5d4b782a84cb">player</a>.<a class="code hl_variable" href="classPlayer.html#af28b6f72db18a6a4a0734eb2b074a2bd">netBooks</a>.Add(b.id);</div>
+<div class="line"><span class="lineno">   95</span>    }</div>
+<div class="ttc" id="aclassEClass_html_aaf17e3ff62e9e834064c5d4b782a84cb"><div class="ttname"><a href="classEClass.html#aaf17e3ff62e9e834064c5d4b782a84cb">EClass.player</a></div><div class="ttdeci">static Player player</div><div class="ttdef"><b>Definition:</b> <a href="EClass_8cs_source.html#l00013">EClass.cs:13</a></div></div>
+<div class="ttc" id="aclassPlayer_html_af28b6f72db18a6a4a0734eb2b074a2bd"><div class="ttname"><a href="classPlayer.html#af28b6f72db18a6a4a0734eb2b074a2bd">Player.netBooks</a></div><div class="ttdeci">HashSet&lt; string &gt; netBooks</div><div class="ttdef"><b>Definition:</b> <a href="Player_8cs_source.html#l01155">Player.cs:1155</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="Player_8cs_source.html#l01155">Player.netBooks</a>, <a class="el" href="Trait_8cs_source.html#l00028">Trait.owner</a>, <a class="el" href="EClass_8cs_source.html#l00013">EClass.player</a>, and <a class="el" href="Card_8cs_source.html#l02612">Card.SetStr()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="TraitParchmentBottle_8cs_source.html#l00111">TraitParchmentBottle.OnRead()</a>.</p>
 
 </div>
 </div>
@@ -1040,19 +1162,19 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00007">7</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">    8</span>    {</div>
-<div class="line"><span class="lineno">    9</span>        <span class="keyword">get</span></div>
-<div class="line"><span class="lineno">   10</span>        {</div>
-<div class="line"><span class="lineno">   11</span>            <span class="keywordflow">if</span> (!<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a>)</div>
-<div class="line"><span class="lineno">   12</span>            {</div>
-<div class="line"><span class="lineno">   13</span>                <span class="keywordflow">return</span> <span class="stringliteral">&quot;Book&quot;</span>;</div>
-<div class="line"><span class="lineno">   14</span>            }</div>
-<div class="line"><span class="lineno">   15</span>            <span class="keywordflow">return</span> <span class="stringliteral">&quot;Scroll&quot;</span>;</div>
-<div class="line"><span class="lineno">   16</span>        }</div>
-<div class="line"><span class="lineno">   17</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00011">11</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   12</span>    {</div>
+<div class="line"><span class="lineno">   13</span>        <span class="keyword">get</span></div>
+<div class="line"><span class="lineno">   14</span>        {</div>
+<div class="line"><span class="lineno">   15</span>            <span class="keywordflow">if</span> (!<a class="code hl_property" href="classTraitBook.html#a8cbf583a8d833195bc063e4a827e4c6e">IsParchment</a>)</div>
+<div class="line"><span class="lineno">   16</span>            {</div>
+<div class="line"><span class="lineno">   17</span>                <span class="keywordflow">return</span> <span class="stringliteral">&quot;Book&quot;</span>;</div>
+<div class="line"><span class="lineno">   18</span>            }</div>
+<div class="line"><span class="lineno">   19</span>            <span class="keywordflow">return</span> <span class="stringliteral">&quot;Scroll&quot;</span>;</div>
+<div class="line"><span class="lineno">   20</span>        }</div>
+<div class="line"><span class="lineno">   21</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00026">OnCreate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00034">OnCreate()</a>.</p>
 
 </div>
 </div>
@@ -1076,9 +1198,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00005">5</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00009">9</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00021">CanStackTo()</a>, and <a class="el" href="TraitBook_8cs_source.html#l00026">OnCreate()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00025">CanStackTo()</a>, and <a class="el" href="TraitBook_8cs_source.html#l00034">OnCreate()</a>.</p>
 
 </div>
 </div>
@@ -1102,9 +1224,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00003">3</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00007">7</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00058">OnRead()</a>, and <a class="el" href="TraitBook_8cs_source.html#l00053">SetName()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00071">OnRead()</a>, and <a class="el" href="TraitBook_8cs_source.html#l00062">SetName()</a>.</p>
 
 </div>
 </div>
@@ -1128,9 +1250,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00019">19</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="TraitBook_8cs_source.html#l00023">23</a> of file <a class="el" href="TraitBook_8cs_source.html">TraitBook.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00026">OnCreate()</a>, <a class="el" href="TraitBook_8cs_source.html#l00044">OnImportMap()</a>, <a class="el" href="TraitBook_8cs_source.html#l00058">OnRead()</a>, <a class="el" href="TraitBook_8cs_source.html#l00039">OnSetOwner()</a>, and <a class="el" href="TraitBook_8cs_source.html#l00053">SetName()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="TraitBook_8cs_source.html#l00034">OnCreate()</a>, <a class="el" href="TraitBook_8cs_source.html#l00052">OnImportMap()</a>, <a class="el" href="TraitBook_8cs_source.html#l00071">OnRead()</a>, <a class="el" href="TraitBook_8cs_source.html#l00047">OnSetOwner()</a>, and <a class="el" href="TraitBook_8cs_source.html#l00062">SetName()</a>.</p>
 
 </div>
 </div>

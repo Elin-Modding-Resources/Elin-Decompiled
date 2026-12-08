@@ -1,5 +1,16 @@
 var NAVTREEINDEX51 =
 {
+"classClassExtension_1_1EnumNames.html#ac29013430370f9775d8387cbb61d2613":[1,0,306,0,1],
+"classClassExtension_1_1EnumSize.html":[1,0,306,1],
+"classClassExtension_1_1EnumSize.html#a58554a9f82025155f09b4533889ffe14":[1,0,306,1,1],
+"classClassExtension_1_1EnumSize.html#a8bddc1dd6c5a1a5fec8412b8bdcb01b1":[1,0,306,1,0],
+"classClassWithBits.html":[1,0,307],
+"classClassWithBits.html#a4a12a1bd7cee408abb579356fd34c044":[1,0,307,1],
+"classClassWithBits.html#a831fd88b82c5c8b5272505376424c816":[1,0,307,0],
+"classClassWithBits.html#a88ffe814fac844b728c7948fded533ff":[1,0,307,3],
+"classClassWithBits.html#aa4dd1436ff6cc3975605464f90eb4861":[1,0,307,2],
+"classCodexCreature.html":[1,0,310],
+"classCodexCreature.html#a53fc120a115da7361e65f8df05ada451":[1,0,310,8],
 "classCodexCreature.html#a58063c13c4320af8195fa35419d55d01":[1,0,310,5],
 "classCodexCreature.html#a704ac7b03e97fa4803a7e6db7bc62b5b":[1,0,310,9],
 "classCodexCreature.html#a7c4ffca759757b23c56ba8680a5f8d27":[1,0,310,10],
@@ -238,16 +249,5 @@ var NAVTREEINDEX51 =
 "classConDrunk.html#afb65606c281558e25e097df41f769b59":[1,0,343,1],
 "classConEntangle.html":[1,0,344],
 "classConEntangle.html#a04bf5ad86980074e225e633a39862744":[1,0,344,2],
-"classConEntangle.html#a8c8d64f17685a69383f5c90acbc18b00":[1,0,344,0],
-"classConEntangle.html#ae77d05cda6139fa2f75bd4d5f1caec4c":[1,0,344,1],
-"classConEuphoric.html":[1,0,345],
-"classConExcommunication.html":[1,0,346],
-"classConExcommunication.html#a8d8f6da32338bc0bf6c40bf2e2d07cf4":[1,0,346,0],
-"classConExcommunication.html#a91a2fc70525688f3aa694564f7fc8755":[1,0,346,1],
-"classConExcommunication.html#aeb4b487f70e6a73064577459f103e21d":[1,0,346,2],
-"classConFaint.html":[1,0,347],
-"classConFaint.html#ad53e4873652814051e91b7e246c506b8":[1,0,347,2],
-"classConFaint.html#ae47670ce05a674f1bf38e90f91f29332":[1,0,347,3],
-"classConFaint.html#aecd51ad518af16f3d9464e0f411e9f89":[1,0,347,1],
-"classConFaint.html#aef568ab75891909a590d9e28b16dfbba":[1,0,347,0]
+"classConEntangle.html#a8c8d64f17685a69383f5c90acbc18b00":[1,0,344,0]
 };

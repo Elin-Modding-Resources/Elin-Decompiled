@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"ConSupress_8cs.html":[2,0,0,366],
 "ConSupress_8cs_source.html":[2,0,0,366],
 "ConSuspend_8cs.html":[2,0,0,367],
 "ConSuspend_8cs_source.html":[2,0,0,367],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "CurrencyType_8cs.html#ae0bc22f8030e9a947eaf6b905e7b730eaeb3c5954ef4ce2e7da95907d1966be5c":[2,0,0,436,0,8],
 "CurrencyType_8cs_source.html":[2,0,0,436],
 "Currency_8cs.html":[2,0,0,435],
-"Currency_8cs_source.html":[2,0,0,435],
-"CursorInfo_8cs.html":[2,0,0,3,27]
+"Currency_8cs_source.html":[2,0,0,435]
 };

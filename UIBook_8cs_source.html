@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.364.1 Nightly</span>
+   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.365 Nightly</span>
    </div>
   </td>
  </tr>
@@ -802,7 +802,7 @@ $(document).ready(function(){initNavTree('UIBook_8cs_source.html',''); initResiz
 <div class="line"><a id="l00708" name="l00708"></a><span class="lineno">  708</span>        {</div>
 <div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span>            idx = Mathf.Clamp(idx, 0, <a class="code hl_variable" href="classUIBook.html#aa4278398cb447fb3d1669f7fca7673d0">pages</a>.Count - 1);</div>
 <div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>            Page page = <a class="code hl_variable" href="classUIBook.html#aa4278398cb447fb3d1669f7fca7673d0">pages</a>[idx];</div>
-<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>            <span class="keywordflow">if</span> (page.idx == 0 &amp;&amp; <a class="code hl_variable" href="classUIBook.html#a966ff0af71ece994f7ab84e439216fb4">bookItem</a> != <span class="keyword">null</span>)</div>
+<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>            <span class="keywordflow">if</span> (page.idx == 0 &amp;&amp; <a class="code hl_variable" href="classUIBook.html#a966ff0af71ece994f7ab84e439216fb4">bookItem</a> != <span class="keyword">null</span> &amp;&amp; !<a class="code hl_variable" href="classUIBook.html#a966ff0af71ece994f7ab84e439216fb4">bookItem</a>.title.IsEmpty())</div>
 <div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>            {</div>
 <div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>                n.<a class="code hl_function" href="classUINote.html#a910af6ff3f10be0cdc3705c8e376ee25">AddHeader</a>(<span class="stringliteral">&quot;HeaderNoteBook&quot;</span>, <a class="code hl_variable" href="classUIBook.html#a966ff0af71ece994f7ab84e439216fb4">bookItem</a>.title).<a class="code hl_variable" href="classUIItem.html#a6c19d0b1767a031be90c0b57ce3a2a81">text2</a>.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(<a class="code hl_variable" href="classUIBook.html#a966ff0af71ece994f7ab84e439216fb4">bookItem</a>.author);</div>
 <div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>            }</div>
@@ -875,8 +875,8 @@ $(document).ready(function(){initNavTree('UIBook_8cs_source.html',''); initResiz
 <div class="ttc" id="aclassCorePath_html"><div class="ttname"><a href="classCorePath.html">CorePath</a></div><div class="ttdef"><b>Definition:</b> <a href="CorePath_8cs_source.html#l00006">CorePath.cs:7</a></div></div>
 <div class="ttc" id="aclassEInput_html"><div class="ttname"><a href="classEInput.html">EInput</a></div><div class="ttdef"><b>Definition:</b> <a href="EInput_8cs_source.html#l00007">EInput.cs:8</a></div></div>
 <div class="ttc" id="aclassEInput_html_a37ae393407e04100c89ce0578ee5f726"><div class="ttname"><a href="classEInput.html#a37ae393407e04100c89ce0578ee5f726">EInput.Consume</a></div><div class="ttdeci">static void Consume(int _skipFrame)</div><div class="ttdef"><b>Definition:</b> <a href="EInput_8cs_source.html#l00667">EInput.cs:667</a></div></div>
-<div class="ttc" id="aclassIO_html"><div class="ttname"><a href="classIO.html">IO</a></div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00009">IO.cs:10</a></div></div>
-<div class="ttc" id="aclassIO_html_a0a40c97df4bcb6632fee67504caa619d"><div class="ttname"><a href="classIO.html#a0a40c97df4bcb6632fee67504caa619d">IO.LoadTextArray</a></div><div class="ttdeci">static string[] LoadTextArray(string _path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00486">IO.cs:486</a></div></div>
+<div class="ttc" id="aclassIO_html"><div class="ttname"><a href="classIO.html">IO</a></div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00011">IO.cs:12</a></div></div>
+<div class="ttc" id="aclassIO_html_a0a40c97df4bcb6632fee67504caa619d"><div class="ttname"><a href="classIO.html#a0a40c97df4bcb6632fee67504caa619d">IO.LoadTextArray</a></div><div class="ttdeci">static string[] LoadTextArray(string _path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00650">IO.cs:650</a></div></div>
 <div class="ttc" id="aclassInputModuleEX_html"><div class="ttname"><a href="classInputModuleEX.html">InputModuleEX</a></div><div class="ttdef"><b>Definition:</b> <a href="InputModuleEX_8cs_source.html#l00005">InputModuleEX.cs:6</a></div></div>
 <div class="ttc" id="aclassInputModuleEX_html_a90fc667fb67ebabc13df94cb23e6b90e"><div class="ttname"><a href="classInputModuleEX.html#a90fc667fb67ebabc13df94cb23e6b90e">InputModuleEX.IsPointerOver</a></div><div class="ttdeci">static bool IsPointerOver(Component c)</div><div class="ttdef"><b>Definition:</b> <a href="InputModuleEX_8cs_source.html#l00044">InputModuleEX.cs:44</a></div></div>
 <div class="ttc" id="aclassLang_html"><div class="ttname"><a href="classLang.html">Lang</a></div><div class="ttdef"><b>Definition:</b> <a href="Lang_8cs_source.html#l00006">Lang.cs:7</a></div></div>

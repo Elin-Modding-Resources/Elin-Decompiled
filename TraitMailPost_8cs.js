@@ -1,4 +1,4 @@
 var TraitMailPost_8cs =
 [
-    [ "TraitMailPost", "classTraitMailPost.html", null ]
+    [ "TraitMailPost", "classTraitMailPost.html", "classTraitMailPost" ]
 ];

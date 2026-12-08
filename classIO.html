@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.364.1 Nightly</span>
+   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.365 Nightly</span>
    </div>
   </td>
  </tr>
@@ -90,6 +90,7 @@ $(document).ready(function(){initNavTree('classIO.html',''); initResizable(); })
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
@@ -99,6 +100,11 @@ $(document).ready(function(){initNavTree('classIO.html',''); initResizable(); })
 </div><!--header-->
 <div class="contents">
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO_1_1LimitedStream.html">LimitedStream</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:a0c4c8f55de9076a9eee46a8a9f1cb0a9"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">Compression</a> { <a class="el" href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9aca0c64c0de8f56bc573828ea6d764594">LZ4</a>
@@ -124,6 +130,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a53413f94d70f8a806038b6974752109b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad814d04b5c48614a935017c72f741147"><td class="memItemLeft" align="right" valign="top">static T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#ad814d04b5c48614a935017c72f741147">LoadFile&lt; T &gt;</a> (string path, bool compress=false, JsonSerializerSettings setting=null)</td></tr>
 <tr class="separator:ad814d04b5c48614a935017c72f741147"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a262ecb8fee666e8d3280a4f6c91315f7"><td class="memItemLeft" align="right" valign="top">static T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a262ecb8fee666e8d3280a4f6c91315f7">LoadFile&lt; T &gt;</a> (string path, bool compress, JsonSerializerSettings setting, int maxChars)</td></tr>
+<tr class="separator:a262ecb8fee666e8d3280a4f6c91315f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a29f26d86ef01b9e459123aba7edfa5fd"><td class="memItemLeft" align="right" valign="top">static T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a29f26d86ef01b9e459123aba7edfa5fd">LoadStreamJson&lt; T &gt;</a> (MemoryStream stream, JsonSerializerSettings setting=null)</td></tr>
 <tr class="separator:a29f26d86ef01b9e459123aba7edfa5fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afd2db854151f6059cc9ba4c0a42a5e59"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#afd2db854151f6059cc9ba4c0a42a5e59">WriteLZ4</a> (string _path, byte[] _bytes, <a class="el" href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">Compression</a> compression=Compression.None)</td></tr>
@@ -138,6 +146,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:ad29c1f247de4409675aa00229d9f0725"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6608819b60994ec51d2efcbdfa0a76d1"><td class="memItemLeft" align="right" valign="top">static string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a6608819b60994ec51d2efcbdfa0a76d1">Decompress</a> (string path)</td></tr>
 <tr class="separator:a6608819b60994ec51d2efcbdfa0a76d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30c29c77ed116f02468a353419185031"><td class="memItemLeft" align="right" valign="top">static string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a30c29c77ed116f02468a353419185031">Decompress</a> (string path, int maxChars)</td></tr>
+<tr class="separator:a30c29c77ed116f02468a353419185031"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc24a81174b8b7dfa6ff6e1d4dbd3e00"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#afc24a81174b8b7dfa6ff6e1d4dbd3e00">CopyDir</a> (string sourceDirectory, string targetDirectory, Func&lt; string, bool &gt; funcExclude=null)</td></tr>
 <tr class="separator:afc24a81174b8b7dfa6ff6e1d4dbd3e00"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6145f8140273a9c90e982bc52aab8851"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a6145f8140273a9c90e982bc52aab8851">_CopyDir</a> (DirectoryInfo source, DirectoryInfo target, Func&lt; string, bool &gt; funcExclude=null)</td></tr>
@@ -156,6 +166,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a936ea0e43adecbf23afb5bbc53c484f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a16222d71ed2dd65f9bf4470dd744b017"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a16222d71ed2dd65f9bf4470dd744b017">DeleteDirectory</a> (string path)</td></tr>
 <tr class="separator:a16222d71ed2dd65f9bf4470dd744b017"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a445711f7a154b337a134b78ee340f3c8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a445711f7a154b337a134b78ee340f3c8">ExtractZip</a> (string path, string dest, long maxBytes=1073741824L, int maxEntries=8192)</td></tr>
+<tr class="separator:a445711f7a154b337a134b78ee340f3c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c39c5e3f2a9544dd3e2a0b479261e8b"><td class="memItemLeft" align="right" valign="top">static string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a7c39c5e3f2a9544dd3e2a0b479261e8b">GetZipEntryPath</a> (string root, string name)</td></tr>
+<tr class="separator:a7c39c5e3f2a9544dd3e2a0b479261e8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab3687aeb28134dabd6cd4863977a7180"><td class="memItemLeft" align="right" valign="top">static T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#ab3687aeb28134dabd6cd4863977a7180">Duplicate&lt; T &gt;</a> (T t)</td></tr>
 <tr class="separator:ab3687aeb28134dabd6cd4863977a7180"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a027d18f80b45d2adf531c9e64af20bd7"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIO.html#a027d18f80b45d2adf531c9e64af20bd7">CreateTempDirectory</a> (string path=null)</td></tr>
@@ -203,7 +217,7 @@ Properties</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00009">9</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00011">11</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 </div><h2 class="groupheader">Member Enumeration Documentation</h2>
 <a id="a0c4c8f55de9076a9eee46a8a9f1cb0a9" name="a0c4c8f55de9076a9eee46a8a9f1cb0a9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0c4c8f55de9076a9eee46a8a9f1cb0a9">&#9670;&#160;</a></span>Compression</h2>
@@ -221,11 +235,11 @@ Properties</h2></td></tr>
 <tr><td class="fieldname"><a id="a0c4c8f55de9076a9eee46a8a9f1cb0a9a6adf97f83acf6453d4a6a4b1070f3754" name="a0c4c8f55de9076a9eee46a8a9f1cb0a9a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00011">11</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   12</span>    {</div>
-<div class="line"><span class="lineno">   13</span>        LZ4,</div>
-<div class="line"><span class="lineno">   14</span>        <a class="code hl_enumvalue" href="AnimeID_8cs.html#acb2df3ff1f7c3f3446c23860741f8f2da6adf97f83acf6453d4a6a4b1070f3754">None</a></div>
-<div class="line"><span class="lineno">   15</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00013">13</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   14</span>    {</div>
+<div class="line"><span class="lineno">   15</span>        LZ4,</div>
+<div class="line"><span class="lineno">   16</span>        <a class="code hl_enumvalue" href="AnimeID_8cs.html#acb2df3ff1f7c3f3446c23860741f8f2da6adf97f83acf6453d4a6a4b1070f3754">None</a></div>
+<div class="line"><span class="lineno">   17</span>    }</div>
 <div class="ttc" id="aAnimeID_8cs_html_acb2df3ff1f7c3f3446c23860741f8f2da6adf97f83acf6453d4a6a4b1070f3754"><div class="ttname"><a href="AnimeID_8cs.html#acb2df3ff1f7c3f3446c23860741f8f2da6adf97f83acf6453d4a6a4b1070f3754">AnimeID.None</a></div><div class="ttdeci">@ None</div></div>
 </div><!-- fragment -->
 </div>
@@ -271,29 +285,29 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00293">293</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  294</span>    {</div>
-<div class="line"><span class="lineno">  295</span>        <span class="keywordflow">if</span> (funcExclude == <span class="keyword">null</span> || !funcExclude(source.Name))</div>
-<div class="line"><span class="lineno">  296</span>        {</div>
-<div class="line"><span class="lineno">  297</span>            Directory.CreateDirectory(target.FullName);</div>
-<div class="line"><span class="lineno">  298</span>            FileInfo[] files = source.GetFiles();</div>
-<div class="line"><span class="lineno">  299</span>            <span class="keywordflow">foreach</span> (FileInfo fileInfo <span class="keywordflow">in</span> files)</div>
-<div class="line"><span class="lineno">  300</span>            {</div>
-<div class="line"><span class="lineno">  301</span>                fileInfo.CopyTo(Path.Combine(target.FullName, fileInfo.Name), overwrite: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  302</span>            }</div>
-<div class="line"><span class="lineno">  303</span>            DirectoryInfo[] directories = source.GetDirectories();</div>
-<div class="line"><span class="lineno">  304</span>            <span class="keywordflow">foreach</span> (DirectoryInfo directoryInfo <span class="keywordflow">in</span> directories)</div>
-<div class="line"><span class="lineno">  305</span>            {</div>
-<div class="line"><span class="lineno">  306</span>                DirectoryInfo target2 = target.CreateSubdirectory(directoryInfo.Name);</div>
-<div class="line"><span class="lineno">  307</span>                <a class="code hl_function" href="classIO.html#a6145f8140273a9c90e982bc52aab8851">_CopyDir</a>(directoryInfo, target2, funcExclude);</div>
-<div class="line"><span class="lineno">  308</span>            }</div>
-<div class="line"><span class="lineno">  309</span>        }</div>
-<div class="line"><span class="lineno">  310</span>    }</div>
-<div class="ttc" id="aclassIO_html_a6145f8140273a9c90e982bc52aab8851"><div class="ttname"><a href="classIO.html#a6145f8140273a9c90e982bc52aab8851">IO._CopyDir</a></div><div class="ttdeci">static void _CopyDir(DirectoryInfo source, DirectoryInfo target, Func&lt; string, bool &gt; funcExclude=null)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00293">IO.cs:293</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00405">405</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  406</span>    {</div>
+<div class="line"><span class="lineno">  407</span>        <span class="keywordflow">if</span> (funcExclude == <span class="keyword">null</span> || !funcExclude(source.Name))</div>
+<div class="line"><span class="lineno">  408</span>        {</div>
+<div class="line"><span class="lineno">  409</span>            Directory.CreateDirectory(target.FullName);</div>
+<div class="line"><span class="lineno">  410</span>            FileInfo[] files = source.GetFiles();</div>
+<div class="line"><span class="lineno">  411</span>            <span class="keywordflow">foreach</span> (FileInfo fileInfo <span class="keywordflow">in</span> files)</div>
+<div class="line"><span class="lineno">  412</span>            {</div>
+<div class="line"><span class="lineno">  413</span>                fileInfo.CopyTo(Path.Combine(target.FullName, fileInfo.Name), overwrite: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  414</span>            }</div>
+<div class="line"><span class="lineno">  415</span>            DirectoryInfo[] directories = source.GetDirectories();</div>
+<div class="line"><span class="lineno">  416</span>            <span class="keywordflow">foreach</span> (DirectoryInfo directoryInfo <span class="keywordflow">in</span> directories)</div>
+<div class="line"><span class="lineno">  417</span>            {</div>
+<div class="line"><span class="lineno">  418</span>                DirectoryInfo target2 = target.CreateSubdirectory(directoryInfo.Name);</div>
+<div class="line"><span class="lineno">  419</span>                <a class="code hl_function" href="classIO.html#a6145f8140273a9c90e982bc52aab8851">_CopyDir</a>(directoryInfo, target2, funcExclude);</div>
+<div class="line"><span class="lineno">  420</span>            }</div>
+<div class="line"><span class="lineno">  421</span>        }</div>
+<div class="line"><span class="lineno">  422</span>    }</div>
+<div class="ttc" id="aclassIO_html_a6145f8140273a9c90e982bc52aab8851"><div class="ttname"><a href="classIO.html#a6145f8140273a9c90e982bc52aab8851">IO._CopyDir</a></div><div class="ttdeci">static void _CopyDir(DirectoryInfo source, DirectoryInfo target, Func&lt; string, bool &gt; funcExclude=null)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00405">IO.cs:405</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00293">_CopyDir()</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00405">_CopyDir()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00293">_CopyDir()</a>, and <a class="el" href="IO_8cs_source.html#l00279">CopyDir()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00405">_CopyDir()</a>, and <a class="el" href="IO_8cs_source.html#l00391">CopyDir()</a>.</p>
 
 </div>
 </div>
@@ -331,19 +345,19 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00251">251</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  252</span>    {</div>
-<div class="line"><span class="lineno">  253</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Compressing: &quot;</span> + path);</div>
-<div class="line"><span class="lineno">  254</span>        <span class="keyword">using </span>FileStream innerStream = <span class="keyword">new</span> FileStream(path, FileMode.Create);</div>
-<div class="line"><span class="lineno">  255</span>        <span class="keyword">using </span>LZ4Stream stream = <span class="keyword">new</span> LZ4Stream(innerStream, LZ4StreamMode.Compress);</div>
-<div class="line"><span class="lineno">  256</span>        <span class="keyword">using </span>StreamWriter streamWriter = <span class="keyword">new</span> StreamWriter(stream);</div>
-<div class="line"><span class="lineno">  257</span>        streamWriter.Write(text);</div>
-<div class="line"><span class="lineno">  258</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00337">337</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  338</span>    {</div>
+<div class="line"><span class="lineno">  339</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Compressing: &quot;</span> + path);</div>
+<div class="line"><span class="lineno">  340</span>        <span class="keyword">using </span>FileStream innerStream = <span class="keyword">new</span> FileStream(path, FileMode.Create);</div>
+<div class="line"><span class="lineno">  341</span>        <span class="keyword">using </span>LZ4Stream stream = <span class="keyword">new</span> LZ4Stream(innerStream, LZ4StreamMode.Compress);</div>
+<div class="line"><span class="lineno">  342</span>        <span class="keyword">using </span>StreamWriter streamWriter = <span class="keyword">new</span> StreamWriter(stream);</div>
+<div class="line"><span class="lineno">  343</span>        streamWriter.Write(text);</div>
+<div class="line"><span class="lineno">  344</span>    }</div>
 <div class="ttc" id="aReleaseMode_8cs_html_a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba"><div class="ttname"><a href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">ReleaseMode.Debug</a></div><div class="ttdeci">@ Debug</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00088">SaveFile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00161">SaveFile()</a>.</p>
 
 </div>
 </div>
@@ -381,24 +395,24 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00312">312</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  313</span>    {</div>
-<div class="line"><span class="lineno">  314</span>        <span class="keywordflow">if</span> (!File.Exists(fromPath))</div>
-<div class="line"><span class="lineno">  315</span>        {</div>
-<div class="line"><span class="lineno">  316</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;File does not exist:&quot;</span> + fromPath);</div>
-<div class="line"><span class="lineno">  317</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  318</span>        }</div>
-<div class="line"><span class="lineno">  319</span>        FileInfo fileInfo = <span class="keyword">new</span> FileInfo(fromPath);</div>
-<div class="line"><span class="lineno">  320</span>        DirectoryInfo directoryInfo = <span class="keyword">new</span> DirectoryInfo(toPath);</div>
-<div class="line"><span class="lineno">  321</span>        <span class="keywordflow">if</span> (!Directory.Exists(directoryInfo.FullName))</div>
-<div class="line"><span class="lineno">  322</span>        {</div>
-<div class="line"><span class="lineno">  323</span>            <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(directoryInfo.FullName);</div>
-<div class="line"><span class="lineno">  324</span>        }</div>
-<div class="line"><span class="lineno">  325</span>        File.Copy(fileInfo.FullName, directoryInfo.FullName + <span class="stringliteral">&quot;/&quot;</span> + fileInfo.Name, overwrite: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  326</span>    }</div>
-<div class="ttc" id="aclassIO_html_a936ea0e43adecbf23afb5bbc53c484f9"><div class="ttname"><a href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">IO.CreateDirectory</a></div><div class="ttdeci">static void CreateDirectory(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00387">IO.cs:387</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00424">424</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  425</span>    {</div>
+<div class="line"><span class="lineno">  426</span>        <span class="keywordflow">if</span> (!File.Exists(fromPath))</div>
+<div class="line"><span class="lineno">  427</span>        {</div>
+<div class="line"><span class="lineno">  428</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;File does not exist:&quot;</span> + fromPath);</div>
+<div class="line"><span class="lineno">  429</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  430</span>        }</div>
+<div class="line"><span class="lineno">  431</span>        FileInfo fileInfo = <span class="keyword">new</span> FileInfo(fromPath);</div>
+<div class="line"><span class="lineno">  432</span>        DirectoryInfo directoryInfo = <span class="keyword">new</span> DirectoryInfo(toPath);</div>
+<div class="line"><span class="lineno">  433</span>        <span class="keywordflow">if</span> (!Directory.Exists(directoryInfo.FullName))</div>
+<div class="line"><span class="lineno">  434</span>        {</div>
+<div class="line"><span class="lineno">  435</span>            <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(directoryInfo.FullName);</div>
+<div class="line"><span class="lineno">  436</span>        }</div>
+<div class="line"><span class="lineno">  437</span>        File.Copy(fileInfo.FullName, directoryInfo.FullName + <span class="stringliteral">&quot;/&quot;</span> + fileInfo.Name, overwrite: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  438</span>    }</div>
+<div class="ttc" id="aclassIO_html_a936ea0e43adecbf23afb5bbc53c484f9"><div class="ttname"><a href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">IO.CreateDirectory</a></div><div class="ttdeci">static void CreateDirectory(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00499">IO.cs:499</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00387">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00499">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
 </div>
 </div>
@@ -442,26 +456,26 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00340">340</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  341</span>    {</div>
-<div class="line"><span class="lineno">  342</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(toPath);</div>
-<div class="line"><span class="lineno">  343</span>        <span class="keywordtype">string</span>[] directories = Directory.GetDirectories(fromPath, <span class="stringliteral">&quot;*&quot;</span>, SearchOption.AllDirectories);</div>
-<div class="line"><span class="lineno">  344</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; directories.Length; i++)</div>
-<div class="line"><span class="lineno">  345</span>        {</div>
-<div class="line"><span class="lineno">  346</span>            Directory.CreateDirectory(directories[i].Replace(fromPath, toPath));</div>
-<div class="line"><span class="lineno">  347</span>        }</div>
-<div class="line"><span class="lineno">  348</span>        directories = Directory.GetFiles(fromPath, <span class="stringliteral">&quot;*.*&quot;</span>, SearchOption.AllDirectories);</div>
-<div class="line"><span class="lineno">  349</span>        <span class="keywordflow">foreach</span> (<span class="keywordtype">string</span> text <span class="keywordflow">in</span> directories)</div>
-<div class="line"><span class="lineno">  350</span>        {</div>
-<div class="line"><span class="lineno">  351</span>            <span class="keywordtype">string</span> text2 = text.Replace(fromPath, toPath);</div>
-<div class="line"><span class="lineno">  352</span>            <span class="keywordflow">if</span> (overwrite || !File.Exists(text2))</div>
-<div class="line"><span class="lineno">  353</span>            {</div>
-<div class="line"><span class="lineno">  354</span>                File.Copy(text, text2, overwrite: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  355</span>            }</div>
-<div class="line"><span class="lineno">  356</span>        }</div>
-<div class="line"><span class="lineno">  357</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00452">452</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  453</span>    {</div>
+<div class="line"><span class="lineno">  454</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(toPath);</div>
+<div class="line"><span class="lineno">  455</span>        <span class="keywordtype">string</span>[] directories = Directory.GetDirectories(fromPath, <span class="stringliteral">&quot;*&quot;</span>, SearchOption.AllDirectories);</div>
+<div class="line"><span class="lineno">  456</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; directories.Length; i++)</div>
+<div class="line"><span class="lineno">  457</span>        {</div>
+<div class="line"><span class="lineno">  458</span>            Directory.CreateDirectory(directories[i].Replace(fromPath, toPath));</div>
+<div class="line"><span class="lineno">  459</span>        }</div>
+<div class="line"><span class="lineno">  460</span>        directories = Directory.GetFiles(fromPath, <span class="stringliteral">&quot;*.*&quot;</span>, SearchOption.AllDirectories);</div>
+<div class="line"><span class="lineno">  461</span>        <span class="keywordflow">foreach</span> (<span class="keywordtype">string</span> text <span class="keywordflow">in</span> directories)</div>
+<div class="line"><span class="lineno">  462</span>        {</div>
+<div class="line"><span class="lineno">  463</span>            <span class="keywordtype">string</span> text2 = text.Replace(fromPath, toPath);</div>
+<div class="line"><span class="lineno">  464</span>            <span class="keywordflow">if</span> (overwrite || !File.Exists(text2))</div>
+<div class="line"><span class="lineno">  465</span>            {</div>
+<div class="line"><span class="lineno">  466</span>                File.Copy(text, text2, overwrite: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  467</span>            }</div>
+<div class="line"><span class="lineno">  468</span>        }</div>
+<div class="line"><span class="lineno">  469</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00387">CreateDirectory()</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00499">CreateDirectory()</a>.</p>
 
 </div>
 </div>
@@ -499,17 +513,17 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00328">328</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  329</span>    {</div>
-<div class="line"><span class="lineno">  330</span>        <span class="keywordflow">if</span> (!File.Exists(fromPath))</div>
-<div class="line"><span class="lineno">  331</span>        {</div>
-<div class="line"><span class="lineno">  332</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.LogError(<span class="stringliteral">&quot;File does not exist:&quot;</span> + fromPath);</div>
-<div class="line"><span class="lineno">  333</span>        }</div>
-<div class="line"><span class="lineno">  334</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  335</span>        {</div>
-<div class="line"><span class="lineno">  336</span>            File.Copy(fromPath, toPath, overwrite: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  337</span>        }</div>
-<div class="line"><span class="lineno">  338</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00440">440</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  441</span>    {</div>
+<div class="line"><span class="lineno">  442</span>        <span class="keywordflow">if</span> (!File.Exists(fromPath))</div>
+<div class="line"><span class="lineno">  443</span>        {</div>
+<div class="line"><span class="lineno">  444</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.LogError(<span class="stringliteral">&quot;File does not exist:&quot;</span> + fromPath);</div>
+<div class="line"><span class="lineno">  445</span>        }</div>
+<div class="line"><span class="lineno">  446</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  447</span>        {</div>
+<div class="line"><span class="lineno">  448</span>            File.Copy(fromPath, toPath, overwrite: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  449</span>        }</div>
+<div class="line"><span class="lineno">  450</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
@@ -555,21 +569,21 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00279">279</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  280</span>    {</div>
-<div class="line"><span class="lineno">  281</span>        DirectoryInfo directoryInfo = <span class="keyword">new</span> DirectoryInfo(sourceDirectory);</div>
-<div class="line"><span class="lineno">  282</span>        DirectoryInfo target = <span class="keyword">new</span> DirectoryInfo(targetDirectory);</div>
-<div class="line"><span class="lineno">  283</span>        <span class="keywordflow">if</span> (!directoryInfo.Exists)</div>
-<div class="line"><span class="lineno">  284</span>        {</div>
-<div class="line"><span class="lineno">  285</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Source dir doesn&#39;t exist:&quot;</span> + directoryInfo.FullName);</div>
-<div class="line"><span class="lineno">  286</span>        }</div>
-<div class="line"><span class="lineno">  287</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  288</span>        {</div>
-<div class="line"><span class="lineno">  289</span>            <a class="code hl_function" href="classIO.html#a6145f8140273a9c90e982bc52aab8851">_CopyDir</a>(directoryInfo, target, funcExclude);</div>
-<div class="line"><span class="lineno">  290</span>        }</div>
-<div class="line"><span class="lineno">  291</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00391">391</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  392</span>    {</div>
+<div class="line"><span class="lineno">  393</span>        DirectoryInfo directoryInfo = <span class="keyword">new</span> DirectoryInfo(sourceDirectory);</div>
+<div class="line"><span class="lineno">  394</span>        DirectoryInfo target = <span class="keyword">new</span> DirectoryInfo(targetDirectory);</div>
+<div class="line"><span class="lineno">  395</span>        <span class="keywordflow">if</span> (!directoryInfo.Exists)</div>
+<div class="line"><span class="lineno">  396</span>        {</div>
+<div class="line"><span class="lineno">  397</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Source dir doesn&#39;t exist:&quot;</span> + directoryInfo.FullName);</div>
+<div class="line"><span class="lineno">  398</span>        }</div>
+<div class="line"><span class="lineno">  399</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  400</span>        {</div>
+<div class="line"><span class="lineno">  401</span>            <a class="code hl_function" href="classIO.html#a6145f8140273a9c90e982bc52aab8851">_CopyDir</a>(directoryInfo, target, funcExclude);</div>
+<div class="line"><span class="lineno">  402</span>        }</div>
+<div class="line"><span class="lineno">  403</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00293">_CopyDir()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00405">_CopyDir()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
 </div>
 </div>
@@ -597,15 +611,15 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00387">387</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  388</span>    {</div>
-<div class="line"><span class="lineno">  389</span>        <span class="keywordflow">if</span> (!Directory.Exists(path))</div>
-<div class="line"><span class="lineno">  390</span>        {</div>
-<div class="line"><span class="lineno">  391</span>            Directory.CreateDirectory(path);</div>
-<div class="line"><span class="lineno">  392</span>        }</div>
-<div class="line"><span class="lineno">  393</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00499">499</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  500</span>    {</div>
+<div class="line"><span class="lineno">  501</span>        <span class="keywordflow">if</span> (!Directory.Exists(path))</div>
+<div class="line"><span class="lineno">  502</span>        {</div>
+<div class="line"><span class="lineno">  503</span>            Directory.CreateDirectory(path);</div>
+<div class="line"><span class="lineno">  504</span>        }</div>
+<div class="line"><span class="lineno">  505</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00312">Copy()</a>, <a class="el" href="IO_8cs_source.html#l00340">CopyAll()</a>, <a class="el" href="IO_8cs_source.html#l00422">CreateTempDirectory()</a>, <a class="el" href="IO_8cs_source.html#l00088">SaveFile()</a>, <a class="el" href="IO_8cs_source.html#l00103">SaveText()</a>, and <a class="el" href="IO_8cs_source.html#l00110">SaveTextArray()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00424">Copy()</a>, <a class="el" href="IO_8cs_source.html#l00452">CopyAll()</a>, <a class="el" href="IO_8cs_source.html#l00586">CreateTempDirectory()</a>, <a class="el" href="IO_8cs_source.html#l00161">SaveFile()</a>, <a class="el" href="IO_8cs_source.html#l00176">SaveText()</a>, and <a class="el" href="IO_8cs_source.html#l00183">SaveTextArray()</a>.</p>
 
 </div>
 </div>
@@ -633,17 +647,17 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00422">422</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  423</span>    {</div>
-<div class="line"><span class="lineno">  424</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(path ?? TempPath);</div>
-<div class="line"><span class="lineno">  425</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00586">586</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  587</span>    {</div>
+<div class="line"><span class="lineno">  588</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(path ?? TempPath);</div>
+<div class="line"><span class="lineno">  589</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00387">CreateDirectory()</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00499">CreateDirectory()</a>.</p>
 
 </div>
 </div>
 <a id="a6608819b60994ec51d2efcbdfa0a76d1" name="a6608819b60994ec51d2efcbdfa0a76d1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6608819b60994ec51d2efcbdfa0a76d1">&#9670;&#160;</a></span>Decompress()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6608819b60994ec51d2efcbdfa0a76d1">&#9670;&#160;</a></span>Decompress() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -666,29 +680,94 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00260">260</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  261</span>    {</div>
-<div class="line"><span class="lineno">  262</span>        <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  263</span>        {</div>
-<div class="line"><span class="lineno">  264</span>            <span class="keyword">using </span>FileStream innerStream = <span class="keyword">new</span> FileStream(path, FileMode.Open);</div>
-<div class="line"><span class="lineno">  265</span>            <span class="keyword">using </span>LZ4Stream stream = <span class="keyword">new</span> LZ4Stream(innerStream, LZ4StreamMode.Decompress);</div>
-<div class="line"><span class="lineno">  266</span>            <span class="keyword">using </span>StreamReader streamReader = <span class="keyword">new</span> StreamReader(stream);</div>
-<div class="line"><span class="lineno">  267</span>            <span class="keywordflow">return</span> streamReader.ReadToEnd();</div>
-<div class="line"><span class="lineno">  268</span>        }</div>
-<div class="line"><span class="lineno">  269</span>        <span class="keywordflow">catch</span> (Exception message)</div>
-<div class="line"><span class="lineno">  270</span>        {</div>
-<div class="line"><span class="lineno">  271</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
-<div class="line"><span class="lineno">  272</span>        }</div>
-<div class="line"><span class="lineno">  273</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Cannot decompress:&quot;</span> + <a class="code hl_function" href="classIO.html#ad663294fae919a3485e1356b597f40be">IsCompressed</a>(path) + <span class="stringliteral">&quot;/&quot;</span> + path);</div>
-<div class="line"><span class="lineno">  274</span>        <span class="keywordtype">string</span> text = File.ReadAllText(path);</div>
-<div class="line"><span class="lineno">  275</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(text);</div>
-<div class="line"><span class="lineno">  276</span>        <span class="keywordflow">return</span> text.IsEmpty(<span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  277</span>    }</div>
-<div class="ttc" id="aclassIO_html_ad663294fae919a3485e1356b597f40be"><div class="ttname"><a href="classIO.html#ad663294fae919a3485e1356b597f40be">IO.IsCompressed</a></div><div class="ttdeci">static bool IsCompressed(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00201">IO.cs:201</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00346">346</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  347</span>    {</div>
+<div class="line"><span class="lineno">  348</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="classIO.html#a6608819b60994ec51d2efcbdfa0a76d1">Decompress</a>(path, <span class="keywordtype">int</span>.MaxValue);</div>
+<div class="line"><span class="lineno">  349</span>    }</div>
+<div class="ttc" id="aclassIO_html_a6608819b60994ec51d2efcbdfa0a76d1"><div class="ttname"><a href="classIO.html#a6608819b60994ec51d2efcbdfa0a76d1">IO.Decompress</a></div><div class="ttdeci">static string Decompress(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00346">IO.cs:346</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>, and <a class="el" href="IO_8cs_source.html#l00201">IsCompressed()</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00346">Decompress()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00117">LoadFile&lt; T &gt;()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00346">Decompress()</a>, and <a class="el" href="IO_8cs_source.html#l00195">LoadFile&lt; T &gt;()</a>.</p>
+
+</div>
+</div>
+<a id="a30c29c77ed116f02468a353419185031" name="a30c29c77ed116f02468a353419185031"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30c29c77ed116f02468a353419185031">&#9670;&#160;</a></span>Decompress() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static string IO.Decompress </td>
+          <td>(</td>
+          <td class="paramtype">string&#160;</td>
+          <td class="paramname"><em>path</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>maxChars</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00351">351</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  352</span>    {</div>
+<div class="line"><span class="lineno">  353</span>        <span class="keywordtype">string</span> text = <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  354</span>        <span class="keywordtype">bool</span> flag = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  355</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  356</span>        {</div>
+<div class="line"><span class="lineno">  357</span>            <span class="keyword">using </span>FileStream innerStream = <span class="keyword">new</span> FileStream(path, FileMode.Open);</div>
+<div class="line"><span class="lineno">  358</span>            <span class="keyword">using </span>LZ4Stream stream = <span class="keyword">new</span> LZ4Stream(innerStream, LZ4StreamMode.Decompress);</div>
+<div class="line"><span class="lineno">  359</span>            <span class="keyword">using </span>StreamReader streamReader = <span class="keyword">new</span> StreamReader(stream);</div>
+<div class="line"><span class="lineno">  360</span>            StringBuilder stringBuilder = <span class="keyword">new</span> StringBuilder();</div>
+<div class="line"><span class="lineno">  361</span>            <span class="keywordtype">char</span>[] array = <span class="keyword">new</span> <span class="keywordtype">char</span>[65536];</div>
+<div class="line"><span class="lineno">  362</span>            <span class="keywordtype">int</span> num;</div>
+<div class="line"><span class="lineno">  363</span>            <span class="keywordflow">while</span> ((num = streamReader.Read(array, 0, array.Length)) &gt; 0)</div>
+<div class="line"><span class="lineno">  364</span>            {</div>
+<div class="line"><span class="lineno">  365</span>                <span class="keywordflow">if</span> (stringBuilder.Length + num &gt; maxChars)</div>
+<div class="line"><span class="lineno">  366</span>                {</div>
+<div class="line"><span class="lineno">  367</span>                    flag = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  368</span>                    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  369</span>                }</div>
+<div class="line"><span class="lineno">  370</span>                stringBuilder.Append(array, 0, num);</div>
+<div class="line"><span class="lineno">  371</span>            }</div>
+<div class="line"><span class="lineno">  372</span>            <span class="keywordflow">if</span> (!flag)</div>
+<div class="line"><span class="lineno">  373</span>            {</div>
+<div class="line"><span class="lineno">  374</span>                <span class="keywordflow">return</span> stringBuilder.ToString();</div>
+<div class="line"><span class="lineno">  375</span>            }</div>
+<div class="line"><span class="lineno">  376</span>        }</div>
+<div class="line"><span class="lineno">  377</span>        <span class="keywordflow">catch</span> (Exception message)</div>
+<div class="line"><span class="lineno">  378</span>        {</div>
+<div class="line"><span class="lineno">  379</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
+<div class="line"><span class="lineno">  380</span>        }</div>
+<div class="line"><span class="lineno">  381</span>        <span class="keywordflow">if</span> (flag)</div>
+<div class="line"><span class="lineno">  382</span>        {</div>
+<div class="line"><span class="lineno">  383</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(<span class="stringliteral">&quot;#io: Too large:&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  384</span>        }</div>
+<div class="line"><span class="lineno">  385</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Cannot decompress:&quot;</span> + <a class="code hl_function" href="classIO.html#ad663294fae919a3485e1356b597f40be">IsCompressed</a>(path) + <span class="stringliteral">&quot;/&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  386</span>        text = File.ReadAllText(path);</div>
+<div class="line"><span class="lineno">  387</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log((text.Length &gt; 1000) ? (text[..1000] + <span class="stringliteral">&quot;...&quot;</span>) : text);</div>
+<div class="line"><span class="lineno">  388</span>        <span class="keywordflow">return</span> text.IsEmpty(<span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  389</span>    }</div>
+<div class="ttc" id="aclassIO_html_ad663294fae919a3485e1356b597f40be"><div class="ttname"><a href="classIO.html#ad663294fae919a3485e1356b597f40be">IO.IsCompressed</a></div><div class="ttdeci">static bool IsCompressed(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00287">IO.cs:287</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>, and <a class="el" href="IO_8cs_source.html#l00287">IsCompressed()</a>.</p>
 
 </div>
 </div>
@@ -716,11 +795,11 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00481">481</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  482</span>    {</div>
-<div class="line"><span class="lineno">  483</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(JsonConvert.SerializeObject(target, dpFormat, dpSetting), <a class="code hl_variable" href="classIO.html#a06289866e6a7c70e01e7b515323c71e3">dpSetting</a>);</div>
-<div class="line"><span class="lineno">  484</span>    }</div>
-<div class="ttc" id="aclassIO_html_a06289866e6a7c70e01e7b515323c71e3"><div class="ttname"><a href="classIO.html#a06289866e6a7c70e01e7b515323c71e3">IO.dpSetting</a></div><div class="ttdeci">static JsonSerializerSettings dpSetting</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00052">IO.cs:52</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00645">645</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  646</span>    {</div>
+<div class="line"><span class="lineno">  647</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(JsonConvert.SerializeObject(target, dpFormat, dpSetting), <a class="code hl_variable" href="classIO.html#a06289866e6a7c70e01e7b515323c71e3">dpSetting</a>);</div>
+<div class="line"><span class="lineno">  648</span>    }</div>
+<div class="ttc" id="aclassIO_html_a06289866e6a7c70e01e7b515323c71e3"><div class="ttname"><a href="classIO.html#a06289866e6a7c70e01e7b515323c71e3">IO.dpSetting</a></div><div class="ttdeci">static JsonSerializerSettings dpSetting</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00125">IO.cs:125</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -748,31 +827,31 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00395">395</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  396</span>    {</div>
-<div class="line"><span class="lineno">  397</span>        path = path.Replace(<span class="stringliteral">&quot;\\\\?\\&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  398</span>        <span class="keywordflow">if</span> (!Directory.Exists(path))</div>
-<div class="line"><span class="lineno">  399</span>        {</div>
-<div class="line"><span class="lineno">  400</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  401</span>        }</div>
-<div class="line"><span class="lineno">  402</span>        DirectoryInfo directoryInfo = <span class="keyword">new</span> DirectoryInfo(path);</div>
-<div class="line"><span class="lineno">  403</span>        <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  404</span>        {</div>
-<div class="line"><span class="lineno">  405</span>            <span class="keyword">new</span> FileIOPermission(FileIOPermissionAccess.AllAccess, path).Demand();</div>
-<div class="line"><span class="lineno">  406</span>            <span class="keywordflow">if</span> (directoryInfo.Exists)</div>
-<div class="line"><span class="lineno">  407</span>            {</div>
-<div class="line"><span class="lineno">  408</span>                directoryInfo.Delete(recursive: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  409</span>            }</div>
-<div class="line"><span class="lineno">  410</span>        }</div>
-<div class="line"><span class="lineno">  411</span>        <span class="keywordflow">catch</span> (Exception message)</div>
-<div class="line"><span class="lineno">  412</span>        {</div>
-<div class="line"><span class="lineno">  413</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
-<div class="line"><span class="lineno">  414</span>        }</div>
-<div class="line"><span class="lineno">  415</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00507">507</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  508</span>    {</div>
+<div class="line"><span class="lineno">  509</span>        path = path.Replace(<span class="stringliteral">&quot;\\\\?\\&quot;</span>, <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  510</span>        <span class="keywordflow">if</span> (!Directory.Exists(path))</div>
+<div class="line"><span class="lineno">  511</span>        {</div>
+<div class="line"><span class="lineno">  512</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  513</span>        }</div>
+<div class="line"><span class="lineno">  514</span>        DirectoryInfo directoryInfo = <span class="keyword">new</span> DirectoryInfo(path);</div>
+<div class="line"><span class="lineno">  515</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  516</span>        {</div>
+<div class="line"><span class="lineno">  517</span>            <span class="keyword">new</span> FileIOPermission(FileIOPermissionAccess.AllAccess, path).Demand();</div>
+<div class="line"><span class="lineno">  518</span>            <span class="keywordflow">if</span> (directoryInfo.Exists)</div>
+<div class="line"><span class="lineno">  519</span>            {</div>
+<div class="line"><span class="lineno">  520</span>                directoryInfo.Delete(recursive: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  521</span>            }</div>
+<div class="line"><span class="lineno">  522</span>        }</div>
+<div class="line"><span class="lineno">  523</span>        <span class="keywordflow">catch</span> (Exception message)</div>
+<div class="line"><span class="lineno">  524</span>        {</div>
+<div class="line"><span class="lineno">  525</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
+<div class="line"><span class="lineno">  526</span>        }</div>
+<div class="line"><span class="lineno">  527</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00427">DeleteTempDirectory()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00591">DeleteTempDirectory()</a>.</p>
 
 </div>
 </div>
@@ -800,21 +879,21 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00359">359</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  360</span>    {</div>
-<div class="line"><span class="lineno">  361</span>        <span class="keywordflow">if</span> (!File.Exists(path))</div>
-<div class="line"><span class="lineno">  362</span>        {</div>
-<div class="line"><span class="lineno">  363</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  364</span>        }</div>
-<div class="line"><span class="lineno">  365</span>        <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  366</span>        {</div>
-<div class="line"><span class="lineno">  367</span>            File.Delete(path);</div>
-<div class="line"><span class="lineno">  368</span>        }</div>
-<div class="line"><span class="lineno">  369</span>        <span class="keywordflow">catch</span> (Exception message)</div>
-<div class="line"><span class="lineno">  370</span>        {</div>
-<div class="line"><span class="lineno">  371</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.LogError(message);</div>
-<div class="line"><span class="lineno">  372</span>        }</div>
-<div class="line"><span class="lineno">  373</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00471">471</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  472</span>    {</div>
+<div class="line"><span class="lineno">  473</span>        <span class="keywordflow">if</span> (!File.Exists(path))</div>
+<div class="line"><span class="lineno">  474</span>        {</div>
+<div class="line"><span class="lineno">  475</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  476</span>        }</div>
+<div class="line"><span class="lineno">  477</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  478</span>        {</div>
+<div class="line"><span class="lineno">  479</span>            File.Delete(path);</div>
+<div class="line"><span class="lineno">  480</span>        }</div>
+<div class="line"><span class="lineno">  481</span>        <span class="keywordflow">catch</span> (Exception message)</div>
+<div class="line"><span class="lineno">  482</span>        {</div>
+<div class="line"><span class="lineno">  483</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.LogError(message);</div>
+<div class="line"><span class="lineno">  484</span>        }</div>
+<div class="line"><span class="lineno">  485</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
@@ -844,17 +923,17 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00375">375</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  376</span>    {</div>
-<div class="line"><span class="lineno">  377</span>        <span class="keywordflow">if</span> (Directory.Exists(path))</div>
-<div class="line"><span class="lineno">  378</span>        {</div>
-<div class="line"><span class="lineno">  379</span>            FileInfo[] files = <span class="keyword">new</span> DirectoryInfo(path).GetFiles();</div>
-<div class="line"><span class="lineno">  380</span>            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; files.Length; i++)</div>
-<div class="line"><span class="lineno">  381</span>            {</div>
-<div class="line"><span class="lineno">  382</span>                files[i].Delete();</div>
-<div class="line"><span class="lineno">  383</span>            }</div>
-<div class="line"><span class="lineno">  384</span>        }</div>
-<div class="line"><span class="lineno">  385</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00487">487</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  488</span>    {</div>
+<div class="line"><span class="lineno">  489</span>        <span class="keywordflow">if</span> (Directory.Exists(path))</div>
+<div class="line"><span class="lineno">  490</span>        {</div>
+<div class="line"><span class="lineno">  491</span>            FileInfo[] files = <span class="keyword">new</span> DirectoryInfo(path).GetFiles();</div>
+<div class="line"><span class="lineno">  492</span>            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; files.Length; i++)</div>
+<div class="line"><span class="lineno">  493</span>            {</div>
+<div class="line"><span class="lineno">  494</span>                files[i].Delete();</div>
+<div class="line"><span class="lineno">  495</span>            }</div>
+<div class="line"><span class="lineno">  496</span>        }</div>
+<div class="line"><span class="lineno">  497</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -882,13 +961,13 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00427">427</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  428</span>    {</div>
-<div class="line"><span class="lineno">  429</span>        <a class="code hl_function" href="classIO.html#a16222d71ed2dd65f9bf4470dd744b017">DeleteDirectory</a>(path ?? TempPath);</div>
-<div class="line"><span class="lineno">  430</span>    }</div>
-<div class="ttc" id="aclassIO_html_a16222d71ed2dd65f9bf4470dd744b017"><div class="ttname"><a href="classIO.html#a16222d71ed2dd65f9bf4470dd744b017">IO.DeleteDirectory</a></div><div class="ttdeci">static void DeleteDirectory(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00395">IO.cs:395</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00591">591</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  592</span>    {</div>
+<div class="line"><span class="lineno">  593</span>        <a class="code hl_function" href="classIO.html#a16222d71ed2dd65f9bf4470dd744b017">DeleteDirectory</a>(path ?? TempPath);</div>
+<div class="line"><span class="lineno">  594</span>    }</div>
+<div class="ttc" id="aclassIO_html_a16222d71ed2dd65f9bf4470dd744b017"><div class="ttname"><a href="classIO.html#a16222d71ed2dd65f9bf4470dd744b017">IO.DeleteDirectory</a></div><div class="ttdeci">static void DeleteDirectory(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00507">IO.cs:507</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00395">DeleteDirectory()</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00507">DeleteDirectory()</a>.</p>
 
 </div>
 </div>
@@ -916,12 +995,101 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00417">417</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  418</span>    {</div>
-<div class="line"><span class="lineno">  419</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(JsonConvert.SerializeObject(t, formatting, jsWriteGeneral), <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
-<div class="line"><span class="lineno">  420</span>    }</div>
-<div class="ttc" id="aclassIO_html_adce48bef3c393d1e4d2d857f978e381b"><div class="ttname"><a href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">IO.jsReadGeneral</a></div><div class="ttdeci">static JsonSerializerSettings jsReadGeneral</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00019">IO.cs:19</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00581">581</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  582</span>    {</div>
+<div class="line"><span class="lineno">  583</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(JsonConvert.SerializeObject(t, formatting, jsWriteGeneral), <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
+<div class="line"><span class="lineno">  584</span>    }</div>
+<div class="ttc" id="aclassIO_html_adce48bef3c393d1e4d2d857f978e381b"><div class="ttname"><a href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">IO.jsReadGeneral</a></div><div class="ttdeci">static JsonSerializerSettings jsReadGeneral</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00092">IO.cs:92</a></div></div>
 </div><!-- fragment -->
+</div>
+</div>
+<a id="a445711f7a154b337a134b78ee340f3c8" name="a445711f7a154b337a134b78ee340f3c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a445711f7a154b337a134b78ee340f3c8">&#9670;&#160;</a></span>ExtractZip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void IO.ExtractZip </td>
+          <td>(</td>
+          <td class="paramtype">string&#160;</td>
+          <td class="paramname"><em>path</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string&#160;</td>
+          <td class="paramname"><em>dest</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long&#160;</td>
+          <td class="paramname"><em>maxBytes</em> = <code>1073741824L</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>maxEntries</em> = <code>8192</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00529">529</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  530</span>    {</div>
+<div class="line"><span class="lineno">  531</span>        <span class="keywordtype">string</span> text = Path.GetFullPath(dest).TrimEnd(<span class="charliteral">&#39;/&#39;</span>, <span class="charliteral">&#39;\\&#39;</span>);</div>
+<div class="line"><span class="lineno">  532</span>        <span class="keywordtype">char</span> directorySeparatorChar = Path.DirectorySeparatorChar;</div>
+<div class="line"><span class="lineno">  533</span>        <span class="keywordtype">string</span> root = text + directorySeparatorChar;</div>
+<div class="line"><span class="lineno">  534</span>        <span class="keyword">using </span>ZipFile zipFile = ZipFile.Read(path);</div>
+<div class="line"><span class="lineno">  535</span>        <span class="keywordflow">if</span> (zipFile.Count &gt; maxEntries)</div>
+<div class="line"><span class="lineno">  536</span>        {</div>
+<div class="line"><span class="lineno">  537</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(<span class="stringliteral">&quot;#io Too many zip entries:&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  538</span>        }</div>
+<div class="line"><span class="lineno">  539</span>        <span class="keywordtype">long</span> num = 0L;</div>
+<div class="line"><span class="lineno">  540</span>        <span class="keywordflow">foreach</span> (ZipEntry <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a> <span class="keywordflow">in</span> zipFile)</div>
+<div class="line"><span class="lineno">  541</span>        {</div>
+<div class="line"><span class="lineno">  542</span>            <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.UncompressedSize &lt; 0 || <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.UncompressedSize &gt; maxBytes - num)</div>
+<div class="line"><span class="lineno">  543</span>            {</div>
+<div class="line"><span class="lineno">  544</span>                <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(<span class="stringliteral">&quot;#io: Zip too large:&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  545</span>            }</div>
+<div class="line"><span class="lineno">  546</span>            num += <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.UncompressedSize;</div>
+<div class="line"><span class="lineno">  547</span>            <a class="code hl_function" href="classIO.html#a7c39c5e3f2a9544dd3e2a0b479261e8b">GetZipEntryPath</a>(root, <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.FileName);</div>
+<div class="line"><span class="lineno">  548</span>        }</div>
+<div class="line"><span class="lineno">  549</span>        <span class="keywordflow">foreach</span> (ZipEntry item2 <span class="keywordflow">in</span> zipFile)</div>
+<div class="line"><span class="lineno">  550</span>        {</div>
+<div class="line"><span class="lineno">  551</span>            <span class="keywordtype">string</span> zipEntryPath = <a class="code hl_function" href="classIO.html#a7c39c5e3f2a9544dd3e2a0b479261e8b">GetZipEntryPath</a>(root, item2.FileName);</div>
+<div class="line"><span class="lineno">  552</span>            <span class="keywordflow">if</span> (item2.IsDirectory)</div>
+<div class="line"><span class="lineno">  553</span>            {</div>
+<div class="line"><span class="lineno">  554</span>                Directory.CreateDirectory(zipEntryPath);</div>
+<div class="line"><span class="lineno">  555</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  556</span>            }</div>
+<div class="line"><span class="lineno">  557</span>            Directory.CreateDirectory(Path.GetDirectoryName(zipEntryPath));</div>
+<div class="line"><span class="lineno">  558</span>            <span class="keyword">using</span> (LimitedStream stream = <span class="keyword">new</span> LimitedStream(<span class="keyword">new</span> FileStream(zipEntryPath, FileMode.Create), maxBytes))</div>
+<div class="line"><span class="lineno">  559</span>            {</div>
+<div class="line"><span class="lineno">  560</span>                item2.Extract(stream);</div>
+<div class="line"><span class="lineno">  561</span>            }</div>
+<div class="line"><span class="lineno">  562</span>            maxBytes -= <span class="keyword">new</span> FileInfo(zipEntryPath).Length;</div>
+<div class="line"><span class="lineno">  563</span>        }</div>
+<div class="line"><span class="lineno">  564</span>    }</div>
+<div class="ttc" id="aContainerFlag_8cs_html_a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc"><div class="ttname"><a href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">ContainerFlag.item</a></div><div class="ttdeci">@ item</div></div>
+<div class="ttc" id="aclassIO_html_a7c39c5e3f2a9544dd3e2a0b479261e8b"><div class="ttname"><a href="classIO.html#a7c39c5e3f2a9544dd3e2a0b479261e8b">IO.GetZipEntryPath</a></div><div class="ttdeci">static string GetZipEntryPath(string root, string name)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00566">IO.cs:566</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00566">GetZipEntryPath()</a>, and <a class="el" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>.</p>
+
 </div>
 </div>
 <a id="a896f4d91c2f78ef83f1720b4a3dd34d4" name="a896f4d91c2f78ef83f1720b4a3dd34d4"></a>
@@ -948,11 +1116,64 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00078">78</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   79</span>    {</div>
-<div class="line"><span class="lineno">   80</span>        <span class="keywordflow">return</span> JsonConvert.SerializeObject(obj, formatting, jsWriteGeneral);</div>
-<div class="line"><span class="lineno">   81</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00151">151</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  152</span>    {</div>
+<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">return</span> JsonConvert.SerializeObject(obj, formatting, jsWriteGeneral);</div>
+<div class="line"><span class="lineno">  154</span>    }</div>
 </div><!-- fragment -->
+</div>
+</div>
+<a id="a7c39c5e3f2a9544dd3e2a0b479261e8b" name="a7c39c5e3f2a9544dd3e2a0b479261e8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c39c5e3f2a9544dd3e2a0b479261e8b">&#9670;&#160;</a></span>GetZipEntryPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static string IO.GetZipEntryPath </td>
+          <td>(</td>
+          <td class="paramtype">string&#160;</td>
+          <td class="paramname"><em>root</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string&#160;</td>
+          <td class="paramname"><em>name</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00566">566</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  567</span>    {</div>
+<div class="line"><span class="lineno">  568</span>        name = name.Replace(<span class="charliteral">&#39;\\&#39;</span>, <span class="charliteral">&#39;/&#39;</span>);</div>
+<div class="line"><span class="lineno">  569</span>        <span class="keywordflow">if</span> (name.Length &gt; 1 &amp;&amp; name[1] == <span class="charliteral">&#39;:&#39;</span>)</div>
+<div class="line"><span class="lineno">  570</span>        {</div>
+<div class="line"><span class="lineno">  571</span>            name = name[2..];</div>
+<div class="line"><span class="lineno">  572</span>        }</div>
+<div class="line"><span class="lineno">  573</span>        <span class="keywordtype">string</span> fullPath = Path.GetFullPath(Path.Combine(root, name.TrimStart(<span class="charliteral">&#39;/&#39;</span>)));</div>
+<div class="line"><span class="lineno">  574</span>        <span class="keywordflow">if</span> (!fullPath.StartsWith(root, StringComparison.Ordinal))</div>
+<div class="line"><span class="lineno">  575</span>        {</div>
+<div class="line"><span class="lineno">  576</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(<span class="stringliteral">&quot;#io: Invalid zip entry:&quot;</span> + name);</div>
+<div class="line"><span class="lineno">  577</span>        }</div>
+<div class="line"><span class="lineno">  578</span>        <span class="keywordflow">return</span> fullPath;</div>
+<div class="line"><span class="lineno">  579</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00529">ExtractZip()</a>.</p>
+
 </div>
 </div>
 <a id="ad663294fae919a3485e1356b597f40be" name="ad663294fae919a3485e1356b597f40be"></a>
@@ -979,62 +1200,128 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00201">201</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  202</span>    {</div>
-<div class="line"><span class="lineno">  203</span>        <span class="keyword">using </span>FileStream fileStream = File.OpenRead(path);</div>
-<div class="line"><span class="lineno">  204</span>        <span class="keywordflow">if</span> (fileStream.Length == 0L)</div>
-<div class="line"><span class="lineno">  205</span>        {</div>
-<div class="line"><span class="lineno">  206</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  207</span>        }</div>
-<div class="line"><span class="lineno">  208</span>        <span class="keywordtype">bool</span> flag;</div>
-<div class="line"><span class="lineno">  209</span>        <span class="keywordflow">while</span> (<span class="keyword">true</span>)</div>
-<div class="line"><span class="lineno">  210</span>        {</div>
-<div class="line"><span class="lineno">  211</span>            <span class="keywordflow">switch</span> (fileStream.ReadByte())</div>
-<div class="line"><span class="lineno">  212</span>            {</div>
-<div class="line"><span class="lineno">  213</span>            <span class="keywordflow">case</span> 9:</div>
-<div class="line"><span class="lineno">  214</span>            <span class="keywordflow">case</span> 10:</div>
-<div class="line"><span class="lineno">  215</span>            <span class="keywordflow">case</span> 13:</div>
-<div class="line"><span class="lineno">  216</span>            <span class="keywordflow">case</span> 32:</div>
-<div class="line"><span class="lineno">  217</span>            <span class="keywordflow">case</span> 187:</div>
-<div class="line"><span class="lineno">  218</span>            <span class="keywordflow">case</span> 191:</div>
-<div class="line"><span class="lineno">  219</span>            <span class="keywordflow">case</span> 239:</div>
-<div class="line"><span class="lineno">  220</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  221</span>            <span class="keywordflow">case</span> -1:</div>
-<div class="line"><span class="lineno">  222</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  223</span>            <span class="keywordflow">case</span> 34:</div>
-<div class="line"><span class="lineno">  224</span>            <span class="keywordflow">case</span> 45:</div>
-<div class="line"><span class="lineno">  225</span>            <span class="keywordflow">case</span> 48:</div>
-<div class="line"><span class="lineno">  226</span>            <span class="keywordflow">case</span> 49:</div>
-<div class="line"><span class="lineno">  227</span>            <span class="keywordflow">case</span> 50:</div>
-<div class="line"><span class="lineno">  228</span>            <span class="keywordflow">case</span> 51:</div>
-<div class="line"><span class="lineno">  229</span>            <span class="keywordflow">case</span> 52:</div>
-<div class="line"><span class="lineno">  230</span>            <span class="keywordflow">case</span> 53:</div>
-<div class="line"><span class="lineno">  231</span>            <span class="keywordflow">case</span> 54:</div>
-<div class="line"><span class="lineno">  232</span>            <span class="keywordflow">case</span> 55:</div>
-<div class="line"><span class="lineno">  233</span>            <span class="keywordflow">case</span> 56:</div>
-<div class="line"><span class="lineno">  234</span>            <span class="keywordflow">case</span> 57:</div>
-<div class="line"><span class="lineno">  235</span>            <span class="keywordflow">case</span> 91:</div>
-<div class="line"><span class="lineno">  236</span>            <span class="keywordflow">case</span> 102:</div>
-<div class="line"><span class="lineno">  237</span>            <span class="keywordflow">case</span> 110:</div>
-<div class="line"><span class="lineno">  238</span>            <span class="keywordflow">case</span> 116:</div>
-<div class="line"><span class="lineno">  239</span>            <span class="keywordflow">case</span> 123:</div>
-<div class="line"><span class="lineno">  240</span>                flag = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  241</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  242</span>            <span class="keywordflow">default</span>:</div>
-<div class="line"><span class="lineno">  243</span>                flag = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  244</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  245</span>            }</div>
-<div class="line"><span class="lineno">  246</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  247</span>        }</div>
-<div class="line"><span class="lineno">  248</span>        <span class="keywordflow">return</span> !flag;</div>
-<div class="line"><span class="lineno">  249</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00287">287</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  288</span>    {</div>
+<div class="line"><span class="lineno">  289</span>        <span class="keyword">using </span>FileStream fileStream = File.OpenRead(path);</div>
+<div class="line"><span class="lineno">  290</span>        <span class="keywordflow">if</span> (fileStream.Length == 0L)</div>
+<div class="line"><span class="lineno">  291</span>        {</div>
+<div class="line"><span class="lineno">  292</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  293</span>        }</div>
+<div class="line"><span class="lineno">  294</span>        <span class="keywordtype">bool</span> flag;</div>
+<div class="line"><span class="lineno">  295</span>        <span class="keywordflow">while</span> (<span class="keyword">true</span>)</div>
+<div class="line"><span class="lineno">  296</span>        {</div>
+<div class="line"><span class="lineno">  297</span>            <span class="keywordflow">switch</span> (fileStream.ReadByte())</div>
+<div class="line"><span class="lineno">  298</span>            {</div>
+<div class="line"><span class="lineno">  299</span>            <span class="keywordflow">case</span> 9:</div>
+<div class="line"><span class="lineno">  300</span>            <span class="keywordflow">case</span> 10:</div>
+<div class="line"><span class="lineno">  301</span>            <span class="keywordflow">case</span> 13:</div>
+<div class="line"><span class="lineno">  302</span>            <span class="keywordflow">case</span> 32:</div>
+<div class="line"><span class="lineno">  303</span>            <span class="keywordflow">case</span> 187:</div>
+<div class="line"><span class="lineno">  304</span>            <span class="keywordflow">case</span> 191:</div>
+<div class="line"><span class="lineno">  305</span>            <span class="keywordflow">case</span> 239:</div>
+<div class="line"><span class="lineno">  306</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  307</span>            <span class="keywordflow">case</span> -1:</div>
+<div class="line"><span class="lineno">  308</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  309</span>            <span class="keywordflow">case</span> 34:</div>
+<div class="line"><span class="lineno">  310</span>            <span class="keywordflow">case</span> 45:</div>
+<div class="line"><span class="lineno">  311</span>            <span class="keywordflow">case</span> 48:</div>
+<div class="line"><span class="lineno">  312</span>            <span class="keywordflow">case</span> 49:</div>
+<div class="line"><span class="lineno">  313</span>            <span class="keywordflow">case</span> 50:</div>
+<div class="line"><span class="lineno">  314</span>            <span class="keywordflow">case</span> 51:</div>
+<div class="line"><span class="lineno">  315</span>            <span class="keywordflow">case</span> 52:</div>
+<div class="line"><span class="lineno">  316</span>            <span class="keywordflow">case</span> 53:</div>
+<div class="line"><span class="lineno">  317</span>            <span class="keywordflow">case</span> 54:</div>
+<div class="line"><span class="lineno">  318</span>            <span class="keywordflow">case</span> 55:</div>
+<div class="line"><span class="lineno">  319</span>            <span class="keywordflow">case</span> 56:</div>
+<div class="line"><span class="lineno">  320</span>            <span class="keywordflow">case</span> 57:</div>
+<div class="line"><span class="lineno">  321</span>            <span class="keywordflow">case</span> 91:</div>
+<div class="line"><span class="lineno">  322</span>            <span class="keywordflow">case</span> 102:</div>
+<div class="line"><span class="lineno">  323</span>            <span class="keywordflow">case</span> 110:</div>
+<div class="line"><span class="lineno">  324</span>            <span class="keywordflow">case</span> 116:</div>
+<div class="line"><span class="lineno">  325</span>            <span class="keywordflow">case</span> 123:</div>
+<div class="line"><span class="lineno">  326</span>                flag = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  327</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  328</span>            <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  329</span>                flag = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  330</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  331</span>            }</div>
+<div class="line"><span class="lineno">  332</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  333</span>        }</div>
+<div class="line"><span class="lineno">  334</span>        <span class="keywordflow">return</span> !flag;</div>
+<div class="line"><span class="lineno">  335</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00260">Decompress()</a>, and <a class="el" href="IO_8cs_source.html#l00117">LoadFile&lt; T &gt;()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00351">Decompress()</a>, and <a class="el" href="IO_8cs_source.html#l00195">LoadFile&lt; T &gt;()</a>.</p>
+
+</div>
+</div>
+<a id="a262ecb8fee666e8d3280a4f6c91315f7" name="a262ecb8fee666e8d3280a4f6c91315f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a262ecb8fee666e8d3280a4f6c91315f7">&#9670;&#160;</a></span>LoadFile&lt; T &gt;() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static T IO.LoadFile&lt; T &gt; </td>
+          <td>(</td>
+          <td class="paramtype">string&#160;</td>
+          <td class="paramname"><em>path</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>compress</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">JsonSerializerSettings&#160;</td>
+          <td class="paramname"><em>setting</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>maxChars</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00195">195</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  196</span>    {</div>
+<div class="line"><span class="lineno">  197</span>        <span class="keywordflow">if</span> (!File.Exists(path))</div>
+<div class="line"><span class="lineno">  198</span>        {</div>
+<div class="line"><span class="lineno">  199</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io File does not exist:&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  200</span>            <span class="keywordflow">return</span> <span class="keywordflow">default</span>(T);</div>
+<div class="line"><span class="lineno">  201</span>        }</div>
+<div class="line"><span class="lineno">  202</span>        <span class="keywordflow">if</span> (<span class="keyword">new</span> FileInfo(path).Length &gt; maxChars)</div>
+<div class="line"><span class="lineno">  203</span>        {</div>
+<div class="line"><span class="lineno">  204</span>            <span class="keywordflow">throw</span> <span class="keyword">new</span> IOException(<span class="stringliteral">&quot;#io Too large:&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  205</span>        }</div>
+<div class="line"><span class="lineno">  206</span>        <span class="keywordtype">string</span> value = (<a class="code hl_function" href="classIO.html#ad663294fae919a3485e1356b597f40be">IsCompressed</a>(path) ? <a class="code hl_function" href="classIO.html#a6608819b60994ec51d2efcbdfa0a76d1">Decompress</a>(path, maxChars) : File.ReadAllText(path));</div>
+<div class="line"><span class="lineno">  207</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io LoadFile;&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  208</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(value, setting ?? <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
+<div class="line"><span class="lineno">  209</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>, <a class="el" href="IO_8cs_source.html#l00346">Decompress()</a>, and <a class="el" href="IO_8cs_source.html#l00287">IsCompressed()</a>.</p>
 
 </div>
 </div>
 <a id="ad814d04b5c48614a935017c72f741147" name="ad814d04b5c48614a935017c72f741147"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad814d04b5c48614a935017c72f741147">&#9670;&#160;</a></span>LoadFile&lt; T &gt;()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad814d04b5c48614a935017c72f741147">&#9670;&#160;</a></span>LoadFile&lt; T &gt;() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1073,21 +1360,11 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00117">117</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  118</span>    {</div>
-<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">if</span> (!File.Exists(path))</div>
-<div class="line"><span class="lineno">  120</span>        {</div>
-<div class="line"><span class="lineno">  121</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io File does not exist:&quot;</span> + path);</div>
-<div class="line"><span class="lineno">  122</span>            <span class="keywordflow">return</span> <span class="keywordflow">default</span>(T);</div>
-<div class="line"><span class="lineno">  123</span>        }</div>
-<div class="line"><span class="lineno">  124</span>        <span class="keywordtype">string</span> value = (<a class="code hl_function" href="classIO.html#ad663294fae919a3485e1356b597f40be">IsCompressed</a>(path) ? <a class="code hl_function" href="classIO.html#a6608819b60994ec51d2efcbdfa0a76d1">Decompress</a>(path) : File.ReadAllText(path));</div>
-<div class="line"><span class="lineno">  125</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io LoadFile;&quot;</span> + path);</div>
-<div class="line"><span class="lineno">  126</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(value, setting ?? <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
-<div class="line"><span class="lineno">  127</span>    }</div>
-<div class="ttc" id="aclassIO_html_a6608819b60994ec51d2efcbdfa0a76d1"><div class="ttname"><a href="classIO.html#a6608819b60994ec51d2efcbdfa0a76d1">IO.Decompress</a></div><div class="ttdeci">static string Decompress(string path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00260">IO.cs:260</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00190">190</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  191</span>    {</div>
+<div class="line"><span class="lineno">  192</span>        <span class="keywordflow">return</span> LoadFile&lt;T&gt;(path, compress, setting, <span class="keywordtype">int</span>.MaxValue);</div>
+<div class="line"><span class="lineno">  193</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>, <a class="el" href="IO_8cs_source.html#l00260">Decompress()</a>, and <a class="el" href="IO_8cs_source.html#l00201">IsCompressed()</a>.</p>
-
 </div>
 </div>
 <a id="ae845f5f4359dd64225befbe94f6d73c0" name="ae845f5f4359dd64225befbe94f6d73c0"></a>
@@ -1114,10 +1391,10 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00083">83</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   84</span>    {</div>
-<div class="line"><span class="lineno">   85</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(json, <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
-<div class="line"><span class="lineno">   86</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00156">156</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  157</span>    {</div>
+<div class="line"><span class="lineno">  158</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(json, <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
+<div class="line"><span class="lineno">  159</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1163,11 +1440,11 @@ Properties</h2></td></tr>
 </dl>
 </div>
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00432">432</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  432</span>                                                                               : UnityEngine.Object</div>
-<div class="line"><span class="lineno">  433</span>    {</div>
-<div class="line"><span class="lineno">  434</span>        <span class="keywordflow">return</span> LoadObject&lt;T&gt;(file.FullName, option);</div>
-<div class="line"><span class="lineno">  435</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00596">596</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  596</span>                                                                               : UnityEngine.Object</div>
+<div class="line"><span class="lineno">  597</span>    {</div>
+<div class="line"><span class="lineno">  598</span>        <span class="keywordflow">return</span> LoadObject&lt;T&gt;(file.FullName, option);</div>
+<div class="line"><span class="lineno">  599</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1213,41 +1490,41 @@ Properties</h2></td></tr>
 </dl>
 </div>
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00437">437</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  437</span>                                                                              : UnityEngine.Object</div>
-<div class="line"><span class="lineno">  438</span>    {</div>
-<div class="line"><span class="lineno">  439</span>        Type typeFromHandle = typeof(T);</div>
-<div class="line"><span class="lineno">  440</span>        <span class="keywordflow">if</span> (typeFromHandle == typeof(Sprite))</div>
-<div class="line"><span class="lineno">  441</span>        {</div>
-<div class="line"><span class="lineno">  442</span>            <a class="code hl_class" href="classSpriteLoadOption.html">SpriteLoadOption</a> spriteLoadOption = option as <a class="code hl_class" href="classSpriteLoadOption.html">SpriteLoadOption</a>;</div>
-<div class="line"><span class="lineno">  443</span>            Texture2D texture2D = ((spriteLoadOption == <span class="keyword">null</span> || !spriteLoadOption.<a class="code hl_variable" href="classSpriteLoadOption.html#a26008c784353dc2f9b258f76b9b7802b">mipmap</a>.HasValue) ? <a class="code hl_function" href="classIO.html#ae5e5735da261f46af4ae0e268b5bf1cf">LoadPNG</a>(_path) : <a class="code hl_class" href="classImageLoader.html">ImageLoader</a>.<a class="code hl_function" href="classImageLoader.html#a03ed6c802ec6782fdcb7d66e87191007">Load</a>(_path, FilterMode.Point, spriteLoadOption.<a class="code hl_variable" href="classSpriteLoadOption.html#a26008c784353dc2f9b258f76b9b7802b">mipmap</a>));</div>
-<div class="line"><span class="lineno">  444</span>            <span class="keywordflow">if</span> (!texture2D)</div>
-<div class="line"><span class="lineno">  445</span>            {</div>
-<div class="line"><span class="lineno">  446</span>                <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">  447</span>            }</div>
-<div class="line"><span class="lineno">  448</span>            <span class="keywordflow">return</span> Sprite.Create(texture2D, <span class="keyword">new</span> Rect(0f, 0f, texture2D.width, texture2D.height), spriteLoadOption?.<a class="code hl_variable" href="classSpriteLoadOption.html#a18a90f2fd8188f92c52e6d33c4b3cb54">pivot</a> ?? <span class="keyword">new</span> Vector2(0.5f, 0f), 100f) as T;</div>
-<div class="line"><span class="lineno">  449</span>        }</div>
-<div class="line"><span class="lineno">  450</span>        <span class="keywordflow">if</span> (typeFromHandle == typeof(Texture2D))</div>
-<div class="line"><span class="lineno">  451</span>        {</div>
-<div class="line"><span class="lineno">  452</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classIO.html#ae5e5735da261f46af4ae0e268b5bf1cf">LoadPNG</a>(_path) as T;</div>
-<div class="line"><span class="lineno">  453</span>        }</div>
-<div class="line"><span class="lineno">  454</span>        <span class="keywordflow">if</span> (typeof(<a class="code hl_class" href="classExcelData.html">ExcelData</a>).IsAssignableFrom(typeFromHandle))</div>
-<div class="line"><span class="lineno">  455</span>        {</div>
-<div class="line"><span class="lineno">  456</span>            T val = Activator.CreateInstance&lt;T&gt;();</div>
-<div class="line"><span class="lineno">  457</span>            (val as <a class="code hl_class" href="classExcelData.html">ExcelData</a>).path = _path;</div>
-<div class="line"><span class="lineno">  458</span>            <span class="keywordflow">return</span> val;</div>
-<div class="line"><span class="lineno">  459</span>        }</div>
-<div class="line"><span class="lineno">  460</span>        <span class="keywordflow">if</span> (typeFromHandle == typeof(<a class="code hl_class" href="classTextData.html">TextData</a>))</div>
-<div class="line"><span class="lineno">  461</span>        {</div>
-<div class="line"><span class="lineno">  462</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_class" href="classTextData.html">TextData</a></div>
-<div class="line"><span class="lineno">  463</span>            {</div>
-<div class="line"><span class="lineno">  464</span>                lines = File.ReadAllLines(_path)</div>
-<div class="line"><span class="lineno">  465</span>            } as T;</div>
-<div class="line"><span class="lineno">  466</span>        }</div>
-<div class="line"><span class="lineno">  467</span>        <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">  468</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00601">601</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  601</span>                                                                              : UnityEngine.Object</div>
+<div class="line"><span class="lineno">  602</span>    {</div>
+<div class="line"><span class="lineno">  603</span>        Type typeFromHandle = typeof(T);</div>
+<div class="line"><span class="lineno">  604</span>        <span class="keywordflow">if</span> (typeFromHandle == typeof(Sprite))</div>
+<div class="line"><span class="lineno">  605</span>        {</div>
+<div class="line"><span class="lineno">  606</span>            <a class="code hl_class" href="classSpriteLoadOption.html">SpriteLoadOption</a> spriteLoadOption = option as <a class="code hl_class" href="classSpriteLoadOption.html">SpriteLoadOption</a>;</div>
+<div class="line"><span class="lineno">  607</span>            Texture2D texture2D = ((spriteLoadOption == <span class="keyword">null</span> || !spriteLoadOption.<a class="code hl_variable" href="classSpriteLoadOption.html#a26008c784353dc2f9b258f76b9b7802b">mipmap</a>.HasValue) ? <a class="code hl_function" href="classIO.html#ae5e5735da261f46af4ae0e268b5bf1cf">LoadPNG</a>(_path) : <a class="code hl_class" href="classImageLoader.html">ImageLoader</a>.<a class="code hl_function" href="classImageLoader.html#a03ed6c802ec6782fdcb7d66e87191007">Load</a>(_path, FilterMode.Point, spriteLoadOption.<a class="code hl_variable" href="classSpriteLoadOption.html#a26008c784353dc2f9b258f76b9b7802b">mipmap</a>));</div>
+<div class="line"><span class="lineno">  608</span>            <span class="keywordflow">if</span> (!texture2D)</div>
+<div class="line"><span class="lineno">  609</span>            {</div>
+<div class="line"><span class="lineno">  610</span>                <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  611</span>            }</div>
+<div class="line"><span class="lineno">  612</span>            <span class="keywordflow">return</span> Sprite.Create(texture2D, <span class="keyword">new</span> Rect(0f, 0f, texture2D.width, texture2D.height), spriteLoadOption?.<a class="code hl_variable" href="classSpriteLoadOption.html#a18a90f2fd8188f92c52e6d33c4b3cb54">pivot</a> ?? <span class="keyword">new</span> Vector2(0.5f, 0f), 100f) as T;</div>
+<div class="line"><span class="lineno">  613</span>        }</div>
+<div class="line"><span class="lineno">  614</span>        <span class="keywordflow">if</span> (typeFromHandle == typeof(Texture2D))</div>
+<div class="line"><span class="lineno">  615</span>        {</div>
+<div class="line"><span class="lineno">  616</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classIO.html#ae5e5735da261f46af4ae0e268b5bf1cf">LoadPNG</a>(_path) as T;</div>
+<div class="line"><span class="lineno">  617</span>        }</div>
+<div class="line"><span class="lineno">  618</span>        <span class="keywordflow">if</span> (typeof(<a class="code hl_class" href="classExcelData.html">ExcelData</a>).IsAssignableFrom(typeFromHandle))</div>
+<div class="line"><span class="lineno">  619</span>        {</div>
+<div class="line"><span class="lineno">  620</span>            T val = Activator.CreateInstance&lt;T&gt;();</div>
+<div class="line"><span class="lineno">  621</span>            (val as <a class="code hl_class" href="classExcelData.html">ExcelData</a>).path = _path;</div>
+<div class="line"><span class="lineno">  622</span>            <span class="keywordflow">return</span> val;</div>
+<div class="line"><span class="lineno">  623</span>        }</div>
+<div class="line"><span class="lineno">  624</span>        <span class="keywordflow">if</span> (typeFromHandle == typeof(<a class="code hl_class" href="classTextData.html">TextData</a>))</div>
+<div class="line"><span class="lineno">  625</span>        {</div>
+<div class="line"><span class="lineno">  626</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_class" href="classTextData.html">TextData</a></div>
+<div class="line"><span class="lineno">  627</span>            {</div>
+<div class="line"><span class="lineno">  628</span>                lines = File.ReadAllLines(_path)</div>
+<div class="line"><span class="lineno">  629</span>            } as T;</div>
+<div class="line"><span class="lineno">  630</span>        }</div>
+<div class="line"><span class="lineno">  631</span>        <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  632</span>    }</div>
 <div class="ttc" id="aclassExcelData_html"><div class="ttname"><a href="classExcelData.html">ExcelData</a></div><div class="ttdef"><b>Definition:</b> <a href="ExcelData_8cs_source.html#l00010">ExcelData.cs:11</a></div></div>
-<div class="ttc" id="aclassIO_html_ae5e5735da261f46af4ae0e268b5bf1cf"><div class="ttname"><a href="classIO.html#ae5e5735da261f46af4ae0e268b5bf1cf">IO.LoadPNG</a></div><div class="ttdeci">static Texture2D LoadPNG(string _path, FilterMode filter=FilterMode.Point)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00476">IO.cs:476</a></div></div>
+<div class="ttc" id="aclassIO_html_ae5e5735da261f46af4ae0e268b5bf1cf"><div class="ttname"><a href="classIO.html#ae5e5735da261f46af4ae0e268b5bf1cf">IO.LoadPNG</a></div><div class="ttdeci">static Texture2D LoadPNG(string _path, FilterMode filter=FilterMode.Point)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00640">IO.cs:640</a></div></div>
 <div class="ttc" id="aclassImageLoader_html"><div class="ttname"><a href="classImageLoader.html">ImageLoader</a></div><div class="ttdef"><b>Definition:</b> <a href="ImageLoader_8cs_source.html#l00004">ImageLoader.cs:5</a></div></div>
 <div class="ttc" id="aclassImageLoader_html_a03ed6c802ec6782fdcb7d66e87191007"><div class="ttname"><a href="classImageLoader.html#a03ed6c802ec6782fdcb7d66e87191007">ImageLoader.Load</a></div><div class="ttdeci">static Texture2D Load(string _path, FilterMode filter, Vector2Int? mipmap)</div><div class="ttdef"><b>Definition:</b> <a href="ImageLoader_8cs_source.html#l00011">ImageLoader.cs:11</a></div></div>
 <div class="ttc" id="aclassSpriteLoadOption_html"><div class="ttname"><a href="classSpriteLoadOption.html">SpriteLoadOption</a></div><div class="ttdef"><b>Definition:</b> <a href="SpriteLoadOption_8cs_source.html#l00003">SpriteLoadOption.cs:4</a></div></div>
@@ -1255,7 +1532,7 @@ Properties</h2></td></tr>
 <div class="ttc" id="aclassSpriteLoadOption_html_a26008c784353dc2f9b258f76b9b7802b"><div class="ttname"><a href="classSpriteLoadOption.html#a26008c784353dc2f9b258f76b9b7802b">SpriteLoadOption.mipmap</a></div><div class="ttdeci">Vector2Int? mipmap</div><div class="ttdef"><b>Definition:</b> <a href="SpriteLoadOption_8cs_source.html#l00009">SpriteLoadOption.cs:9</a></div></div>
 <div class="ttc" id="aclassTextData_html"><div class="ttname"><a href="classTextData.html">TextData</a></div><div class="ttdef"><b>Definition:</b> <a href="TextData_8cs_source.html#l00003">TextData.cs:4</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="ImageLoader_8cs_source.html#l00011">ImageLoader.Load()</a>, <a class="el" href="IO_8cs_source.html#l00476">LoadPNG()</a>, <a class="el" href="SpriteLoadOption_8cs_source.html#l00009">SpriteLoadOption.mipmap</a>, and <a class="el" href="SpriteLoadOption_8cs_source.html#l00005">SpriteLoadOption.pivot</a>.</p>
+<p class="reference">References <a class="el" href="ImageLoader_8cs_source.html#l00011">ImageLoader.Load()</a>, <a class="el" href="IO_8cs_source.html#l00640">LoadPNG()</a>, <a class="el" href="SpriteLoadOption_8cs_source.html#l00009">SpriteLoadOption.mipmap</a>, and <a class="el" href="SpriteLoadOption_8cs_source.html#l00005">SpriteLoadOption.pivot</a>.</p>
 
 </div>
 </div>
@@ -1293,15 +1570,15 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00476">476</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  477</span>    {</div>
-<div class="line"><span class="lineno">  478</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="classImageLoader.html">ImageLoader</a>.<a class="code hl_function" href="classImageLoader.html#a805c55d4e013e9338bcba645eff7318c">LoadPNG</a>(_path, filter);</div>
-<div class="line"><span class="lineno">  479</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00640">640</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  641</span>    {</div>
+<div class="line"><span class="lineno">  642</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="classImageLoader.html">ImageLoader</a>.<a class="code hl_function" href="classImageLoader.html#a805c55d4e013e9338bcba645eff7318c">LoadPNG</a>(_path, filter);</div>
+<div class="line"><span class="lineno">  643</span>    }</div>
 <div class="ttc" id="aclassImageLoader_html_a805c55d4e013e9338bcba645eff7318c"><div class="ttname"><a href="classImageLoader.html#a805c55d4e013e9338bcba645eff7318c">ImageLoader.LoadPNG</a></div><div class="ttdeci">static Texture2D LoadPNG(string _path, FilterMode filter=FilterMode.Point)</div><div class="ttdef"><b>Definition:</b> <a href="ImageLoader_8cs_source.html#l00006">ImageLoader.cs:6</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ImageLoader_8cs_source.html#l00006">ImageLoader.LoadPNG()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00437">LoadObject&lt; T &gt;()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00601">LoadObject&lt; T &gt;()</a>.</p>
 
 </div>
 </div>
@@ -1339,16 +1616,16 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00129">129</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  130</span>    {</div>
-<div class="line"><span class="lineno">  131</span>        stream.Position = 0L;</div>
-<div class="line"><span class="lineno">  132</span>        <span class="keywordtype">string</span> value = <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><span class="lineno">  133</span>        <span class="keyword">using</span> (StreamReader streamReader = <span class="keyword">new</span> StreamReader(stream))</div>
-<div class="line"><span class="lineno">  134</span>        {</div>
-<div class="line"><span class="lineno">  135</span>            value = streamReader.ReadToEnd();</div>
-<div class="line"><span class="lineno">  136</span>        }</div>
-<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(value, setting ?? <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
-<div class="line"><span class="lineno">  138</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00211">211</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  212</span>    {</div>
+<div class="line"><span class="lineno">  213</span>        stream.Position = 0L;</div>
+<div class="line"><span class="lineno">  214</span>        <span class="keywordtype">string</span> value = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><span class="lineno">  215</span>        <span class="keyword">using</span> (StreamReader streamReader = <span class="keyword">new</span> StreamReader(stream))</div>
+<div class="line"><span class="lineno">  216</span>        {</div>
+<div class="line"><span class="lineno">  217</span>            value = streamReader.ReadToEnd();</div>
+<div class="line"><span class="lineno">  218</span>        }</div>
+<div class="line"><span class="lineno">  219</span>        <span class="keywordflow">return</span> JsonConvert.DeserializeObject&lt;T&gt;(value, setting ?? <a class="code hl_variable" href="classIO.html#adce48bef3c393d1e4d2d857f978e381b">jsReadGeneral</a>);</div>
+<div class="line"><span class="lineno">  220</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1376,20 +1653,20 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00500">500</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  501</span>    {</div>
-<div class="line"><span class="lineno">  502</span>        <span class="keywordtype">string</span>[] array = <a class="code hl_function" href="classIO.html#a0a40c97df4bcb6632fee67504caa619d">LoadTextArray</a>(_path);</div>
-<div class="line"><span class="lineno">  503</span>        <span class="keywordtype">string</span> text = <span class="stringliteral">&quot;&quot;</span>;</div>
-<div class="line"><span class="lineno">  504</span>        <span class="keywordtype">string</span>[] array2 = array;</div>
-<div class="line"><span class="lineno">  505</span>        <span class="keywordflow">foreach</span> (<span class="keywordtype">string</span> text2 <span class="keywordflow">in</span> array2)</div>
-<div class="line"><span class="lineno">  506</span>        {</div>
-<div class="line"><span class="lineno">  507</span>            text = text + text2 + Environment.NewLine;</div>
-<div class="line"><span class="lineno">  508</span>        }</div>
-<div class="line"><span class="lineno">  509</span>        <span class="keywordflow">return</span> text;</div>
-<div class="line"><span class="lineno">  510</span>    }</div>
-<div class="ttc" id="aclassIO_html_a0a40c97df4bcb6632fee67504caa619d"><div class="ttname"><a href="classIO.html#a0a40c97df4bcb6632fee67504caa619d">IO.LoadTextArray</a></div><div class="ttdeci">static string[] LoadTextArray(string _path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00486">IO.cs:486</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00664">664</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  665</span>    {</div>
+<div class="line"><span class="lineno">  666</span>        <span class="keywordtype">string</span>[] array = <a class="code hl_function" href="classIO.html#a0a40c97df4bcb6632fee67504caa619d">LoadTextArray</a>(_path);</div>
+<div class="line"><span class="lineno">  667</span>        <span class="keywordtype">string</span> text = <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><span class="lineno">  668</span>        <span class="keywordtype">string</span>[] array2 = array;</div>
+<div class="line"><span class="lineno">  669</span>        <span class="keywordflow">foreach</span> (<span class="keywordtype">string</span> text2 <span class="keywordflow">in</span> array2)</div>
+<div class="line"><span class="lineno">  670</span>        {</div>
+<div class="line"><span class="lineno">  671</span>            text = text + text2 + Environment.NewLine;</div>
+<div class="line"><span class="lineno">  672</span>        }</div>
+<div class="line"><span class="lineno">  673</span>        <span class="keywordflow">return</span> text;</div>
+<div class="line"><span class="lineno">  674</span>    }</div>
+<div class="ttc" id="aclassIO_html_a0a40c97df4bcb6632fee67504caa619d"><div class="ttname"><a href="classIO.html#a0a40c97df4bcb6632fee67504caa619d">IO.LoadTextArray</a></div><div class="ttdeci">static string[] LoadTextArray(string _path)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00650">IO.cs:650</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00486">LoadTextArray()</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00650">LoadTextArray()</a>.</p>
 
 </div>
 </div>
@@ -1417,23 +1694,23 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00486">486</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  487</span>    {</div>
-<div class="line"><span class="lineno">  488</span>        <span class="keywordflow">if</span> (!File.Exists(_path))</div>
-<div class="line"><span class="lineno">  489</span>        {</div>
-<div class="line"><span class="lineno">  490</span>            _path += <span class="stringliteral">&quot;.txt&quot;</span>;</div>
-<div class="line"><span class="lineno">  491</span>            <span class="keywordflow">if</span> (!File.Exists(_path))</div>
-<div class="line"><span class="lineno">  492</span>            {</div>
-<div class="line"><span class="lineno">  493</span>                <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(_path);</div>
-<div class="line"><span class="lineno">  494</span>                <span class="keywordflow">return</span> Array.Empty&lt;<span class="keywordtype">string</span>&gt;();</div>
-<div class="line"><span class="lineno">  495</span>            }</div>
-<div class="line"><span class="lineno">  496</span>        }</div>
-<div class="line"><span class="lineno">  497</span>        <span class="keywordflow">return</span> File.ReadAllLines(_path);</div>
-<div class="line"><span class="lineno">  498</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00650">650</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  651</span>    {</div>
+<div class="line"><span class="lineno">  652</span>        <span class="keywordflow">if</span> (!File.Exists(_path))</div>
+<div class="line"><span class="lineno">  653</span>        {</div>
+<div class="line"><span class="lineno">  654</span>            _path += <span class="stringliteral">&quot;.txt&quot;</span>;</div>
+<div class="line"><span class="lineno">  655</span>            <span class="keywordflow">if</span> (!File.Exists(_path))</div>
+<div class="line"><span class="lineno">  656</span>            {</div>
+<div class="line"><span class="lineno">  657</span>                <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(_path);</div>
+<div class="line"><span class="lineno">  658</span>                <span class="keywordflow">return</span> Array.Empty&lt;<span class="keywordtype">string</span>&gt;();</div>
+<div class="line"><span class="lineno">  659</span>            }</div>
+<div class="line"><span class="lineno">  660</span>        }</div>
+<div class="line"><span class="lineno">  661</span>        <span class="keywordflow">return</span> File.ReadAllLines(_path);</div>
+<div class="line"><span class="lineno">  662</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00500">LoadText()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00664">LoadText()</a>.</p>
 
 </div>
 </div>
@@ -1471,9 +1748,9 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00065">65</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>    {</div>
-<div class="line"><span class="lineno">   67</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00138">138</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  139</span>    {</div>
+<div class="line"><span class="lineno">  140</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1500,15 +1777,15 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00069">69</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   70</span>    {</div>
-<div class="line"><span class="lineno">   71</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="classIO.html#afce8b6567339f9ee0269d8edce9d9d90">log</a>.IsEmpty())</div>
-<div class="line"><span class="lineno">   72</span>        {</div>
-<div class="line"><span class="lineno">   73</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.LogWarning(log);</div>
-<div class="line"><span class="lineno">   74</span>            <a class="code hl_variable" href="classIO.html#afce8b6567339f9ee0269d8edce9d9d90">log</a> = <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">   75</span>        }</div>
-<div class="line"><span class="lineno">   76</span>    }</div>
-<div class="ttc" id="aclassIO_html_afce8b6567339f9ee0269d8edce9d9d90"><div class="ttname"><a href="classIO.html#afce8b6567339f9ee0269d8edce9d9d90">IO.log</a></div><div class="ttdeci">static string log</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00017">IO.cs:17</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00142">142</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  143</span>    {</div>
+<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="classIO.html#afce8b6567339f9ee0269d8edce9d9d90">log</a>.IsEmpty())</div>
+<div class="line"><span class="lineno">  145</span>        {</div>
+<div class="line"><span class="lineno">  146</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.LogWarning(log);</div>
+<div class="line"><span class="lineno">  147</span>            <a class="code hl_variable" href="classIO.html#afce8b6567339f9ee0269d8edce9d9d90">log</a> = <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  148</span>        }</div>
+<div class="line"><span class="lineno">  149</span>    }</div>
+<div class="ttc" id="aclassIO_html_afce8b6567339f9ee0269d8edce9d9d90"><div class="ttname"><a href="classIO.html#afce8b6567339f9ee0269d8edce9d9d90">IO.log</a></div><div class="ttdeci">static string log</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00090">IO.cs:90</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
@@ -1538,18 +1815,18 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00188">188</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  189</span>    {</div>
-<div class="line"><span class="lineno">  190</span>        <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  191</span>        {</div>
-<div class="line"><span class="lineno">  192</span>            <span class="keywordflow">return</span> LZ4Codec.Unwrap(bytes);</div>
-<div class="line"><span class="lineno">  193</span>        }</div>
-<div class="line"><span class="lineno">  194</span>        <span class="keywordflow">catch</span></div>
-<div class="line"><span class="lineno">  195</span>        {</div>
-<div class="line"><span class="lineno">  196</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Exception: Failed to unwrap:&quot;</span>);</div>
-<div class="line"><span class="lineno">  197</span>            <span class="keywordflow">return</span> bytes;</div>
-<div class="line"><span class="lineno">  198</span>        }</div>
-<div class="line"><span class="lineno">  199</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00274">274</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  275</span>    {</div>
+<div class="line"><span class="lineno">  276</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  277</span>        {</div>
+<div class="line"><span class="lineno">  278</span>            <span class="keywordflow">return</span> LZ4Codec.Unwrap(bytes);</div>
+<div class="line"><span class="lineno">  279</span>        }</div>
+<div class="line"><span class="lineno">  280</span>        <span class="keywordflow">catch</span></div>
+<div class="line"><span class="lineno">  281</span>        {</div>
+<div class="line"><span class="lineno">  282</span>            <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Exception: Failed to unwrap:&quot;</span>);</div>
+<div class="line"><span class="lineno">  283</span>            <span class="keywordflow">return</span> bytes;</div>
+<div class="line"><span class="lineno">  284</span>        }</div>
+<div class="line"><span class="lineno">  285</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
@@ -1595,41 +1872,42 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00158">158</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  159</span>    {</div>
-<div class="line"><span class="lineno">  160</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 5; i++)</div>
-<div class="line"><span class="lineno">  161</span>        {</div>
-<div class="line"><span class="lineno">  162</span>            <span class="keywordtype">string</span> text = _path + ((i == 0) ? <span class="stringliteral">&quot;&quot;</span> : (<span class="stringliteral">&quot;.b&quot;</span> + i));</div>
-<div class="line"><span class="lineno">  163</span>            <span class="keywordflow">if</span> (!File.Exists(text))</div>
-<div class="line"><span class="lineno">  164</span>            {</div>
-<div class="line"><span class="lineno">  165</span>                <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Couldn&#39;t find:&quot;</span> + text);</div>
-<div class="line"><span class="lineno">  166</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  167</span>            }</div>
-<div class="line"><span class="lineno">  168</span>            <span class="keywordtype">byte</span>[] array = File.ReadAllBytes(text);</div>
-<div class="line"><span class="lineno">  169</span>            <span class="keywordflow">if</span> (compression == <a class="code hl_enumeration" href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">Compression</a>.LZ4)</div>
-<div class="line"><span class="lineno">  170</span>            {</div>
-<div class="line"><span class="lineno">  171</span>                <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  172</span>                {</div>
-<div class="line"><span class="lineno">  173</span>                    <span class="keywordflow">return</span> <a class="code hl_function" href="classIO.html#aa5824e04dfab93fb800b615bff7c5345">ReadLZ4</a>(array);</div>
-<div class="line"><span class="lineno">  174</span>                }</div>
-<div class="line"><span class="lineno">  175</span>                <span class="keywordflow">catch</span> (Exception message)</div>
-<div class="line"><span class="lineno">  176</span>                {</div>
-<div class="line"><span class="lineno">  177</span>                    <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
-<div class="line"><span class="lineno">  178</span>                }</div>
-<div class="line"><span class="lineno">  179</span>            }</div>
-<div class="line"><span class="lineno">  180</span>            <span class="keywordflow">if</span> (array.Length == size)</div>
-<div class="line"><span class="lineno">  181</span>            {</div>
-<div class="line"><span class="lineno">  182</span>                <span class="keywordflow">return</span> array;</div>
-<div class="line"><span class="lineno">  183</span>            }</div>
-<div class="line"><span class="lineno">  184</span>        }</div>
-<div class="line"><span class="lineno">  185</span>        <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno">  186</span>    }</div>
-<div class="ttc" id="aclassIO_html_a0c4c8f55de9076a9eee46a8a9f1cb0a9"><div class="ttname"><a href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">IO.Compression</a></div><div class="ttdeci">Compression</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00011">IO.cs:12</a></div></div>
-<div class="ttc" id="aclassIO_html_aa5824e04dfab93fb800b615bff7c5345"><div class="ttname"><a href="classIO.html#aa5824e04dfab93fb800b615bff7c5345">IO.ReadLZ4</a></div><div class="ttdeci">static byte[] ReadLZ4(string _path, int size, Compression compression)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00158">IO.cs:158</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00240">240</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  241</span>    {</div>
+<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 5; i++)</div>
+<div class="line"><span class="lineno">  243</span>        {</div>
+<div class="line"><span class="lineno">  244</span>            <span class="keywordtype">string</span> text = _path + ((i == 0) ? <span class="stringliteral">&quot;&quot;</span> : (<span class="stringliteral">&quot;.b&quot;</span> + i));</div>
+<div class="line"><span class="lineno">  245</span>            <span class="keywordflow">if</span> (!File.Exists(text))</div>
+<div class="line"><span class="lineno">  246</span>            {</div>
+<div class="line"><span class="lineno">  247</span>                <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;Couldn&#39;t find:&quot;</span> + text);</div>
+<div class="line"><span class="lineno">  248</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  249</span>            }</div>
+<div class="line"><span class="lineno">  250</span>            <span class="keywordtype">byte</span>[] array = File.ReadAllBytes(text);</div>
+<div class="line"><span class="lineno">  251</span>            <span class="keywordflow">if</span> (compression == <a class="code hl_enumeration" href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">Compression</a>.LZ4 &amp;&amp; array.Length &gt;= 8 &amp;&amp; BitConverter.ToInt32(array, 0) == size)</div>
+<div class="line"><span class="lineno">  252</span>            {</div>
+<div class="line"><span class="lineno">  253</span>                <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  254</span>                {</div>
+<div class="line"><span class="lineno">  255</span>                    <span class="keywordtype">byte</span>[] array2 = LZ4Codec.Unwrap(array);</div>
+<div class="line"><span class="lineno">  256</span>                    <span class="keywordflow">if</span> (array2.Length == size)</div>
+<div class="line"><span class="lineno">  257</span>                    {</div>
+<div class="line"><span class="lineno">  258</span>                        <span class="keywordflow">return</span> array2;</div>
+<div class="line"><span class="lineno">  259</span>                    }</div>
+<div class="line"><span class="lineno">  260</span>                }</div>
+<div class="line"><span class="lineno">  261</span>                <span class="keywordflow">catch</span> (Exception message)</div>
+<div class="line"><span class="lineno">  262</span>                {</div>
+<div class="line"><span class="lineno">  263</span>                    <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
+<div class="line"><span class="lineno">  264</span>                }</div>
+<div class="line"><span class="lineno">  265</span>            }</div>
+<div class="line"><span class="lineno">  266</span>            <span class="keywordflow">if</span> (array.Length == size)</div>
+<div class="line"><span class="lineno">  267</span>            {</div>
+<div class="line"><span class="lineno">  268</span>                <span class="keywordflow">return</span> array;</div>
+<div class="line"><span class="lineno">  269</span>            }</div>
+<div class="line"><span class="lineno">  270</span>        }</div>
+<div class="line"><span class="lineno">  271</span>        <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno">  272</span>    }</div>
+<div class="ttc" id="aclassIO_html_a0c4c8f55de9076a9eee46a8a9f1cb0a9"><div class="ttname"><a href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">IO.Compression</a></div><div class="ttdeci">Compression</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00013">IO.cs:14</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>, and <a class="el" href="IO_8cs_source.html#l00158">ReadLZ4()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="IO_8cs_source.html#l00158">ReadLZ4()</a>.</p>
+<p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
 </div>
 </div>
@@ -1679,23 +1957,23 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00088">88</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   89</span>    {</div>
-<div class="line"><span class="lineno">   90</span>        <span class="keywordtype">string</span> text = JsonConvert.SerializeObject(obj, formatting, setting ?? jsWriteGeneral);</div>
-<div class="line"><span class="lineno">   91</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(Path.GetDirectoryName(path));</div>
-<div class="line"><span class="lineno">   92</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io SaveFile;&quot;</span> + path);</div>
-<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">if</span> (compress)</div>
-<div class="line"><span class="lineno">   94</span>        {</div>
-<div class="line"><span class="lineno">   95</span>            <a class="code hl_function" href="classIO.html#ad29c1f247de4409675aa00229d9f0725">Compress</a>(path, text);</div>
-<div class="line"><span class="lineno">   96</span>        }</div>
-<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   98</span>        {</div>
-<div class="line"><span class="lineno">   99</span>            File.WriteAllText(path, text);</div>
-<div class="line"><span class="lineno">  100</span>        }</div>
-<div class="line"><span class="lineno">  101</span>    }</div>
-<div class="ttc" id="aclassIO_html_ad29c1f247de4409675aa00229d9f0725"><div class="ttname"><a href="classIO.html#ad29c1f247de4409675aa00229d9f0725">IO.Compress</a></div><div class="ttdeci">static void Compress(string path, string text)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00251">IO.cs:251</a></div></div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00161">161</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  162</span>    {</div>
+<div class="line"><span class="lineno">  163</span>        <span class="keywordtype">string</span> text = JsonConvert.SerializeObject(obj, formatting, setting ?? jsWriteGeneral);</div>
+<div class="line"><span class="lineno">  164</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(Path.GetDirectoryName(path));</div>
+<div class="line"><span class="lineno">  165</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io SaveFile;&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  166</span>        <span class="keywordflow">if</span> (compress)</div>
+<div class="line"><span class="lineno">  167</span>        {</div>
+<div class="line"><span class="lineno">  168</span>            <a class="code hl_function" href="classIO.html#ad29c1f247de4409675aa00229d9f0725">Compress</a>(path, text);</div>
+<div class="line"><span class="lineno">  169</span>        }</div>
+<div class="line"><span class="lineno">  170</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  171</span>        {</div>
+<div class="line"><span class="lineno">  172</span>            File.WriteAllText(path, text);</div>
+<div class="line"><span class="lineno">  173</span>        }</div>
+<div class="line"><span class="lineno">  174</span>    }</div>
+<div class="ttc" id="aclassIO_html_ad29c1f247de4409675aa00229d9f0725"><div class="ttname"><a href="classIO.html#ad29c1f247de4409675aa00229d9f0725">IO.Compress</a></div><div class="ttdeci">static void Compress(string path, string text)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00337">IO.cs:337</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00251">Compress()</a>, <a class="el" href="IO_8cs_source.html#l00387">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00337">Compress()</a>, <a class="el" href="IO_8cs_source.html#l00499">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
 </div>
 </div>
@@ -1733,11 +2011,11 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00470">470</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  471</span>    {</div>
-<div class="line"><span class="lineno">  472</span>        <span class="keywordtype">byte</span>[] bytes = tex.EncodeToPNG();</div>
-<div class="line"><span class="lineno">  473</span>        File.WriteAllBytes(_path, bytes);</div>
-<div class="line"><span class="lineno">  474</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00634">634</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  635</span>    {</div>
+<div class="line"><span class="lineno">  636</span>        <span class="keywordtype">byte</span>[] bytes = tex.EncodeToPNG();</div>
+<div class="line"><span class="lineno">  637</span>        File.WriteAllBytes(_path, bytes);</div>
+<div class="line"><span class="lineno">  638</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1775,14 +2053,14 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00103">103</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  104</span>    {</div>
-<div class="line"><span class="lineno">  105</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(Path.GetDirectoryName(path));</div>
-<div class="line"><span class="lineno">  106</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io SaveFile;&quot;</span> + path);</div>
-<div class="line"><span class="lineno">  107</span>        File.WriteAllText(path, text);</div>
-<div class="line"><span class="lineno">  108</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00176">176</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  177</span>    {</div>
+<div class="line"><span class="lineno">  178</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(Path.GetDirectoryName(path));</div>
+<div class="line"><span class="lineno">  179</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io SaveFile;&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  180</span>        File.WriteAllText(path, text);</div>
+<div class="line"><span class="lineno">  181</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00387">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00499">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
 </div>
 </div>
@@ -1820,14 +2098,14 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00110">110</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  111</span>    {</div>
-<div class="line"><span class="lineno">  112</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(Path.GetDirectoryName(path));</div>
-<div class="line"><span class="lineno">  113</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io SaveFile;&quot;</span> + path);</div>
-<div class="line"><span class="lineno">  114</span>        File.WriteAllLines(path, text);</div>
-<div class="line"><span class="lineno">  115</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00183">183</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  184</span>    {</div>
+<div class="line"><span class="lineno">  185</span>        <a class="code hl_function" href="classIO.html#a936ea0e43adecbf23afb5bbc53c484f9">CreateDirectory</a>(Path.GetDirectoryName(path));</div>
+<div class="line"><span class="lineno">  186</span>        <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(<span class="stringliteral">&quot;#io SaveFile;&quot;</span> + path);</div>
+<div class="line"><span class="lineno">  187</span>        File.WriteAllLines(path, text);</div>
+<div class="line"><span class="lineno">  188</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="IO_8cs_source.html#l00387">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
+<p class="reference">References <a class="el" href="IO_8cs_source.html#l00499">CreateDirectory()</a>, and <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
 </div>
 </div>
@@ -1871,23 +2149,23 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00140">140</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  141</span>    {</div>
-<div class="line"><span class="lineno">  142</span>        <span class="keywordtype">byte</span>[] bytes = ((compression == <a class="code hl_enumeration" href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">Compression</a>.LZ4) ? LZ4Codec.Wrap(_bytes, 0, _bytes.Length) : _bytes);</div>
-<div class="line"><span class="lineno">  143</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 5; i++)</div>
-<div class="line"><span class="lineno">  144</span>        {</div>
-<div class="line"><span class="lineno">  145</span>            <span class="keywordtype">string</span> path = _path + ((i == 0) ? <span class="stringliteral">&quot;&quot;</span> : (<span class="stringliteral">&quot;.b&quot;</span> + i));</div>
-<div class="line"><span class="lineno">  146</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  147</span>            {</div>
-<div class="line"><span class="lineno">  148</span>                File.WriteAllBytes(path, bytes);</div>
-<div class="line"><span class="lineno">  149</span>                <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  150</span>            }</div>
-<div class="line"><span class="lineno">  151</span>            <span class="keywordflow">catch</span> (Exception message)</div>
-<div class="line"><span class="lineno">  152</span>            {</div>
-<div class="line"><span class="lineno">  153</span>                <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
-<div class="line"><span class="lineno">  154</span>            }</div>
-<div class="line"><span class="lineno">  155</span>        }</div>
-<div class="line"><span class="lineno">  156</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00222">222</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>    {</div>
+<div class="line"><span class="lineno">  224</span>        <span class="keywordtype">byte</span>[] bytes = ((compression == <a class="code hl_enumeration" href="classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9">Compression</a>.LZ4) ? LZ4Codec.Wrap(_bytes, 0, _bytes.Length) : _bytes);</div>
+<div class="line"><span class="lineno">  225</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 5; i++)</div>
+<div class="line"><span class="lineno">  226</span>        {</div>
+<div class="line"><span class="lineno">  227</span>            <span class="keywordtype">string</span> path = _path + ((i == 0) ? <span class="stringliteral">&quot;&quot;</span> : (<span class="stringliteral">&quot;.b&quot;</span> + i));</div>
+<div class="line"><span class="lineno">  228</span>            <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  229</span>            {</div>
+<div class="line"><span class="lineno">  230</span>                File.WriteAllBytes(path, bytes);</div>
+<div class="line"><span class="lineno">  231</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  232</span>            }</div>
+<div class="line"><span class="lineno">  233</span>            <span class="keywordflow">catch</span> (Exception message)</div>
+<div class="line"><span class="lineno">  234</span>            {</div>
+<div class="line"><span class="lineno">  235</span>                <a class="code hl_enumvalue" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.Log(message);</div>
+<div class="line"><span class="lineno">  236</span>            }</div>
+<div class="line"><span class="lineno">  237</span>        }</div>
+<div class="line"><span class="lineno">  238</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>.</p>
 
@@ -1914,7 +2192,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00061">61</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00134">134</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -1945,9 +2223,9 @@ Properties</h2></td></tr>
 <div class="line">        TypeNameHandling = TypeNameHandling.Auto,</div>
 <div class="line">        Error = <a class="code hl_function" href="classIO.html#a1889d942a6d169bf2e06572774ae796a">OnError</a></div>
 <div class="line">    }</div>
-<div class="ttc" id="aclassIO_html_a1889d942a6d169bf2e06572774ae796a"><div class="ttname"><a href="classIO.html#a1889d942a6d169bf2e06572774ae796a">IO.OnError</a></div><div class="ttdeci">static void OnError(object sender, Newtonsoft.Json.Serialization.ErrorEventArgs args)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00065">IO.cs:65</a></div></div>
+<div class="ttc" id="aclassIO_html_a1889d942a6d169bf2e06572774ae796a"><div class="ttname"><a href="classIO.html#a1889d942a6d169bf2e06572774ae796a">IO.OnError</a></div><div class="ttdeci">static void OnError(object sender, Newtonsoft.Json.Serialization.ErrorEventArgs args)</div><div class="ttdef"><b>Definition:</b> <a href="IO_8cs_source.html#l00138">IO.cs:138</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00052">52</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00125">125</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -1971,7 +2249,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00048">48</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00121">121</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -1995,7 +2273,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00050">50</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00123">123</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -2027,7 +2305,7 @@ Properties</h2></td></tr>
 <div class="line">        Error = <a class="code hl_function" href="classIO.html#a1889d942a6d169bf2e06572774ae796a">OnError</a></div>
 <div class="line">    }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00019">19</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00092">92</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -2062,7 +2340,7 @@ Properties</h2></td></tr>
 <div class="ttc" id="aclassShouldSerializeContractResolver_html"><div class="ttname"><a href="classShouldSerializeContractResolver.html">ShouldSerializeContractResolver</a></div><div class="ttdef"><b>Definition:</b> <a href="ShouldSerializeContractResolver_8cs_source.html#l00007">ShouldSerializeContractResolver.cs:8</a></div></div>
 <div class="ttc" id="aclassShouldSerializeContractResolver_html_aa5efc00e3a251ad456873812e360505a"><div class="ttname"><a href="classShouldSerializeContractResolver.html#aa5efc00e3a251ad456873812e360505a">ShouldSerializeContractResolver.Instance</a></div><div class="ttdeci">static readonly ShouldSerializeContractResolver Instance</div><div class="ttdef"><b>Definition:</b> <a href="ShouldSerializeContractResolver_8cs_source.html#l00009">ShouldSerializeContractResolver.cs:9</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00038">38</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00111">111</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -2095,7 +2373,7 @@ Properties</h2></td></tr>
 <div class="line">        Error = <a class="code hl_function" href="classIO.html#a1889d942a6d169bf2e06572774ae796a">OnError</a></div>
 <div class="line">    }</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00028">28</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00101">101</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -2119,7 +2397,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00017">17</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00090">90</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>
@@ -2144,7 +2422,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00063">63</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
+<p class="definition">Definition at line <a class="el" href="IO_8cs_source.html#l00136">136</a> of file <a class="el" href="IO_8cs_source.html">IO.cs</a>.</p>
 
 </div>
 </div>

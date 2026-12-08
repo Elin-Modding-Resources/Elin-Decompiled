@@ -1,5 +1,6 @@
 var classIO =
 [
+    [ "LimitedStream", "classIO_1_1LimitedStream.html", "classIO_1_1LimitedStream" ],
     [ "Compression", "classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9", [
       [ "LZ4", "classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9aca0c64c0de8f56bc573828ea6d764594", null ],
       [ "None", "classIO.html#a0c4c8f55de9076a9eee46a8a9f1cb0a9a6adf97f83acf6453d4a6a4b1070f3754", null ]
@@ -13,14 +14,18 @@ var classIO =
     [ "CreateDirectory", "classIO.html#a936ea0e43adecbf23afb5bbc53c484f9", null ],
     [ "CreateTempDirectory", "classIO.html#a027d18f80b45d2adf531c9e64af20bd7", null ],
     [ "Decompress", "classIO.html#a6608819b60994ec51d2efcbdfa0a76d1", null ],
+    [ "Decompress", "classIO.html#a30c29c77ed116f02468a353419185031", null ],
     [ "DeepCopy< T >", "classIO.html#ac90fb87dd0a0fd674d415e5c638d3ec5", null ],
     [ "DeleteDirectory", "classIO.html#a16222d71ed2dd65f9bf4470dd744b017", null ],
     [ "DeleteFile", "classIO.html#a86b8ba3562764038cd549e8dbccbbcf1", null ],
     [ "DeleteFiles", "classIO.html#abbc5c820f23424c346ec426a508b6240", null ],
     [ "DeleteTempDirectory", "classIO.html#ac6ae5794b64c8ee57f0c759d7ab860ff", null ],
     [ "Duplicate< T >", "classIO.html#ab3687aeb28134dabd6cd4863977a7180", null ],
+    [ "ExtractZip", "classIO.html#a445711f7a154b337a134b78ee340f3c8", null ],
     [ "GetJSON", "classIO.html#a896f4d91c2f78ef83f1720b4a3dd34d4", null ],
+    [ "GetZipEntryPath", "classIO.html#a7c39c5e3f2a9544dd3e2a0b479261e8b", null ],
     [ "IsCompressed", "classIO.html#ad663294fae919a3485e1356b597f40be", null ],
+    [ "LoadFile< T >", "classIO.html#a262ecb8fee666e8d3280a4f6c91315f7", null ],
     [ "LoadFile< T >", "classIO.html#ad814d04b5c48614a935017c72f741147", null ],
     [ "LoadJSON< T >", "classIO.html#ae845f5f4359dd64225befbe94f6d73c0", null ],
     [ "LoadObject< T >", "classIO.html#a506cf46d56efb95cc73edaa390eabc95", null ],

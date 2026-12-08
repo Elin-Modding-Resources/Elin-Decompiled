@@ -29,6 +29,7 @@ var classCSTR =
     [ "idTeleport", "classCSTR.html#a29daefc45ba47f5e7df7903451ebf0fa", null ],
     [ "idTone", "classCSTR.html#abe76f7d05d3139320d6c60ed2bb3f191", null ],
     [ "idTrait", "classCSTR.html#ad9aefd63b5ba3dc4e2e4ee3b78cce1d3", null ],
+    [ "netBook", "classCSTR.html#ac1f980aa8e85a2a0ae5c2cabe1d6380c", null ],
     [ "note", "classCSTR.html#a0e1e1214def1d4e3ce408565a0e6df55", null ],
     [ "refText", "classCSTR.html#aa7ef349cfbf287c3df7c4849b213a6bb", null ]
 ];

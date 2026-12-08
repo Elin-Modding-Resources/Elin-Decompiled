@@ -6,9 +6,10 @@ var searchData=
   ['objinfo_3',['ObjInfo',['../classObjInfo.html',1,'']]],
   ['option_4',['Option',['../classLayer_1_1Option.html',1,'Layer']]],
   ['options_5',['Options',['../classUICurrency_1_1Options.html',1,'UICurrency']]],
-  ['orbiticons_6',['OrbitIcons',['../classCoreRef_1_1OrbitIcons.html',1,'CoreRef']]],
-  ['othersetting_7',['OtherSetting',['../classCoreConfig_1_1OtherSetting.html',1,'CoreConfig']]],
-  ['outline8_8',['Outline8',['../classOutline8.html',1,'']]],
-  ['outlineimage_9',['OutlineImage',['../classApplibot_1_1OutlineImage.html',1,'Applibot']]],
-  ['overlaytexture_10',['OverlayTexture',['../classOverlayTexture.html',1,'']]]
+  ['orbitcolor_6',['OrbitColor',['../classGameSetting_1_1UISetting_1_1OrbitColor.html',1,'GameSetting::UISetting']]],
+  ['orbiticons_7',['OrbitIcons',['../classCoreRef_1_1OrbitIcons.html',1,'CoreRef']]],
+  ['othersetting_8',['OtherSetting',['../classCoreConfig_1_1OtherSetting.html',1,'CoreConfig']]],
+  ['outline8_9',['Outline8',['../classOutline8.html',1,'']]],
+  ['outlineimage_10',['OutlineImage',['../classApplibot_1_1OutlineImage.html',1,'Applibot']]],
+  ['overlaytexture_11',['OverlayTexture',['../classOverlayTexture.html',1,'']]]
 ];

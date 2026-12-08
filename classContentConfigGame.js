@@ -33,6 +33,7 @@ var classContentConfigGame =
     [ "toggleSmoothPick", "classContentConfigGame.html#acb2f2fd561fdc8adb0c7801ffb5d1c04", null ],
     [ "toggleSortEach", "classContentConfigGame.html#a55cdd7d15b503081237ba1c31079067c", null ],
     [ "toggleTutorial", "classContentConfigGame.html#ac7e3ad9c94d43b7cd4e579c08774cfbf", null ],
+    [ "toggleUGC", "classContentConfigGame.html#ad53a3855e8847325c118f3fb79dc5d03", null ],
     [ "toggleUseAbilityOnHotkey", "classContentConfigGame.html#a9ce91311e41f976e2b045080735d1a89", null ],
     [ "toggleWaitOnDebuff", "classContentConfigGame.html#a2116c2617f9a5da12c60d8a574b04bc5", null ],
     [ "toggleWaitOnMelee", "classContentConfigGame.html#a6603bf13d93490c525b285290d44b5f1", null ],

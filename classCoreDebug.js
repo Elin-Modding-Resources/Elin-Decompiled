@@ -208,6 +208,7 @@ var classCoreDebug =
     [ "travelAnywhere", "classCoreDebug.html#a5c80339ebecccc975300f9a66eb4d9e1", null ],
     [ "ttt", "classCoreDebug.html#a00b1dd37eefb9a29153cb7c3a2da048a", null ],
     [ "unlimitedInterest", "classCoreDebug.html#a5b861ba87b179be23ccd872c58f033d5", null ],
+    [ "useLocalNetServer", "classCoreDebug.html#a1508df1c2c8a77a50c34dcbda362dbb9", null ],
     [ "useNewConfig", "classCoreDebug.html#a6522a71cea81720ec4f09688e071bf70", null ],
     [ "validateData", "classCoreDebug.html#a6eb3facfeaab2eca59cacb0f796faf14", null ],
     [ "validatePref", "classCoreDebug.html#a7c77ceaf5b875e2ec047a4c360e1402a", null ],

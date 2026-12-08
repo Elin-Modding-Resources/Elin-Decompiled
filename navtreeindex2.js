@@ -125,6 +125,7 @@ var NAVTREEINDEX2 =
 "BodySlot_8cs_source.html":[2,0,0,236],
 "BookCategory_8cs.html":[2,0,0,237],
 "BookCategory_8cs.html#a756783b028f9ceebe0e9dad28ca38480":[2,0,0,237,0],
+"BookCategory_8cs.html#a756783b028f9ceebe0e9dad28ca38480a17a53d1a012580ef609b70ef6a25d1f1":[2,0,0,237,0,2],
 "BookCategory_8cs.html#a756783b028f9ceebe0e9dad28ca38480a2b1f94ef23b79bf90eb891cae1df7a90":[2,0,0,237,0,1],
 "BookCategory_8cs.html#a756783b028f9ceebe0e9dad28ca38480a4050731c8563f0ac4df9ebda6526aa2c":[2,0,0,237,0,0],
 "BookCategory_8cs_source.html":[2,0,0,237],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "CTAG_8cs.html#ada23f0d8c8d5928ed3a5b964e931bc07afd80bafe2b888e3dd1bcbfefbf89ce88":[2,0,0,432,0,48],
 "CTAG_8cs.html#ada23f0d8c8d5928ed3a5b964e931bc07afe4c0f30aa359c41d9f9a5f69c8c4192":[2,0,0,432,0,13],
 "CTAG_8cs_source.html":[2,0,0,432],
-"CWPSTRUCT_8cs.html":[2,0,0,2,0,0,0],
-"CWPSTRUCT_8cs_source.html":[2,0,0,2,0,0,0]
+"CWPSTRUCT_8cs.html":[2,0,0,2,0,0,0]
 };

@@ -1,5 +1,14 @@
 var NAVTREEINDEX36 =
 {
+"classB83_1_1Win32_1_1Window.html#a8905f32243815a4c45f747466690d8ac":[1,0,3,0,6,4],
+"classB83_1_1Win32_1_1Window.html#aaff362879994db8a3aedf72e287d4a7d":[0,4,3,0,6,1],
+"classB83_1_1Win32_1_1Window.html#aaff362879994db8a3aedf72e287d4a7d":[1,0,3,0,6,1],
+"classB83_1_1Win32_1_1Window.html#aba5bc594f12baa1f17fb76b5a981cfac":[1,0,3,0,6,6],
+"classB83_1_1Win32_1_1Window.html#aba5bc594f12baa1f17fb76b5a981cfac":[0,4,3,0,6,6],
+"classB83_1_1Win32_1_1Window.html#ac300578e4b0af3f334770f0f3232ba94":[0,4,3,0,6,7],
+"classB83_1_1Win32_1_1Window.html#ac300578e4b0af3f334770f0f3232ba94":[1,0,3,0,6,7],
+"classB83_1_1Win32_1_1Window.html#af25bdc24b43ab769e9e3948278387e34":[0,4,3,0,6,0],
+"classB83_1_1Win32_1_1Window.html#af25bdc24b43ab769e9e3948278387e34":[1,0,3,0,6,0],
 "classB83_1_1Win32_1_1Window.html#af5b696a93148d4e20d8748ee5b041c07":[0,4,3,0,6,5],
 "classB83_1_1Win32_1_1Window.html#af5b696a93148d4e20d8748ee5b041c07":[1,0,3,0,6,5],
 "classBLOCK.html":[1,0,243],
@@ -240,14 +249,5 @@ var NAVTREEINDEX36 =
 "classBaseGameScreen.html#a56d61b8e7d27f1dae8042ac3a4e3d71e":[1,0,220,48],
 "classBaseGameScreen.html#a5839c04d092fad1832f12eed7075978e":[1,0,220,63],
 "classBaseGameScreen.html#a65cf6e7314c526c47676d3c1e1316244":[1,0,220,74],
-"classBaseGameScreen.html#a69362bc2c340bcedcd92a6b057f2ada2":[1,0,220,37],
-"classBaseGameScreen.html#a6a4856c2e97a17c9b6158d705a221bb0":[1,0,220,90],
-"classBaseGameScreen.html#a6aae27eec91bf6ba489404601730817b":[1,0,220,88],
-"classBaseGameScreen.html#a6fa6a413d0d272182c23ec1f93bedb83":[1,0,220,69],
-"classBaseGameScreen.html#a6fcfe1bef34709678347a05237758149":[1,0,220,50],
-"classBaseGameScreen.html#a70eee528967002e44904f9c05aa07693":[1,0,220,47],
-"classBaseGameScreen.html#a713947cd2bbb40197db05c484c0e00d6":[1,0,220,15],
-"classBaseGameScreen.html#a71c578a57a6ecaf86b5a1b6218fc0d9c":[1,0,220,96],
-"classBaseGameScreen.html#a7277355b6ade729c8a7ae4acf9fa90c7":[1,0,220,80],
-"classBaseGameScreen.html#a732a2f6d829f4511fa5a769cdc26aee0":[1,0,220,66]
+"classBaseGameScreen.html#a69362bc2c340bcedcd92a6b057f2ada2":[1,0,220,37]
 };

@@ -25,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.364.1 Nightly</span>
+   <div id="projectname">Elin Decompiled Documentation<span id="projectnumber">&#160;EA 23.365 Nightly</span>
    </div>
   </td>
  </tr>
@@ -687,23 +687,23 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01344">1344</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1345</span>    {</div>
-<div class="line"><span class="lineno"> 1346</span>        <span class="keywordflow">if</span> (<a class="code hl_property" href="classLayerMod.html#a162fe9aad6d9bcb3f27b85ab1ddd775b">HasFilter</a>)</div>
-<div class="line"><span class="lineno"> 1347</span>        {</div>
-<div class="line"><span class="lineno"> 1348</span>            <a class="code hl_function" href="classLayerMod.html#ae1ae3aff5515e6ef29dcd4e4302f7210">ClearSearch</a>();</div>
-<div class="line"><span class="lineno"> 1349</span>        }</div>
-<div class="line"><span class="lineno"> 1350</span>        ModLoadOrderPreset.ApplyResult applyResult = <a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#a850101241ad40dbe468d7f79a77938f1">ApplyPreset</a>(preset);</div>
-<div class="line"><span class="lineno"> 1351</span>        SE.Tab();</div>
-<div class="line"><span class="lineno"> 1352</span>        <a class="code hl_variable" href="classLayerMod.html#aa8c35a933c697f01de22bfbe1b66cf6a">textRestart</a>.SetActive(enable: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno"> 1353</span>        <a class="code hl_function" href="classLayerMod.html#a0e625fbb1eb42bd0a9d4768ba15e2c94">RefreshLists</a>();</div>
-<div class="line"><span class="lineno"> 1354</span>        <span class="keywordtype">string</span> text = <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classBaseCore.html#aa560bb8f25eb2a78768fe250b772c470">version</a>.<a class="code hl_function" href="structVersion.html#a69625683678d8dd21be6146d936d2bb4">GetText</a>();</div>
-<div class="line"><span class="lineno"> 1355</span>        <span class="keywordflow">if</span> (!preset.gameVersion.IsEmpty() &amp;&amp; preset.gameVersion != text)</div>
-<div class="line"><span class="lineno"> 1356</span>        {</div>
-<div class="line"><span class="lineno"> 1357</span>            <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_version_warn&quot;</span>.lang(preset.gameVersion, text));</div>
-<div class="line"><span class="lineno"> 1358</span>        }</div>
-<div class="line"><span class="lineno"> 1359</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_applied&quot;</span>.lang(preset.name, applyResult.enabled.ToString() ?? <span class="stringliteral">&quot;&quot;</span>, applyResult.missing.Count.ToString() ?? <span class="stringliteral">&quot;&quot;</span>));</div>
-<div class="line"><span class="lineno"> 1360</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01324">1324</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1325</span>    {</div>
+<div class="line"><span class="lineno"> 1326</span>        <span class="keywordflow">if</span> (<a class="code hl_property" href="classLayerMod.html#a162fe9aad6d9bcb3f27b85ab1ddd775b">HasFilter</a>)</div>
+<div class="line"><span class="lineno"> 1327</span>        {</div>
+<div class="line"><span class="lineno"> 1328</span>            <a class="code hl_function" href="classLayerMod.html#ae1ae3aff5515e6ef29dcd4e4302f7210">ClearSearch</a>();</div>
+<div class="line"><span class="lineno"> 1329</span>        }</div>
+<div class="line"><span class="lineno"> 1330</span>        ModLoadOrderPreset.ApplyResult applyResult = <a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#a850101241ad40dbe468d7f79a77938f1">ApplyPreset</a>(preset);</div>
+<div class="line"><span class="lineno"> 1331</span>        SE.Tab();</div>
+<div class="line"><span class="lineno"> 1332</span>        <a class="code hl_variable" href="classLayerMod.html#aa8c35a933c697f01de22bfbe1b66cf6a">textRestart</a>.SetActive(enable: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno"> 1333</span>        <a class="code hl_function" href="classLayerMod.html#a0e625fbb1eb42bd0a9d4768ba15e2c94">RefreshLists</a>();</div>
+<div class="line"><span class="lineno"> 1334</span>        <span class="keywordtype">string</span> text = <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classBaseCore.html#aa560bb8f25eb2a78768fe250b772c470">version</a>.<a class="code hl_function" href="structVersion.html#a69625683678d8dd21be6146d936d2bb4">GetText</a>();</div>
+<div class="line"><span class="lineno"> 1335</span>        <span class="keywordflow">if</span> (!preset.gameVersion.IsEmpty() &amp;&amp; preset.gameVersion != text)</div>
+<div class="line"><span class="lineno"> 1336</span>        {</div>
+<div class="line"><span class="lineno"> 1337</span>            <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_version_warn&quot;</span>.lang(preset.gameVersion, text));</div>
+<div class="line"><span class="lineno"> 1338</span>        }</div>
+<div class="line"><span class="lineno"> 1339</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_applied&quot;</span>.lang(preset.name, applyResult.enabled.ToString() ?? <span class="stringliteral">&quot;&quot;</span>, applyResult.missing.Count.ToString() ?? <span class="stringliteral">&quot;&quot;</span>));</div>
+<div class="line"><span class="lineno"> 1340</span>    }</div>
 <div class="ttc" id="aclassBaseCore_html_aa560bb8f25eb2a78768fe250b772c470"><div class="ttname"><a href="classBaseCore.html#aa560bb8f25eb2a78768fe250b772c470">BaseCore.version</a></div><div class="ttdeci">Version version</div><div class="ttdef"><b>Definition:</b> <a href="BaseCore_8cs_source.html#l00017">BaseCore.cs:17</a></div></div>
 <div class="ttc" id="aclassELayer_html"><div class="ttname"><a href="classELayer.html">ELayer</a></div><div class="ttdef"><b>Definition:</b> <a href="ELayer_8cs_source.html#l00003">ELayer.cs:4</a></div></div>
 <div class="ttc" id="aclassELayer_html_a3f682f07dda761d3b9973dd7c3a31f6e"><div class="ttname"><a href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">ELayer.core</a></div><div class="ttdeci">static Core core</div><div class="ttdef"><b>Definition:</b> <a href="ELayer_8cs_source.html#l00007">ELayer.cs:7</a></div></div>
@@ -718,7 +718,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ModManager_8cs_source.html#l00338">ModManager.ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00910">ClearSearch()</a>, <a class="el" href="ELayer_8cs_source.html#l00007">ELayer.core</a>, <a class="el" href="Version_8cs_source.html#l00034">Version.GetText()</a>, <a class="el" href="LayerMod_8cs_source.html#l00115">HasFilter</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="LayerMod_8cs_source.html#l00040">textRestart</a>, <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>, and <a class="el" href="BaseCore_8cs_source.html#l00017">BaseCore.version</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01315">ConfirmPreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01295">ConfirmPreset()</a>.</p>
 
 </div>
 </div>
@@ -746,24 +746,24 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01262">1262</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1263</span>    {</div>
-<div class="line"><span class="lineno"> 1264</span>        <span class="keywordflow">if</span> (!<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#a3cdb4ed81f204261e73ce5d205f10d3a">TryLoadPresetFile</a>(file, out var preset, out var _))</div>
-<div class="line"><span class="lineno"> 1265</span>        {</div>
-<div class="line"><span class="lineno"> 1266</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_invalid&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1267</span>        }</div>
-<div class="line"><span class="lineno"> 1268</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 1269</span>        {</div>
-<div class="line"><span class="lineno"> 1270</span>            <a class="code hl_function" href="classLayerMod.html#ae68c0c3e74ab42beba692ca9d11d7d68">ConfirmPreset</a>(preset);</div>
-<div class="line"><span class="lineno"> 1271</span>        }</div>
-<div class="line"><span class="lineno"> 1272</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01242">1242</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1243</span>    {</div>
+<div class="line"><span class="lineno"> 1244</span>        <span class="keywordflow">if</span> (!<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#a3cdb4ed81f204261e73ce5d205f10d3a">TryLoadPresetFile</a>(file, out var preset, out var _))</div>
+<div class="line"><span class="lineno"> 1245</span>        {</div>
+<div class="line"><span class="lineno"> 1246</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_invalid&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1247</span>        }</div>
+<div class="line"><span class="lineno"> 1248</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 1249</span>        {</div>
+<div class="line"><span class="lineno"> 1250</span>            <a class="code hl_function" href="classLayerMod.html#ae68c0c3e74ab42beba692ca9d11d7d68">ConfirmPreset</a>(preset);</div>
+<div class="line"><span class="lineno"> 1251</span>        }</div>
+<div class="line"><span class="lineno"> 1252</span>    }</div>
 <div class="ttc" id="aclassDialog_html_a8cf00750d0a8ed4e4212aa3956dead48"><div class="ttname"><a href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Dialog.Ok</a></div><div class="ttdeci">static Dialog Ok(string langDetail, Action action=null)</div><div class="ttdef"><b>Definition:</b> <a href="Dialog_8cs_source.html#l00230">Dialog.cs:230</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_ae68c0c3e74ab42beba692ca9d11d7d68"><div class="ttname"><a href="classLayerMod.html#ae68c0c3e74ab42beba692ca9d11d7d68">LayerMod.ConfirmPreset</a></div><div class="ttdeci">void ConfirmPreset(ModLoadOrderPreset.Preset preset)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01315">LayerMod.cs:1315</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_ae68c0c3e74ab42beba692ca9d11d7d68"><div class="ttname"><a href="classLayerMod.html#ae68c0c3e74ab42beba692ca9d11d7d68">LayerMod.ConfirmPreset</a></div><div class="ttdeci">void ConfirmPreset(ModLoadOrderPreset.Preset preset)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01295">LayerMod.cs:1295</a></div></div>
 <div class="ttc" id="aclassModManager_html_a3cdb4ed81f204261e73ce5d205f10d3a"><div class="ttname"><a href="classModManager.html#a3cdb4ed81f204261e73ce5d205f10d3a">ModManager.TryLoadPresetFile</a></div><div class="ttdeci">bool TryLoadPresetFile(FileInfo file, out ModLoadOrderPreset.Preset preset, out string error)</div><div class="ttdef"><b>Definition:</b> <a href="ModManager_8cs_source.html#l00314">ModManager.cs:314</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l01315">ConfirmPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="Dialog_8cs_source.html#l00230">Dialog.Ok()</a>, and <a class="el" href="ModManager_8cs_source.html#l00314">ModManager.TryLoadPresetFile()</a>.</p>
+<p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l01295">ConfirmPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="Dialog_8cs_source.html#l00230">Dialog.Ok()</a>, and <a class="el" href="ModManager_8cs_source.html#l00314">ModManager.TryLoadPresetFile()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01182">ShowPresetMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01162">ShowPresetMenu()</a>.</p>
 
 </div>
 </div>
@@ -817,7 +817,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l00046">buttonClearSearch</a>, <a class="el" href="LayerMod_8cs_source.html#l00106">filterMode</a>, <a class="el" href="LayerMod_8cs_source.html#l00048">inputSearch</a>, <a class="el" href="LayerMod_8cs_source.html#l00102">lastSearch</a>, <a class="el" href="LayerMod_8cs_source.html#l00936">RefreshFilterButton()</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="LayerMod_8cs_source.html#l00104">searchTerms</a>, and <a class="el" href="LayerMod_8cs_source.html#l00098">timerSearch</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01344">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00787">SetGroup()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01324">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00787">SetGroup()</a>.</p>
 
 </div>
 </div>
@@ -934,26 +934,26 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01315">1315</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1316</span>    {</div>
-<div class="line"><span class="lineno"> 1317</span>        List&lt;ModLoadOrderPreset.Entry&gt; <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a> = ModLoadOrderPreset.FindMissing(<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.packages, preset);</div>
-<div class="line"><span class="lineno"> 1318</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.Count == 0)</div>
-<div class="line"><span class="lineno"> 1319</span>        {</div>
-<div class="line"><span class="lineno"> 1320</span>            <a class="code hl_function" href="classLayerMod.html#a771633099a9d84956ab2fbc3d8d7f67f">ApplyPreset</a>(preset);</div>
-<div class="line"><span class="lineno"> 1321</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1322</span>        }</div>
-<div class="line"><span class="lineno"> 1323</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a43dffec293c2834cd969332a080c1133">YesNo</a>(<span class="stringliteral">&quot;mod_preset_missing&quot;</span>.lang(<a class="code hl_function" href="classLayerMod.html#ad4eda11244b4c0ca892b0c90aba1d870">DescribeEntries</a>(<a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>, 15)), delegate</div>
-<div class="line"><span class="lineno"> 1324</span>        {</div>
-<div class="line"><span class="lineno"> 1325</span>            <a class="code hl_function" href="classLayerMod.html#a771633099a9d84956ab2fbc3d8d7f67f">ApplyPreset</a>(preset);</div>
-<div class="line"><span class="lineno"> 1326</span>        }, <span class="keyword">null</span>, <span class="stringliteral">&quot;mod_preset_apply&quot;</span>, <span class="stringliteral">&quot;cancel&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1327</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01295">1295</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1296</span>    {</div>
+<div class="line"><span class="lineno"> 1297</span>        List&lt;ModLoadOrderPreset.Entry&gt; <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a> = ModLoadOrderPreset.FindMissing(<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.packages, preset);</div>
+<div class="line"><span class="lineno"> 1298</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.Count == 0)</div>
+<div class="line"><span class="lineno"> 1299</span>        {</div>
+<div class="line"><span class="lineno"> 1300</span>            <a class="code hl_function" href="classLayerMod.html#a771633099a9d84956ab2fbc3d8d7f67f">ApplyPreset</a>(preset);</div>
+<div class="line"><span class="lineno"> 1301</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1302</span>        }</div>
+<div class="line"><span class="lineno"> 1303</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a43dffec293c2834cd969332a080c1133">YesNo</a>(<span class="stringliteral">&quot;mod_preset_missing&quot;</span>.lang(<a class="code hl_function" href="classLayerMod.html#ad4eda11244b4c0ca892b0c90aba1d870">DescribeEntries</a>(<a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>, 15)), delegate</div>
+<div class="line"><span class="lineno"> 1304</span>        {</div>
+<div class="line"><span class="lineno"> 1305</span>            <a class="code hl_function" href="classLayerMod.html#a771633099a9d84956ab2fbc3d8d7f67f">ApplyPreset</a>(preset);</div>
+<div class="line"><span class="lineno"> 1306</span>        }, <span class="keyword">null</span>, <span class="stringliteral">&quot;mod_preset_apply&quot;</span>, <span class="stringliteral">&quot;cancel&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1307</span>    }</div>
 <div class="ttc" id="aclassDialog_html_a43dffec293c2834cd969332a080c1133"><div class="ttname"><a href="classDialog.html#a43dffec293c2834cd969332a080c1133">Dialog.YesNo</a></div><div class="ttdeci">static Dialog YesNo(string langDetail, Action actionYes, Action actionNo=null, string langYes=&quot;yes&quot;, string langNo=&quot;no&quot;)</div><div class="ttdef"><b>Definition:</b> <a href="Dialog_8cs_source.html#l00252">Dialog.cs:252</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_a771633099a9d84956ab2fbc3d8d7f67f"><div class="ttname"><a href="classLayerMod.html#a771633099a9d84956ab2fbc3d8d7f67f">LayerMod.ApplyPreset</a></div><div class="ttdeci">void ApplyPreset(ModLoadOrderPreset.Preset preset)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01344">LayerMod.cs:1344</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_ad4eda11244b4c0ca892b0c90aba1d870"><div class="ttname"><a href="classLayerMod.html#ad4eda11244b4c0ca892b0c90aba1d870">LayerMod.DescribeEntries</a></div><div class="ttdeci">static string DescribeEntries(List&lt; ModLoadOrderPreset.Entry &gt; entries, int max)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01329">LayerMod.cs:1329</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_a771633099a9d84956ab2fbc3d8d7f67f"><div class="ttname"><a href="classLayerMod.html#a771633099a9d84956ab2fbc3d8d7f67f">LayerMod.ApplyPreset</a></div><div class="ttdeci">void ApplyPreset(ModLoadOrderPreset.Preset preset)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01324">LayerMod.cs:1324</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_ad4eda11244b4c0ca892b0c90aba1d870"><div class="ttname"><a href="classLayerMod.html#ad4eda11244b4c0ca892b0c90aba1d870">LayerMod.DescribeEntries</a></div><div class="ttdeci">static string DescribeEntries(List&lt; ModLoadOrderPreset.Entry &gt; entries, int max)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01309">LayerMod.cs:1309</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l01344">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01329">DescribeEntries()</a>, <a class="el" href="LayerMod_8cs_source.html#l00036">list</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, and <a class="el" href="Dialog_8cs_source.html#l00252">Dialog.YesNo()</a>.</p>
+<p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l01324">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01309">DescribeEntries()</a>, <a class="el" href="LayerMod_8cs_source.html#l00036">list</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, and <a class="el" href="Dialog_8cs_source.html#l00252">Dialog.YesNo()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01262">ApplyPresetFile()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01301">PastePreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01242">ApplyPresetFile()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01281">PastePreset()</a>.</p>
 
 </div>
 </div>
@@ -980,22 +980,22 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01288">1288</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1289</span>    {</div>
-<div class="line"><span class="lineno"> 1290</span>        ModLoadOrderPreset.Preset preset = ModLoadOrderPreset.Save(<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.packages, <span class="stringliteral">&quot;&quot;</span>, <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classBaseCore.html#aa560bb8f25eb2a78768fe250b772c470">version</a>.<a class="code hl_function" href="structVersion.html#a69625683678d8dd21be6146d936d2bb4">GetText</a>());</div>
-<div class="line"><span class="lineno"> 1291</span>        <span class="keywordflow">if</span> (preset.entries.Count == 0)</div>
-<div class="line"><span class="lineno"> 1292</span>        {</div>
-<div class="line"><span class="lineno"> 1293</span>            SE.BeepSmall();</div>
-<div class="line"><span class="lineno"> 1294</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1295</span>        }</div>
-<div class="line"><span class="lineno"> 1296</span>        GUIUtility.systemCopyBuffer = ModLoadOrderPreset.Serialize(preset);</div>
-<div class="line"><span class="lineno"> 1297</span>        SE.Click();</div>
-<div class="line"><span class="lineno"> 1298</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_copied&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1299</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01268">1268</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1269</span>    {</div>
+<div class="line"><span class="lineno"> 1270</span>        ModLoadOrderPreset.Preset preset = ModLoadOrderPreset.Save(<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.packages, <span class="stringliteral">&quot;&quot;</span>, <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classBaseCore.html#aa560bb8f25eb2a78768fe250b772c470">version</a>.<a class="code hl_function" href="structVersion.html#a69625683678d8dd21be6146d936d2bb4">GetText</a>());</div>
+<div class="line"><span class="lineno"> 1271</span>        <span class="keywordflow">if</span> (preset.entries.Count == 0)</div>
+<div class="line"><span class="lineno"> 1272</span>        {</div>
+<div class="line"><span class="lineno"> 1273</span>            SE.BeepSmall();</div>
+<div class="line"><span class="lineno"> 1274</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1275</span>        }</div>
+<div class="line"><span class="lineno"> 1276</span>        GUIUtility.systemCopyBuffer = ModLoadOrderPreset.Serialize(preset);</div>
+<div class="line"><span class="lineno"> 1277</span>        SE.Click();</div>
+<div class="line"><span class="lineno"> 1278</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_copied&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1279</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ELayer_8cs_source.html#l00007">ELayer.core</a>, <a class="el" href="Version_8cs_source.html#l00034">Version.GetText()</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>, and <a class="el" href="BaseCore_8cs_source.html#l00017">BaseCore.version</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01182">ShowPresetMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01162">ShowPresetMenu()</a>.</p>
 
 </div>
 </div>
@@ -1116,7 +1116,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassLayerMod_html_a101d7d728203d0fea65cd8e397e7a86c"><div class="ttname"><a href="classLayerMod.html#a101d7d728203d0fea65cd8e397e7a86c">LayerMod.MoveTo</a></div><div class="ttdeci">void MoveTo(object row, object target)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00176">LayerMod.cs:176</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a39211fac9d4f96a92277440f736748ac"><div class="ttname"><a href="classLayerMod.html#a39211fac9d4f96a92277440f736748ac">LayerMod.Match</a></div><div class="ttdeci">bool Match(BaseModPackage p)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00861">LayerMod.cs:861</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a8c61f3f9472c3ea4b68a90775902f1cc"><div class="ttname"><a href="classLayerMod.html#a8c61f3f9472c3ea4b68a90775902f1cc">LayerMod.SetModRow</a></div><div class="ttdeci">void SetModRow(ModPackage a, ItemMod b)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00448">LayerMod.cs:448</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_ac8001e26ec3748110c199b72ffaa723b"><div class="ttname"><a href="classLayerMod.html#ac8001e26ec3748110c199b72ffaa723b">LayerMod.Refresh</a></div><div class="ttdeci">void Refresh()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01362">LayerMod.cs:1362</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_ac8001e26ec3748110c199b72ffaa723b"><div class="ttname"><a href="classLayerMod.html#ac8001e26ec3748110c199b72ffaa723b">LayerMod.Refresh</a></div><div class="ttdeci">void Refresh()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01342">LayerMod.cs:1342</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_ae1a3afee41ff1e2d032937e8fed23a95"><div class="ttname"><a href="classLayerMod.html#ae1a3afee41ff1e2d032937e8fed23a95">LayerMod.SetGroupRow</a></div><div class="ttdeci">void SetGroupRow(ModGroup g, ItemMod b)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00671">LayerMod.cs:671</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_af8bdb3ed347398eb1deefd4c26f1f642"><div class="ttname"><a href="classLayerMod.html#af8bdb3ed347398eb1deefd4c26f1f642">LayerMod.SetMembersActive</a></div><div class="ttdeci">void SetMembersActive(ModGroup g, bool active)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00617">LayerMod.cs:617</a></div></div>
 <div class="ttc" id="aclassModGroup_html_a2c7c4e5f148b868bca1a97da619baef6"><div class="ttname"><a href="classModGroup.html#a2c7c4e5f148b868bca1a97da619baef6">ModGroup.after</a></div><div class="ttdeci">BaseModPackage after</div><div class="ttdef"><b>Definition:</b> <a href="ModGroup_8cs_source.html#l00012">ModGroup.cs:12</a></div></div>
@@ -1127,7 +1127,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUIList_html_a43b800a49704ff1ba9a085f6e3489c03"><div class="ttname"><a href="classUIList.html#a43b800a49704ff1ba9a085f6e3489c03">UIList.items</a></div><div class="ttdeci">List&lt; object &gt; items</div><div class="ttdef"><b>Definition:</b> <a href="UIList_8cs_source.html#l00273">UIList.cs:273</a></div></div>
 <div class="ttc" id="aclassUIList_html_ac59eb9491315a616940c5ba77f95f538"><div class="ttname"><a href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">UIList.Add</a></div><div class="ttdeci">override void Add(object item)</div><div class="ttdef"><b>Definition:</b> <a href="UIList_8cs_source.html#l00357">UIList.cs:357</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="UIList_8cs_source.html#l00357">UIList.Add()</a>, <a class="el" href="ModGroup_8cs_source.html#l00012">ModGroup.after</a>, <a class="el" href="BaseModPackage_8cs_source.html#l00043">BaseModPackage.builtin</a>, <a class="el" href="ModManager_8cs_source.html#l00047">ModManager.emptyGroups</a>, <a class="el" href="BaseModPackage_8cs_source.html#l00063">BaseModPackage.group</a>, <a class="el" href="LayerMod_8cs_source.html#l00115">HasFilter</a>, <a class="el" href="UIList_8cs_source.html#l00273">UIList.items</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="LayerMod_8cs_source.html#l00861">Match()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l01362">Refresh()</a>, <a class="el" href="LayerMod_8cs_source.html#l00671">SetGroupRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l00617">SetMembersActive()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>.</p>
+<p class="reference">References <a class="el" href="UIList_8cs_source.html#l00357">UIList.Add()</a>, <a class="el" href="ModGroup_8cs_source.html#l00012">ModGroup.after</a>, <a class="el" href="BaseModPackage_8cs_source.html#l00043">BaseModPackage.builtin</a>, <a class="el" href="ModManager_8cs_source.html#l00047">ModManager.emptyGroups</a>, <a class="el" href="BaseModPackage_8cs_source.html#l00063">BaseModPackage.group</a>, <a class="el" href="LayerMod_8cs_source.html#l00115">HasFilter</a>, <a class="el" href="UIList_8cs_source.html#l00273">UIList.items</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="LayerMod_8cs_source.html#l00861">Match()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l01342">Refresh()</a>, <a class="el" href="LayerMod_8cs_source.html#l00671">SetGroupRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l00617">SetMembersActive()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>.</p>
 
@@ -1194,23 +1194,23 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01274">1274</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1275</span>    {</div>
-<div class="line"><span class="lineno"> 1276</span>        <span class="keywordtype">string</span> name = Path.GetFileNameWithoutExtension(file.Name);</div>
-<div class="line"><span class="lineno"> 1277</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a43dffec293c2834cd969332a080c1133">YesNo</a>(<span class="stringliteral">&quot;mod_preset_delete_confirm&quot;</span>.lang(name), delegate</div>
-<div class="line"><span class="lineno"> 1278</span>        {</div>
-<div class="line"><span class="lineno"> 1279</span>            <span class="keywordflow">if</span> (file.Exists)</div>
-<div class="line"><span class="lineno"> 1280</span>            {</div>
-<div class="line"><span class="lineno"> 1281</span>                file.Delete();</div>
-<div class="line"><span class="lineno"> 1282</span>            }</div>
-<div class="line"><span class="lineno"> 1283</span>            SE.Trash();</div>
-<div class="line"><span class="lineno"> 1284</span>            <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_deleted&quot;</span>.lang(name));</div>
-<div class="line"><span class="lineno"> 1285</span>        });</div>
-<div class="line"><span class="lineno"> 1286</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01254">1254</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1255</span>    {</div>
+<div class="line"><span class="lineno"> 1256</span>        <span class="keywordtype">string</span> name = Path.GetFileNameWithoutExtension(file.Name);</div>
+<div class="line"><span class="lineno"> 1257</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a43dffec293c2834cd969332a080c1133">YesNo</a>(<span class="stringliteral">&quot;mod_preset_delete_confirm&quot;</span>.lang(name), delegate</div>
+<div class="line"><span class="lineno"> 1258</span>        {</div>
+<div class="line"><span class="lineno"> 1259</span>            <span class="keywordflow">if</span> (file.Exists)</div>
+<div class="line"><span class="lineno"> 1260</span>            {</div>
+<div class="line"><span class="lineno"> 1261</span>                file.Delete();</div>
+<div class="line"><span class="lineno"> 1262</span>            }</div>
+<div class="line"><span class="lineno"> 1263</span>            SE.Trash();</div>
+<div class="line"><span class="lineno"> 1264</span>            <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_deleted&quot;</span>.lang(name));</div>
+<div class="line"><span class="lineno"> 1265</span>        });</div>
+<div class="line"><span class="lineno"> 1266</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>, and <a class="el" href="Dialog_8cs_source.html#l00252">Dialog.YesNo()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01182">ShowPresetMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01162">ShowPresetMenu()</a>.</p>
 
 </div>
 </div>
@@ -1248,22 +1248,22 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01329">1329</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1330</span>    {</div>
-<div class="line"><span class="lineno"> 1331</span>        StringBuilder stringBuilder = <span class="keyword">new</span> StringBuilder();</div>
-<div class="line"><span class="lineno"> 1332</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; entries.Count &amp;&amp; i &lt; max; i++)</div>
-<div class="line"><span class="lineno"> 1333</span>        {</div>
-<div class="line"><span class="lineno"> 1334</span>            ModLoadOrderPreset.Entry entry = entries[i];</div>
-<div class="line"><span class="lineno"> 1335</span>            stringBuilder.Append(entry.title.IsEmpty() ? entry.id : (entry.title + <span class="stringliteral">&quot; (&quot;</span> + entry.id + <span class="stringliteral">&quot;)&quot;</span>)).Append(<span class="charliteral">&#39;\n&#39;</span>);</div>
-<div class="line"><span class="lineno"> 1336</span>        }</div>
-<div class="line"><span class="lineno"> 1337</span>        <span class="keywordflow">if</span> (entries.Count &gt; max)</div>
-<div class="line"><span class="lineno"> 1338</span>        {</div>
-<div class="line"><span class="lineno"> 1339</span>            stringBuilder.Append(<span class="stringliteral">&quot;mod_preset_more&quot;</span>.lang((entries.Count - max).ToString() ?? <span class="stringliteral">&quot;&quot;</span>)).Append(<span class="charliteral">&#39;\n&#39;</span>);</div>
-<div class="line"><span class="lineno"> 1340</span>        }</div>
-<div class="line"><span class="lineno"> 1341</span>        <span class="keywordflow">return</span> stringBuilder.ToString().TrimEnd();</div>
-<div class="line"><span class="lineno"> 1342</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01309">1309</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1310</span>    {</div>
+<div class="line"><span class="lineno"> 1311</span>        StringBuilder stringBuilder = <span class="keyword">new</span> StringBuilder();</div>
+<div class="line"><span class="lineno"> 1312</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; entries.Count &amp;&amp; i &lt; max; i++)</div>
+<div class="line"><span class="lineno"> 1313</span>        {</div>
+<div class="line"><span class="lineno"> 1314</span>            ModLoadOrderPreset.Entry entry = entries[i];</div>
+<div class="line"><span class="lineno"> 1315</span>            stringBuilder.Append(entry.title.IsEmpty() ? entry.id : (entry.title + <span class="stringliteral">&quot; (&quot;</span> + entry.id + <span class="stringliteral">&quot;)&quot;</span>)).Append(<span class="charliteral">&#39;\n&#39;</span>);</div>
+<div class="line"><span class="lineno"> 1316</span>        }</div>
+<div class="line"><span class="lineno"> 1317</span>        <span class="keywordflow">if</span> (entries.Count &gt; max)</div>
+<div class="line"><span class="lineno"> 1318</span>        {</div>
+<div class="line"><span class="lineno"> 1319</span>            stringBuilder.Append(<span class="stringliteral">&quot;mod_preset_more&quot;</span>.lang((entries.Count - max).ToString() ?? <span class="stringliteral">&quot;&quot;</span>)).Append(<span class="charliteral">&#39;\n&#39;</span>);</div>
+<div class="line"><span class="lineno"> 1320</span>        }</div>
+<div class="line"><span class="lineno"> 1321</span>        <span class="keywordflow">return</span> stringBuilder.ToString().TrimEnd();</div>
+<div class="line"><span class="lineno"> 1322</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01315">ConfirmPreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01295">ConfirmPreset()</a>.</p>
 
 </div>
 </div>
@@ -1766,7 +1766,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ReleaseMode_8cs.html#a096fc935a8445341d0d145f51cff52dbaa603905470e2a5b8c13e96b579ef0dba">Debug</a>, and <a class="el" href="LayerMod_8cs_source.html#l01033">SteamPreview()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00982">GetThumb()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01157">ShowPreview()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00982">GetThumb()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01137">ShowPreview()</a>.</p>
 
 </div>
 </div>
@@ -2189,17 +2189,17 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  368</span>    }</div>
 <div class="ttc" id="aclassBaseList_html_a45f8cd8eda04a937fd981f25b3015d85"><div class="ttname"><a href="classBaseList.html#a45f8cd8eda04a937fd981f25b3015d85">BaseList.callbacks</a></div><div class="ttdeci">UIList.ICallback callbacks</div><div class="ttdef"><b>Definition:</b> <a href="BaseList_8cs_source.html#l00013">BaseList.cs:13</a></div></div>
 <div class="ttc" id="aclassBaseModPackage_html_a2c2fffb215cd4d11cba9c200563d1ade"><div class="ttname"><a href="classBaseModPackage.html#a2c2fffb215cd4d11cba9c200563d1ade">BaseModPackage.UpdateMeta</a></div><div class="ttdeci">void UpdateMeta(bool updateOnly=false)</div><div class="ttdef"><b>Definition:</b> <a href="BaseModPackage_8cs_source.html#l00154">BaseModPackage.cs:154</a></div></div>
-<div class="ttc" id="aclassCoreConfig_1_1OtherSetting_html_a00d3938f18861cc71407f455846e227b"><div class="ttname"><a href="classCoreConfig_1_1OtherSetting.html#a00d3938f18861cc71407f455846e227b">CoreConfig.OtherSetting.disableMods</a></div><div class="ttdeci">bool disableMods</div><div class="ttdef"><b>Definition:</b> <a href="CoreConfig_8cs_source.html#l00522">CoreConfig.cs:522</a></div></div>
-<div class="ttc" id="aclassCoreConfig_html_a4b50f57e52e3de009b937b871de5ea68"><div class="ttname"><a href="classCoreConfig.html#a4b50f57e52e3de009b937b871de5ea68">CoreConfig.Save</a></div><div class="ttdeci">void Save()</div><div class="ttdef"><b>Definition:</b> <a href="CoreConfig_8cs_source.html#l00852">CoreConfig.cs:852</a></div></div>
-<div class="ttc" id="aclassCoreConfig_html_ace7c91a480e766e3e6aea9d50079c5e5"><div class="ttname"><a href="classCoreConfig.html#ace7c91a480e766e3e6aea9d50079c5e5">CoreConfig.other</a></div><div class="ttdeci">OtherSetting other</div><div class="ttdef"><b>Definition:</b> <a href="CoreConfig_8cs_source.html#l00639">CoreConfig.cs:639</a></div></div>
+<div class="ttc" id="aclassCoreConfig_1_1OtherSetting_html_a00d3938f18861cc71407f455846e227b"><div class="ttname"><a href="classCoreConfig_1_1OtherSetting.html#a00d3938f18861cc71407f455846e227b">CoreConfig.OtherSetting.disableMods</a></div><div class="ttdeci">bool disableMods</div><div class="ttdef"><b>Definition:</b> <a href="CoreConfig_8cs_source.html#l00524">CoreConfig.cs:524</a></div></div>
+<div class="ttc" id="aclassCoreConfig_html_a4b50f57e52e3de009b937b871de5ea68"><div class="ttname"><a href="classCoreConfig.html#a4b50f57e52e3de009b937b871de5ea68">CoreConfig.Save</a></div><div class="ttdeci">void Save()</div><div class="ttdef"><b>Definition:</b> <a href="CoreConfig_8cs_source.html#l00854">CoreConfig.cs:854</a></div></div>
+<div class="ttc" id="aclassCoreConfig_html_ace7c91a480e766e3e6aea9d50079c5e5"><div class="ttname"><a href="classCoreConfig.html#ace7c91a480e766e3e6aea9d50079c5e5">CoreConfig.other</a></div><div class="ttdeci">OtherSetting other</div><div class="ttdef"><b>Definition:</b> <a href="CoreConfig_8cs_source.html#l00641">CoreConfig.cs:641</a></div></div>
 <div class="ttc" id="aclassELayer_html_a6ce5e3c8bbab020ab68e9fa4c2d63683"><div class="ttname"><a href="classELayer.html#a6ce5e3c8bbab020ab68e9fa4c2d63683">ELayer.config</a></div><div class="ttdeci">static CoreConfig config</div><div class="ttdef"><b>Definition:</b> <a href="ELayer_8cs_source.html#l00031">ELayer.cs:31</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a142c137493bace9baf48536d7a49a778"><div class="ttname"><a href="classLayerMod.html#a142c137493bace9baf48536d7a49a778">LayerMod.ShowInfo</a></div><div class="ttdeci">void ShowInfo(BaseModPackage p)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01047">LayerMod.cs:1047</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a24774c4a00102e998755d04a3ab02d13"><div class="ttname"><a href="classLayerMod.html#a24774c4a00102e998755d04a3ab02d13">LayerMod.infoPreview</a></div><div class="ttdeci">UIItem infoPreview</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00058">LayerMod.cs:58</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_a2fb30668725c9c04b4c009a9088cddd1"><div class="ttname"><a href="classLayerMod.html#a2fb30668725c9c04b4c009a9088cddd1">LayerMod.ShowPresetMenu</a></div><div class="ttdeci">void ShowPresetMenu()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01182">LayerMod.cs:1182</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_a2fb30668725c9c04b4c009a9088cddd1"><div class="ttname"><a href="classLayerMod.html#a2fb30668725c9c04b4c009a9088cddd1">LayerMod.ShowPresetMenu</a></div><div class="ttdeci">void ShowPresetMenu()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01162">LayerMod.cs:1162</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a75be4b79b2c1ddc915bdc411802ba3a0"><div class="ttname"><a href="classLayerMod.html#a75be4b79b2c1ddc915bdc411802ba3a0">LayerMod.NewGroup</a></div><div class="ttdeci">void NewGroup()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00645">LayerMod.cs:645</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a75d0282f6faf3dfe3c02881a364ae697"><div class="ttname"><a href="classLayerMod.html#a75d0282f6faf3dfe3c02881a364ae697">LayerMod.toggleDisableMods</a></div><div class="ttdeci">UIButton toggleDisableMods</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00044">LayerMod.cs:44</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a7a3bcf42da20d6cc7ac1892aa8c22ca1"><div class="ttname"><a href="classLayerMod.html#a7a3bcf42da20d6cc7ac1892aa8c22ca1">LayerMod.panelTarget</a></div><div class="ttdeci">BaseModPackage panelTarget</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00096">LayerMod.cs:96</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_a7f22ef839cadd3421eb546f687b9451d"><div class="ttname"><a href="classLayerMod.html#a7f22ef839cadd3421eb546f687b9451d">LayerMod.ShowPreview</a></div><div class="ttdeci">void ShowPreview(BaseModPackage a)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01157">LayerMod.cs:1157</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_a7f22ef839cadd3421eb546f687b9451d"><div class="ttname"><a href="classLayerMod.html#a7f22ef839cadd3421eb546f687b9451d">LayerMod.ShowPreview</a></div><div class="ttdeci">void ShowPreview(BaseModPackage a)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01137">LayerMod.cs:1137</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a81480c0375574f2ef20aa13c21067612"><div class="ttname"><a href="classLayerMod.html#a81480c0375574f2ef20aa13c21067612">LayerMod.CollapseAll</a></div><div class="ttdeci">void CollapseAll()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00826">LayerMod.cs:826</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_a94afe53ec8c7d4a6708cb0f7e5da90c6"><div class="ttname"><a href="classLayerMod.html#a94afe53ec8c7d4a6708cb0f7e5da90c6">LayerMod.CreateCallbacks</a></div><div class="ttdeci">UIList.Callback&lt; object, ItemMod &gt; CreateCallbacks(UIList target, bool builtin)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00370">LayerMod.cs:370</a></div></div>
 <div class="ttc" id="aclassLayerMod_html_ab1b55af1a2128566e0b7479eb90efcbb"><div class="ttname"><a href="classLayerMod.html#ab1b55af1a2128566e0b7479eb90efcbb">LayerMod.ToggleAll</a></div><div class="ttdeci">void ToggleAll()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l00304">LayerMod.cs:304</a></div></div>
@@ -2212,7 +2212,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUIItem_html_a45ee05110c6c40eddecd647facada51d"><div class="ttname"><a href="classUIItem.html#a45ee05110c6c40eddecd647facada51d">UIItem.button1</a></div><div class="ttdeci">UIButton button1</div><div class="ttdef"><b>Definition:</b> <a href="UIItem_8cs_source.html#l00018">UIItem.cs:18</a></div></div>
 <div class="ttc" id="aclassUIScrollView_html"><div class="ttname"><a href="classUIScrollView.html">UIScrollView</a></div><div class="ttdef"><b>Definition:</b> <a href="UIScrollView_8cs_source.html#l00005">UIScrollView.cs:6</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="UIItem_8cs_source.html#l00018">UIItem.button1</a>, <a class="el" href="LayerMod_8cs_source.html#l00092">buttonCollapse</a>, <a class="el" href="LayerMod_8cs_source.html#l00094">buttonToggleAll</a>, <a class="el" href="BaseList_8cs_source.html#l00013">BaseList.callbacks</a>, <a class="el" href="LayerMod_8cs_source.html#l00826">CollapseAll()</a>, <a class="el" href="ELayer_8cs_source.html#l00031">ELayer.config</a>, <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>, <a class="el" href="CoreConfig_8cs_source.html#l00522">CoreConfig.OtherSetting.disableMods</a>, <a class="el" href="LayerMod_8cs_source.html#l01042">FirstInfoTarget()</a>, <a class="el" href="LayerMod_8cs_source.html#l00058">infoPreview</a>, <a class="el" href="LayerMod_8cs_source.html#l00870">InitSearchUI()</a>, <a class="el" href="LayerMod_8cs_source.html#l00034">Instance</a>, <a class="el" href="LayerMod_8cs_source.html#l00036">list</a>, <a class="el" href="LayerMod_8cs_source.html#l00038">list2</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="CoreConfig_8cs_source.html#l00639">CoreConfig.other</a>, <a class="el" href="LayerMod_8cs_source.html#l00096">panelTarget</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="CoreConfig_8cs_source.html#l00852">CoreConfig.Save()</a>, <a class="el" href="LayerMod_8cs_source.html#l00108">searchCache</a>, <a class="el" href="LayerMod_8cs_source.html#l00617">SetMembersActive()</a>, <a class="el" href="UIButton_8cs_source.html#l00341">UIButton.SetToggle()</a>, <a class="el" href="LayerMod_8cs_source.html#l01047">ShowInfo()</a>, <a class="el" href="LayerMod_8cs_source.html#l01182">ShowPresetMenu()</a>, <a class="el" href="LayerMod_8cs_source.html#l01157">ShowPreview()</a>, <a class="el" href="LayerMod_8cs_source.html#l00040">textRestart</a>, <a class="el" href="LayerMod_8cs_source.html#l00304">ToggleAll()</a>, <a class="el" href="LayerMod_8cs_source.html#l00044">toggleDisableMods</a>, <a class="el" href="BaseModPackage_8cs_source.html#l00154">BaseModPackage.UpdateMeta()</a>, and <a class="el" href="Layer_8cs_source.html#l00116">Layer.windows</a>.</p>
+<p class="reference">References <a class="el" href="UIItem_8cs_source.html#l00018">UIItem.button1</a>, <a class="el" href="LayerMod_8cs_source.html#l00092">buttonCollapse</a>, <a class="el" href="LayerMod_8cs_source.html#l00094">buttonToggleAll</a>, <a class="el" href="BaseList_8cs_source.html#l00013">BaseList.callbacks</a>, <a class="el" href="LayerMod_8cs_source.html#l00826">CollapseAll()</a>, <a class="el" href="ELayer_8cs_source.html#l00031">ELayer.config</a>, <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>, <a class="el" href="CoreConfig_8cs_source.html#l00524">CoreConfig.OtherSetting.disableMods</a>, <a class="el" href="LayerMod_8cs_source.html#l01042">FirstInfoTarget()</a>, <a class="el" href="LayerMod_8cs_source.html#l00058">infoPreview</a>, <a class="el" href="LayerMod_8cs_source.html#l00870">InitSearchUI()</a>, <a class="el" href="LayerMod_8cs_source.html#l00034">Instance</a>, <a class="el" href="LayerMod_8cs_source.html#l00036">list</a>, <a class="el" href="LayerMod_8cs_source.html#l00038">list2</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="CoreConfig_8cs_source.html#l00641">CoreConfig.other</a>, <a class="el" href="LayerMod_8cs_source.html#l00096">panelTarget</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="CoreConfig_8cs_source.html#l00854">CoreConfig.Save()</a>, <a class="el" href="LayerMod_8cs_source.html#l00108">searchCache</a>, <a class="el" href="LayerMod_8cs_source.html#l00617">SetMembersActive()</a>, <a class="el" href="UIButton_8cs_source.html#l00341">UIButton.SetToggle()</a>, <a class="el" href="LayerMod_8cs_source.html#l01047">ShowInfo()</a>, <a class="el" href="LayerMod_8cs_source.html#l01162">ShowPresetMenu()</a>, <a class="el" href="LayerMod_8cs_source.html#l01137">ShowPreview()</a>, <a class="el" href="LayerMod_8cs_source.html#l00040">textRestart</a>, <a class="el" href="LayerMod_8cs_source.html#l00304">ToggleAll()</a>, <a class="el" href="LayerMod_8cs_source.html#l00044">toggleDisableMods</a>, <a class="el" href="BaseModPackage_8cs_source.html#l00154">BaseModPackage.UpdateMeta()</a>, and <a class="el" href="Layer_8cs_source.html#l00116">Layer.windows</a>.</p>
 
 </div>
 </div>
@@ -2241,30 +2241,30 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classLayer.html#a80f8bdde0014bfeaacabe62942c9f019">Layer</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01366">1366</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1367</span>    {</div>
-<div class="line"><span class="lineno"> 1368</span>        <span class="keywordflow">if</span> ((<span class="keywordtype">bool</span>)<a class="code hl_class" href="classTooltipManager.html">TooltipManager</a>.<a class="code hl_variable" href="classTooltipManager.html#a827860af7a7443920bed563e47b8a475">Instance</a>)</div>
-<div class="line"><span class="lineno"> 1369</span>        {</div>
-<div class="line"><span class="lineno"> 1370</span>            <a class="code hl_class" href="classTooltipManager.html">TooltipManager</a>.<a class="code hl_variable" href="classTooltipManager.html#a827860af7a7443920bed563e47b8a475">Instance</a>.<a class="code hl_function" href="classTooltipManager.html#a935d52ec89bb93da431932f5cd028f5d">HideTooltips</a>(immediate: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno"> 1371</span>        }</div>
-<div class="line"><span class="lineno"> 1372</span>        <span class="keywordflow">foreach</span> (PreviewEntry value <span class="keywordflow">in</span> <a class="code hl_variable" href="classLayerMod.html#ada86dd4401cb5a9b94bbd0c565ea5c99">previews</a>.Values)</div>
-<div class="line"><span class="lineno"> 1373</span>        {</div>
-<div class="line"><span class="lineno"> 1374</span>            <span class="keywordflow">if</span> ((<span class="keywordtype">bool</span>)value.sprite)</div>
-<div class="line"><span class="lineno"> 1375</span>            {</div>
-<div class="line"><span class="lineno"> 1376</span>                <span class="keywordflow">if</span> (value.ownsTexture)</div>
-<div class="line"><span class="lineno"> 1377</span>                {</div>
-<div class="line"><span class="lineno"> 1378</span>                    UnityEngine.Object.Destroy(value.sprite.texture);</div>
-<div class="line"><span class="lineno"> 1379</span>                }</div>
-<div class="line"><span class="lineno"> 1380</span>                UnityEngine.Object.Destroy(value.sprite);</div>
-<div class="line"><span class="lineno"> 1381</span>            }</div>
-<div class="line"><span class="lineno"> 1382</span>        }</div>
-<div class="line"><span class="lineno"> 1383</span>        <a class="code hl_variable" href="classLayerMod.html#ada86dd4401cb5a9b94bbd0c565ea5c99">previews</a>.Clear();</div>
-<div class="line"><span class="lineno"> 1384</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classCore.html#a177018324b0a8085746d77c8fafb40d5">mods</a>.<a class="code hl_function" href="classModManager.html#ae485a154e157074143526566cab1f088">SaveLoadOrder</a>();</div>
-<div class="line"><span class="lineno"> 1385</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classLayerMod.html#af8c386023bd69c5c81c181cb664797c2">Instance</a> == <span class="keyword">this</span>)</div>
-<div class="line"><span class="lineno"> 1386</span>        {</div>
-<div class="line"><span class="lineno"> 1387</span>            <a class="code hl_variable" href="classLayerMod.html#af8c386023bd69c5c81c181cb664797c2">Instance</a> = <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno"> 1388</span>        }</div>
-<div class="line"><span class="lineno"> 1389</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01346">1346</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1347</span>    {</div>
+<div class="line"><span class="lineno"> 1348</span>        <span class="keywordflow">if</span> ((<span class="keywordtype">bool</span>)<a class="code hl_class" href="classTooltipManager.html">TooltipManager</a>.<a class="code hl_variable" href="classTooltipManager.html#a827860af7a7443920bed563e47b8a475">Instance</a>)</div>
+<div class="line"><span class="lineno"> 1349</span>        {</div>
+<div class="line"><span class="lineno"> 1350</span>            <a class="code hl_class" href="classTooltipManager.html">TooltipManager</a>.<a class="code hl_variable" href="classTooltipManager.html#a827860af7a7443920bed563e47b8a475">Instance</a>.<a class="code hl_function" href="classTooltipManager.html#a935d52ec89bb93da431932f5cd028f5d">HideTooltips</a>(immediate: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno"> 1351</span>        }</div>
+<div class="line"><span class="lineno"> 1352</span>        <span class="keywordflow">foreach</span> (PreviewEntry value <span class="keywordflow">in</span> <a class="code hl_variable" href="classLayerMod.html#ada86dd4401cb5a9b94bbd0c565ea5c99">previews</a>.Values)</div>
+<div class="line"><span class="lineno"> 1353</span>        {</div>
+<div class="line"><span class="lineno"> 1354</span>            <span class="keywordflow">if</span> ((<span class="keywordtype">bool</span>)value.sprite)</div>
+<div class="line"><span class="lineno"> 1355</span>            {</div>
+<div class="line"><span class="lineno"> 1356</span>                <span class="keywordflow">if</span> (value.ownsTexture)</div>
+<div class="line"><span class="lineno"> 1357</span>                {</div>
+<div class="line"><span class="lineno"> 1358</span>                    UnityEngine.Object.Destroy(value.sprite.texture);</div>
+<div class="line"><span class="lineno"> 1359</span>                }</div>
+<div class="line"><span class="lineno"> 1360</span>                UnityEngine.Object.Destroy(value.sprite);</div>
+<div class="line"><span class="lineno"> 1361</span>            }</div>
+<div class="line"><span class="lineno"> 1362</span>        }</div>
+<div class="line"><span class="lineno"> 1363</span>        <a class="code hl_variable" href="classLayerMod.html#ada86dd4401cb5a9b94bbd0c565ea5c99">previews</a>.Clear();</div>
+<div class="line"><span class="lineno"> 1364</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classCore.html#a177018324b0a8085746d77c8fafb40d5">mods</a>.<a class="code hl_function" href="classModManager.html#ae485a154e157074143526566cab1f088">SaveLoadOrder</a>();</div>
+<div class="line"><span class="lineno"> 1365</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classLayerMod.html#af8c386023bd69c5c81c181cb664797c2">Instance</a> == <span class="keyword">this</span>)</div>
+<div class="line"><span class="lineno"> 1366</span>        {</div>
+<div class="line"><span class="lineno"> 1367</span>            <a class="code hl_variable" href="classLayerMod.html#af8c386023bd69c5c81c181cb664797c2">Instance</a> = <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno"> 1368</span>        }</div>
+<div class="line"><span class="lineno"> 1369</span>    }</div>
 <div class="ttc" id="aclassCore_html_a177018324b0a8085746d77c8fafb40d5"><div class="ttname"><a href="classCore.html#a177018324b0a8085746d77c8fafb40d5">Core.mods</a></div><div class="ttdeci">ModManager mods</div><div class="ttdef"><b>Definition:</b> <a href="Core_8cs_source.html#l00039">Core.cs:39</a></div></div>
 <div class="ttc" id="aclassModManager_html_ae485a154e157074143526566cab1f088"><div class="ttname"><a href="classModManager.html#ae485a154e157074143526566cab1f088">ModManager.SaveLoadOrder</a></div><div class="ttdeci">void SaveLoadOrder()</div><div class="ttdef"><b>Definition:</b> <a href="ModManager_8cs_source.html#l00106">ModManager.cs:106</a></div></div>
 <div class="ttc" id="aclassTooltipManager_html"><div class="ttname"><a href="classTooltipManager.html">TooltipManager</a></div><div class="ttdef"><b>Definition:</b> <a href="TooltipManager_8cs_source.html#l00003">TooltipManager.cs:4</a></div></div>
@@ -2340,23 +2340,23 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01301">1301</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1302</span>    {</div>
-<div class="line"><span class="lineno"> 1303</span>        <span class="keywordflow">if</span> (!ModLoadOrderPreset.TryParse(GUIUtility.systemCopyBuffer, out var preset, out var _))</div>
-<div class="line"><span class="lineno"> 1304</span>        {</div>
-<div class="line"><span class="lineno"> 1305</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_invalid&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1306</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1307</span>        }</div>
-<div class="line"><span class="lineno"> 1308</span>        <span class="keywordflow">if</span> (preset.name.IsEmpty())</div>
-<div class="line"><span class="lineno"> 1309</span>        {</div>
-<div class="line"><span class="lineno"> 1310</span>            preset.name = <span class="stringliteral">&quot;mod_preset_default_name&quot;</span>.lang();</div>
-<div class="line"><span class="lineno"> 1311</span>        }</div>
-<div class="line"><span class="lineno"> 1312</span>        <a class="code hl_function" href="classLayerMod.html#ae68c0c3e74ab42beba692ca9d11d7d68">ConfirmPreset</a>(preset);</div>
-<div class="line"><span class="lineno"> 1313</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01281">1281</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1282</span>    {</div>
+<div class="line"><span class="lineno"> 1283</span>        <span class="keywordflow">if</span> (!ModLoadOrderPreset.TryParse(GUIUtility.systemCopyBuffer, out var preset, out var _))</div>
+<div class="line"><span class="lineno"> 1284</span>        {</div>
+<div class="line"><span class="lineno"> 1285</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_invalid&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1286</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1287</span>        }</div>
+<div class="line"><span class="lineno"> 1288</span>        <span class="keywordflow">if</span> (preset.name.IsEmpty())</div>
+<div class="line"><span class="lineno"> 1289</span>        {</div>
+<div class="line"><span class="lineno"> 1290</span>            preset.name = <span class="stringliteral">&quot;mod_preset_default_name&quot;</span>.lang();</div>
+<div class="line"><span class="lineno"> 1291</span>        }</div>
+<div class="line"><span class="lineno"> 1292</span>        <a class="code hl_function" href="classLayerMod.html#ae68c0c3e74ab42beba692ca9d11d7d68">ConfirmPreset</a>(preset);</div>
+<div class="line"><span class="lineno"> 1293</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l01315">ConfirmPreset()</a>, and <a class="el" href="Dialog_8cs_source.html#l00230">Dialog.Ok()</a>.</p>
+<p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l01295">ConfirmPreset()</a>, and <a class="el" href="Dialog_8cs_source.html#l00230">Dialog.Ok()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01182">ShowPresetMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01162">ShowPresetMenu()</a>.</p>
 
 </div>
 </div>
@@ -2383,9 +2383,9 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01362">1362</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1363</span>    {</div>
-<div class="line"><span class="lineno"> 1364</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01342">1342</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1343</span>    {</div>
+<div class="line"><span class="lineno"> 1344</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>.</p>
 
@@ -2510,7 +2510,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l00115">HasFilter</a>, <a class="el" href="UIList_8cs_source.html#l00273">UIList.items</a>, <a class="el" href="LayerMod_8cs_source.html#l00036">list</a>, <a class="el" href="UIList_8cs_source.html#l00773">UIList.List()</a>, <a class="el" href="LayerMod_8cs_source.html#l00038">list2</a>, <a class="el" href="LayerMod_8cs_source.html#l00285">RefreshBottomButtons()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00042">textNoResult</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01344">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00910">ClearSearch()</a>, <a class="el" href="LayerMod_8cs_source.html#l00928">CycleFilter()</a>, <a class="el" href="LayerMod_8cs_source.html#l00958">LateUpdate()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00262">OnReorder()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01324">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00910">ClearSearch()</a>, <a class="el" href="LayerMod_8cs_source.html#l00928">CycleFilter()</a>, <a class="el" href="LayerMod_8cs_source.html#l00958">LateUpdate()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00262">OnReorder()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>.</p>
 
 </div>
 </div>
@@ -2537,37 +2537,37 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01210">1210</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1211</span>    {</div>
-<div class="line"><span class="lineno"> 1212</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a6fb1cfeff41e0398c1efb3a50471db68">InputName</a>(<span class="stringliteral">&quot;mod_preset_name&quot;</span>, <span class="stringliteral">&quot;mod_preset_default_name&quot;</span>.lang(), delegate(<span class="keywordtype">bool</span> cancel, <span class="keywordtype">string</span> text)</div>
-<div class="line"><span class="lineno"> 1213</span>        {</div>
-<div class="line"><span class="lineno"> 1214</span>            <span class="keywordflow">if</span> (!cancel)</div>
-<div class="line"><span class="lineno"> 1215</span>            {</div>
-<div class="line"><span class="lineno"> 1216</span>                <span class="keywordtype">string</span> name = (text ?? <span class="stringliteral">&quot;&quot;</span>).Trim().SanitizeFileName().Trim();</div>
-<div class="line"><span class="lineno"> 1217</span>                <span class="keywordflow">if</span> (name.IsEmpty())</div>
-<div class="line"><span class="lineno"> 1218</span>                {</div>
-<div class="line"><span class="lineno"> 1219</span>                    SE.BeepSmall();</div>
-<div class="line"><span class="lineno"> 1220</span>                }</div>
-<div class="line"><span class="lineno"> 1221</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (File.Exists(<a class="code hl_class" href="classModManager.html">ModManager</a>.<a class="code hl_function" href="classModManager.html#a8e28a4d508197fb2bca3d4d17451f05b">GetPresetPath</a>(name)))</div>
-<div class="line"><span class="lineno"> 1222</span>                {</div>
-<div class="line"><span class="lineno"> 1223</span>                    <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a43dffec293c2834cd969332a080c1133">YesNo</a>(<span class="stringliteral">&quot;mod_preset_overwrite&quot;</span>.lang(name), delegate</div>
-<div class="line"><span class="lineno"> 1224</span>                    {</div>
-<div class="line"><span class="lineno"> 1225</span>                        <a class="code hl_function" href="classLayerMod.html#accc34b7072f31cc8a664336baaa088bd">WritePreset</a>(name);</div>
-<div class="line"><span class="lineno"> 1226</span>                    });</div>
-<div class="line"><span class="lineno"> 1227</span>                }</div>
-<div class="line"><span class="lineno"> 1228</span>                <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno"> 1229</span>                {</div>
-<div class="line"><span class="lineno"> 1230</span>                    <a class="code hl_function" href="classLayerMod.html#accc34b7072f31cc8a664336baaa088bd">WritePreset</a>(name);</div>
-<div class="line"><span class="lineno"> 1231</span>                }</div>
-<div class="line"><span class="lineno"> 1232</span>            }</div>
-<div class="line"><span class="lineno"> 1233</span>        });</div>
-<div class="line"><span class="lineno"> 1234</span>    }</div>
-<div class="ttc" id="aclassLayerMod_html_accc34b7072f31cc8a664336baaa088bd"><div class="ttname"><a href="classLayerMod.html#accc34b7072f31cc8a664336baaa088bd">LayerMod.WritePreset</a></div><div class="ttdeci">void WritePreset(string name)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01236">LayerMod.cs:1236</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01190">1190</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1191</span>    {</div>
+<div class="line"><span class="lineno"> 1192</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a6fb1cfeff41e0398c1efb3a50471db68">InputName</a>(<span class="stringliteral">&quot;mod_preset_name&quot;</span>, <span class="stringliteral">&quot;mod_preset_default_name&quot;</span>.lang(), delegate(<span class="keywordtype">bool</span> cancel, <span class="keywordtype">string</span> text)</div>
+<div class="line"><span class="lineno"> 1193</span>        {</div>
+<div class="line"><span class="lineno"> 1194</span>            <span class="keywordflow">if</span> (!cancel)</div>
+<div class="line"><span class="lineno"> 1195</span>            {</div>
+<div class="line"><span class="lineno"> 1196</span>                <span class="keywordtype">string</span> name = (text ?? <span class="stringliteral">&quot;&quot;</span>).Trim().SanitizeFileName().Trim();</div>
+<div class="line"><span class="lineno"> 1197</span>                <span class="keywordflow">if</span> (name.IsEmpty())</div>
+<div class="line"><span class="lineno"> 1198</span>                {</div>
+<div class="line"><span class="lineno"> 1199</span>                    SE.BeepSmall();</div>
+<div class="line"><span class="lineno"> 1200</span>                }</div>
+<div class="line"><span class="lineno"> 1201</span>                <span class="keywordflow">else</span> <span class="keywordflow">if</span> (File.Exists(<a class="code hl_class" href="classModManager.html">ModManager</a>.<a class="code hl_function" href="classModManager.html#a8e28a4d508197fb2bca3d4d17451f05b">GetPresetPath</a>(name)))</div>
+<div class="line"><span class="lineno"> 1202</span>                {</div>
+<div class="line"><span class="lineno"> 1203</span>                    <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a43dffec293c2834cd969332a080c1133">YesNo</a>(<span class="stringliteral">&quot;mod_preset_overwrite&quot;</span>.lang(name), delegate</div>
+<div class="line"><span class="lineno"> 1204</span>                    {</div>
+<div class="line"><span class="lineno"> 1205</span>                        <a class="code hl_function" href="classLayerMod.html#accc34b7072f31cc8a664336baaa088bd">WritePreset</a>(name);</div>
+<div class="line"><span class="lineno"> 1206</span>                    });</div>
+<div class="line"><span class="lineno"> 1207</span>                }</div>
+<div class="line"><span class="lineno"> 1208</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno"> 1209</span>                {</div>
+<div class="line"><span class="lineno"> 1210</span>                    <a class="code hl_function" href="classLayerMod.html#accc34b7072f31cc8a664336baaa088bd">WritePreset</a>(name);</div>
+<div class="line"><span class="lineno"> 1211</span>                }</div>
+<div class="line"><span class="lineno"> 1212</span>            }</div>
+<div class="line"><span class="lineno"> 1213</span>        });</div>
+<div class="line"><span class="lineno"> 1214</span>    }</div>
+<div class="ttc" id="aclassLayerMod_html_accc34b7072f31cc8a664336baaa088bd"><div class="ttname"><a href="classLayerMod.html#accc34b7072f31cc8a664336baaa088bd">LayerMod.WritePreset</a></div><div class="ttdeci">void WritePreset(string name)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01216">LayerMod.cs:1216</a></div></div>
 <div class="ttc" id="aclassModManager_html_a8e28a4d508197fb2bca3d4d17451f05b"><div class="ttname"><a href="classModManager.html#a8e28a4d508197fb2bca3d4d17451f05b">ModManager.GetPresetPath</a></div><div class="ttdeci">static string GetPresetPath(string name)</div><div class="ttdef"><b>Definition:</b> <a href="ModManager_8cs_source.html#l00287">ModManager.cs:287</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="ModManager_8cs_source.html#l00287">ModManager.GetPresetPath()</a>, <a class="el" href="Dialog_8cs_source.html#l00536">Dialog.InputName()</a>, <a class="el" href="LayerMod_8cs_source.html#l01236">WritePreset()</a>, and <a class="el" href="Dialog_8cs_source.html#l00252">Dialog.YesNo()</a>.</p>
+<p class="reference">References <a class="el" href="ModManager_8cs_source.html#l00287">ModManager.GetPresetPath()</a>, <a class="el" href="Dialog_8cs_source.html#l00536">Dialog.InputName()</a>, <a class="el" href="LayerMod_8cs_source.html#l01216">WritePreset()</a>, and <a class="el" href="Dialog_8cs_source.html#l00252">Dialog.YesNo()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01182">ShowPresetMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01162">ShowPresetMenu()</a>.</p>
 
 </div>
 </div>
@@ -2633,25 +2633,25 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01247">1247</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1248</span>    {</div>
-<div class="line"><span class="lineno"> 1249</span>        List&lt;FileInfo&gt; files = <a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#ae7a1343ec65ba3d0b9f08c370429d1ca">ListPresets</a>();</div>
-<div class="line"><span class="lineno"> 1250</span>        <span class="keywordflow">if</span> (files.Count == 0)</div>
-<div class="line"><span class="lineno"> 1251</span>        {</div>
-<div class="line"><span class="lineno"> 1252</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_none&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1253</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1254</span>        }</div>
-<div class="line"><span class="lineno"> 1255</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.List(<span class="stringliteral">&quot;mod_preset_select&quot;</span>, files, (FileInfo f) =&gt; Path.GetFileNameWithoutExtension(f.Name), delegate(<span class="keywordtype">int</span> i, <span class="keywordtype">string</span> _)</div>
-<div class="line"><span class="lineno"> 1256</span>        {</div>
-<div class="line"><span class="lineno"> 1257</span>            onSelect(files[i]);</div>
-<div class="line"><span class="lineno"> 1258</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1259</span>        }, canCancel: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno"> 1260</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01227">1227</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1228</span>    {</div>
+<div class="line"><span class="lineno"> 1229</span>        List&lt;FileInfo&gt; files = <a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#ae7a1343ec65ba3d0b9f08c370429d1ca">ListPresets</a>();</div>
+<div class="line"><span class="lineno"> 1230</span>        <span class="keywordflow">if</span> (files.Count == 0)</div>
+<div class="line"><span class="lineno"> 1231</span>        {</div>
+<div class="line"><span class="lineno"> 1232</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_none&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1233</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1234</span>        }</div>
+<div class="line"><span class="lineno"> 1235</span>        <a class="code hl_class" href="classDialog.html">Dialog</a>.List(<span class="stringliteral">&quot;mod_preset_select&quot;</span>, files, (FileInfo f) =&gt; Path.GetFileNameWithoutExtension(f.Name), delegate(<span class="keywordtype">int</span> i, <span class="keywordtype">string</span> _)</div>
+<div class="line"><span class="lineno"> 1236</span>        {</div>
+<div class="line"><span class="lineno"> 1237</span>            onSelect(files[i]);</div>
+<div class="line"><span class="lineno"> 1238</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1239</span>        }, canCancel: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno"> 1240</span>    }</div>
 <div class="ttc" id="aclassModManager_html_ae7a1343ec65ba3d0b9f08c370429d1ca"><div class="ttname"><a href="classModManager.html#ae7a1343ec65ba3d0b9f08c370429d1ca">ModManager.ListPresets</a></div><div class="ttdeci">List&lt; FileInfo &gt; ListPresets()</div><div class="ttdef"><b>Definition:</b> <a href="ModManager_8cs_source.html#l00292">ModManager.cs:292</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="ModManager_8cs_source.html#l00292">ModManager.ListPresets()</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, and <a class="el" href="Dialog_8cs_source.html#l00230">Dialog.Ok()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01182">ShowPresetMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01162">ShowPresetMenu()</a>.</p>
 
 </div>
 </div>
@@ -3118,8 +3118,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassBaseCore_html_a45471b02b87fd352f4ff62aeddaa01a3"><div class="ttname"><a href="classBaseCore.html#a45471b02b87fd352f4ff62aeddaa01a3">BaseCore.IsOffline</a></div><div class="ttdeci">static bool IsOffline</div><div class="ttdef"><b>Definition:</b> <a href="BaseCore_8cs_source.html#l00009">BaseCore.cs:9</a></div></div>
 <div class="ttc" id="aclassBaseModManager_html"><div class="ttname"><a href="classBaseModManager.html">BaseModManager</a></div><div class="ttdef"><b>Definition:</b> <a href="BaseModManager_8cs_source.html#l00007">BaseModManager.cs:8</a></div></div>
 <div class="ttc" id="aclassBaseModManager_html_a7b47062ac69716f5b954279a805220dc"><div class="ttname"><a href="classBaseModManager.html#a7b47062ac69716f5b954279a805220dc">BaseModManager.rootMod</a></div><div class="ttdeci">static string rootMod</div><div class="ttdef"><b>Definition:</b> <a href="BaseModManager_8cs_source.html#l00027">BaseModManager.cs:27</a></div></div>
-<div class="ttc" id="aclassCoreDebug_html_a82b820078e1cf1bb70a502e39aa73bd3"><div class="ttname"><a href="classCoreDebug.html#a82b820078e1cf1bb70a502e39aa73bd3">CoreDebug.enable</a></div><div class="ttdeci">bool enable</div><div class="ttdef"><b>Definition:</b> <a href="CoreDebug_8cs_source.html#l00302">CoreDebug.cs:302</a></div></div>
-<div class="ttc" id="aclassCore_html_a6727eea2fb2fd79527e35ab71b79a08f"><div class="ttname"><a href="classCore.html#a6727eea2fb2fd79527e35ab71b79a08f">Core.TryWarnUpload</a></div><div class="ttdeci">static void TryWarnUpload(Action action)</div><div class="ttdef"><b>Definition:</b> <a href="Core_8cs_source.html#l00864">Core.cs:864</a></div></div>
+<div class="ttc" id="aclassCoreDebug_html_a82b820078e1cf1bb70a502e39aa73bd3"><div class="ttname"><a href="classCoreDebug.html#a82b820078e1cf1bb70a502e39aa73bd3">CoreDebug.enable</a></div><div class="ttdeci">bool enable</div><div class="ttdef"><b>Definition:</b> <a href="CoreDebug_8cs_source.html#l00304">CoreDebug.cs:304</a></div></div>
+<div class="ttc" id="aclassCore_html_a6727eea2fb2fd79527e35ab71b79a08f"><div class="ttname"><a href="classCore.html#a6727eea2fb2fd79527e35ab71b79a08f">Core.TryWarnUpload</a></div><div class="ttdeci">static void TryWarnUpload(Action action)</div><div class="ttdef"><b>Definition:</b> <a href="Core_8cs_source.html#l00852">Core.cs:852</a></div></div>
 <div class="ttc" id="aclassELayer_html_a59df319a8b64e794d95ea0ac5dd5cc3f"><div class="ttname"><a href="classELayer.html#a59df319a8b64e794d95ea0ac5dd5cc3f">ELayer.debug</a></div><div class="ttdeci">static CoreDebug debug</div><div class="ttdef"><b>Definition:</b> <a href="ELayer_8cs_source.html#l00043">ELayer.cs:43</a></div></div>
 <div class="ttc" id="aclassItemMod_html_a0b814e5aa803113179c6d977ba5da1dc"><div class="ttname"><a href="classItemMod.html#a0b814e5aa803113179c6d977ba5da1dc">ItemMod.buttonConfig</a></div><div class="ttdeci">UIButton buttonConfig</div><div class="ttdef"><b>Definition:</b> <a href="ItemMod_8cs_source.html#l00023">ItemMod.cs:23</a></div></div>
 <div class="ttc" id="aclassItemMod_html_a292f9bb9a1312758e94b2d669275b718"><div class="ttname"><a href="classItemMod.html#a292f9bb9a1312758e94b2d669275b718">ItemMod.imageMember</a></div><div class="ttdeci">Image imageMember</div><div class="ttdef"><b>Definition:</b> <a href="ItemMod_8cs_source.html#l00031">ItemMod.cs:31</a></div></div>
@@ -3141,7 +3141,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassUtil_html_aef66c945b605b7eac1087983b5a0b25d"><div class="ttname"><a href="classUtil.html#aef66c945b605b7eac1087983b5a0b25d">Util.ShowExplorer</a></div><div class="ttdeci">static void ShowExplorer(string itemPath, bool selectFirstFile=false)</div><div class="ttdef"><b>Definition:</b> <a href="Util_8cs_source.html#l00228">Util.cs:228</a></div></div>
 <div class="ttc" id="astructVersion_html_ae633012a534a727dfaa4035d90b14c2c"><div class="ttname"><a href="structVersion.html#ae633012a534a727dfaa4035d90b14c2c">Version.demo</a></div><div class="ttdeci">bool demo</div><div class="ttdef"><b>Definition:</b> <a href="Version_8cs_source.html#l00015">Version.cs:15</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="UIContextMenu_8cs_source.html#l00273">UIContextMenu.AddButton()</a>, <a class="el" href="LayerMod_8cs_source.html#l00751">AddGroupButtons()</a>, <a class="el" href="ModManager_8cs_source.html#l00424">ModManager.AddPackage()</a>, <a class="el" href="ItemMod_8cs_source.html#l00005">ItemMod.buttonActivate</a>, <a class="el" href="ItemMod_8cs_source.html#l00023">ItemMod.buttonConfig</a>, <a class="el" href="ItemMod_8cs_source.html#l00013">ItemMod.buttonDown</a>, <a class="el" href="ItemMod_8cs_source.html#l00009">ItemMod.buttonLock</a>, <a class="el" href="ItemMod_8cs_source.html#l00015">ItemMod.buttonToggle</a>, <a class="el" href="ItemMod_8cs_source.html#l00011">ItemMod.buttonUp</a>, <a class="el" href="ModPackage_8cs_source.html#l00025">ModPackage.CopyContentTo()</a>, <a class="el" href="ELayer_8cs_source.html#l00007">ELayer.core</a>, <a class="el" href="ELayer_8cs_source.html#l00043">ELayer.debug</a>, <a class="el" href="Version_8cs_source.html#l00015">Version.demo</a>, <a class="el" href="CoreDebug_8cs_source.html#l00302">CoreDebug.enable</a>, <a class="el" href="UIList_8cs_source.html#l00370">UIList.GetPair()</a>, <a class="el" href="LayerMod_8cs_source.html#l00115">HasFilter</a>, <a class="el" href="CustomDramaExpansion_8cs_source.html#l00449">if()</a>, <a class="el" href="ItemMod_8cs_source.html#l00031">ItemMod.imageMember</a>, <a class="el" href="BaseCore_8cs_source.html#l00009">BaseCore.IsOffline</a>, <a class="el" href="Lang_8cs_source.html#l00029">Lang.langCode</a>, <a class="el" href="LayerMod_8cs_source.html#l00036">list</a>, <a class="el" href="UIButton_8cs_source.html#l00102">UIButton.mainText</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="Core_8cs_source.html#l00039">Core.mods</a>, <a class="el" href="LayerMod_8cs_source.html#l00126">Move()</a>, <a class="el" href="ModPackage_8cs_source.html#l00019">ModPackage.onBuildConfig</a>, <a class="el" href="LayerModConfig_8cs_source.html#l00016">LayerModConfig.Open()</a>, <a class="el" href="LayerMod_8cs_source.html#l01362">Refresh()</a>, <a class="el" href="LayerMod_8cs_source.html#l00285">RefreshBottomButtons()</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="BaseModManager_8cs_source.html#l00027">BaseModManager.rootMod</a>, <a class="el" href="ModManager_8cs_source.html#l00106">ModManager.SaveLoadOrder()</a>, <a class="el" href="LayerMod_8cs_source.html#l00108">searchCache</a>, <a class="el" href="UIButton_8cs_source.html#l00332">UIButton.SetCheck()</a>, <a class="el" href="UIText_8cs_source.html#l00163">UIText.SetText()</a>, <a class="el" href="UIButton_8cs_source.html#l00341">UIButton.SetToggle()</a>, <a class="el" href="UIContextMenu_8cs_source.html#l00175">UIContextMenu.Show()</a>, <a class="el" href="LayerMod_8cs_source.html#l01047">ShowInfo()</a>, <a class="el" href="LayerMod_8cs_source.html#l01157">ShowPreview()</a>, <a class="el" href="LayerMod_8cs_source.html#l01033">SteamPreview()</a>, <a class="el" href="LayerMod_8cs_source.html#l00040">textRestart</a>, <a class="el" href="Core_8cs_source.html#l00864">Core.TryWarnUpload()</a>, <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>, <a class="el" href="ModPackage_8cs_source.html#l00349">ModPackage.UpdateSourceLocalizationFile()</a>, <a class="el" href="FontColor_8cs.html#a38781c7178610f85215f87793e99ed51a23e8a4b4f7cc1898ef12b4e6e48852bb">Util</a>, <a class="el" href="BaseCore_8cs_source.html#l00017">BaseCore.version</a>, and <a class="el" href="Dialog_8cs_source.html#l00252">Dialog.YesNo()</a>.</p>
+<p class="reference">References <a class="el" href="UIContextMenu_8cs_source.html#l00273">UIContextMenu.AddButton()</a>, <a class="el" href="LayerMod_8cs_source.html#l00751">AddGroupButtons()</a>, <a class="el" href="ModManager_8cs_source.html#l00424">ModManager.AddPackage()</a>, <a class="el" href="ItemMod_8cs_source.html#l00005">ItemMod.buttonActivate</a>, <a class="el" href="ItemMod_8cs_source.html#l00023">ItemMod.buttonConfig</a>, <a class="el" href="ItemMod_8cs_source.html#l00013">ItemMod.buttonDown</a>, <a class="el" href="ItemMod_8cs_source.html#l00009">ItemMod.buttonLock</a>, <a class="el" href="ItemMod_8cs_source.html#l00015">ItemMod.buttonToggle</a>, <a class="el" href="ItemMod_8cs_source.html#l00011">ItemMod.buttonUp</a>, <a class="el" href="ModPackage_8cs_source.html#l00025">ModPackage.CopyContentTo()</a>, <a class="el" href="ELayer_8cs_source.html#l00007">ELayer.core</a>, <a class="el" href="ELayer_8cs_source.html#l00043">ELayer.debug</a>, <a class="el" href="Version_8cs_source.html#l00015">Version.demo</a>, <a class="el" href="CoreDebug_8cs_source.html#l00304">CoreDebug.enable</a>, <a class="el" href="UIList_8cs_source.html#l00370">UIList.GetPair()</a>, <a class="el" href="LayerMod_8cs_source.html#l00115">HasFilter</a>, <a class="el" href="CustomDramaExpansion_8cs_source.html#l00449">if()</a>, <a class="el" href="ItemMod_8cs_source.html#l00031">ItemMod.imageMember</a>, <a class="el" href="BaseCore_8cs_source.html#l00009">BaseCore.IsOffline</a>, <a class="el" href="Lang_8cs_source.html#l00029">Lang.langCode</a>, <a class="el" href="LayerMod_8cs_source.html#l00036">list</a>, <a class="el" href="UIButton_8cs_source.html#l00102">UIButton.mainText</a>, <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="Core_8cs_source.html#l00039">Core.mods</a>, <a class="el" href="LayerMod_8cs_source.html#l00126">Move()</a>, <a class="el" href="ModPackage_8cs_source.html#l00019">ModPackage.onBuildConfig</a>, <a class="el" href="LayerModConfig_8cs_source.html#l00016">LayerModConfig.Open()</a>, <a class="el" href="LayerMod_8cs_source.html#l01342">Refresh()</a>, <a class="el" href="LayerMod_8cs_source.html#l00285">RefreshBottomButtons()</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="BaseModManager_8cs_source.html#l00027">BaseModManager.rootMod</a>, <a class="el" href="ModManager_8cs_source.html#l00106">ModManager.SaveLoadOrder()</a>, <a class="el" href="LayerMod_8cs_source.html#l00108">searchCache</a>, <a class="el" href="UIButton_8cs_source.html#l00332">UIButton.SetCheck()</a>, <a class="el" href="UIText_8cs_source.html#l00163">UIText.SetText()</a>, <a class="el" href="UIButton_8cs_source.html#l00341">UIButton.SetToggle()</a>, <a class="el" href="UIContextMenu_8cs_source.html#l00175">UIContextMenu.Show()</a>, <a class="el" href="LayerMod_8cs_source.html#l01047">ShowInfo()</a>, <a class="el" href="LayerMod_8cs_source.html#l01137">ShowPreview()</a>, <a class="el" href="LayerMod_8cs_source.html#l01033">SteamPreview()</a>, <a class="el" href="LayerMod_8cs_source.html#l00040">textRestart</a>, <a class="el" href="Core_8cs_source.html#l00852">Core.TryWarnUpload()</a>, <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>, <a class="el" href="ModPackage_8cs_source.html#l00349">ModPackage.UpdateSourceLocalizationFile()</a>, <a class="el" href="FontColor_8cs.html#a38781c7178610f85215f87793e99ed51a23e8a4b4f7cc1898ef12b4e6e48852bb">Util</a>, <a class="el" href="BaseCore_8cs_source.html#l00017">BaseCore.version</a>, and <a class="el" href="Dialog_8cs_source.html#l00252">Dialog.YesNo()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>.</p>
 
@@ -3173,113 +3173,93 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01047">1047</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno"> 1048</span>    {</div>
-<div class="line"><span class="lineno"> 1049</span>        <span class="keywordflow">if</span> (p == <span class="keyword">null</span> || p == <a class="code hl_variable" href="classLayerMod.html#a7a3bcf42da20d6cc7ac1892aa8c22ca1">panelTarget</a>)</div>
+<div class="line"><span class="lineno"> 1049</span>        <span class="keywordflow">if</span> (p != <span class="keyword">null</span> &amp;&amp; p != <a class="code hl_variable" href="classLayerMod.html#a7a3bcf42da20d6cc7ac1892aa8c22ca1">panelTarget</a>)</div>
 <div class="line"><span class="lineno"> 1050</span>        {</div>
-<div class="line"><span class="lineno"> 1051</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1052</span>        }</div>
-<div class="line"><span class="lineno"> 1053</span>        <a class="code hl_variable" href="classLayerMod.html#a7a3bcf42da20d6cc7ac1892aa8c22ca1">panelTarget</a> = p;</div>
-<div class="line"><span class="lineno"> 1054</span>        <a class="code hl_class" href="classUIText.html">UIText</a> text = <a class="code hl_variable" href="classLayerMod.html#a5cfe2c968c46c8116f423b96dfd3e213">infoTitle</a>.<a class="code hl_variable" href="classUIItem.html#aa673a4e0da8abdb6898c5e65cfefd7f4">text1</a>;</div>
-<div class="line"><span class="lineno"> 1055</span>        text.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(p.<a class="code hl_variable" href="classBaseModPackage.html#af7e9ef827bae0391356fc343de2ce63e">title</a>.IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#a160bcff3504827d3ff76e373f60a1a67">dirInfo</a>.Name));</div>
-<div class="line"><span class="lineno"> 1056</span>        TextGenerationSettings generationSettings = text.GetGenerationSettings(<span class="keyword">new</span> Vector2(text.rectTransform.rect.width, 0f));</div>
-<div class="line"><span class="lineno"> 1057</span>        generationSettings.horizontalOverflow = HorizontalWrapMode.Wrap;</div>
-<div class="line"><span class="lineno"> 1058</span>        TextGenerator cachedTextGeneratorForLayout = text.cachedTextGeneratorForLayout;</div>
-<div class="line"><span class="lineno"> 1059</span>        cachedTextGeneratorForLayout.Populate(text.text, generationSettings);</div>
-<div class="line"><span class="lineno"> 1060</span>        <span class="keywordflow">if</span> (cachedTextGeneratorForLayout.lineCount &lt; 2)</div>
-<div class="line"><span class="lineno"> 1061</span>        {</div>
-<div class="line"><span class="lineno"> 1062</span>            text.text += <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line"><span class="lineno"> 1063</span>        }</div>
-<div class="line"><span class="lineno"> 1064</span>        <span class="keywordflow">if</span> (cachedTextGeneratorForLayout.lineCount &gt; 2)</div>
-<div class="line"><span class="lineno"> 1065</span>        {</div>
-<div class="line"><span class="lineno"> 1066</span>            <span class="keywordtype">string</span> text2 = text.text;</div>
-<div class="line"><span class="lineno"> 1067</span>            <span class="keywordtype">int</span> num = cachedTextGeneratorForLayout.lines[2].startCharIdx;</div>
-<div class="line"><span class="lineno"> 1068</span>            <span class="keywordflow">do</span></div>
+<div class="line"><span class="lineno"> 1051</span>            <a class="code hl_variable" href="classLayerMod.html#a7a3bcf42da20d6cc7ac1892aa8c22ca1">panelTarget</a> = p;</div>
+<div class="line"><span class="lineno"> 1052</span>            <a class="code hl_class" href="classUIText.html">UIText</a> text = <a class="code hl_variable" href="classLayerMod.html#a5cfe2c968c46c8116f423b96dfd3e213">infoTitle</a>.<a class="code hl_variable" href="classUIItem.html#aa673a4e0da8abdb6898c5e65cfefd7f4">text1</a>;</div>
+<div class="line"><span class="lineno"> 1053</span>            text.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(p.<a class="code hl_variable" href="classBaseModPackage.html#af7e9ef827bae0391356fc343de2ce63e">title</a>.IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#a160bcff3504827d3ff76e373f60a1a67">dirInfo</a>.Name));</div>
+<div class="line"><span class="lineno"> 1054</span>            text.text = text.FitLines(text.text, 2);</div>
+<div class="line"><span class="lineno"> 1055</span>            PreviewEntry thumb = <a class="code hl_function" href="classLayerMod.html#a772431db29fda858bbc653b4094c576c">GetThumb</a>(p);</div>
+<div class="line"><span class="lineno"> 1056</span>            <a class="code hl_variable" href="classLayerMod.html#a24774c4a00102e998755d04a3ab02d13">infoPreview</a>.SetActive(enable: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno"> 1057</span>            infoPreview.image1.sprite = thumb.sprite ?? <a class="code hl_variable" href="classLayerMod.html#a7af9ba665b5849895acccf6c939083ec">spriteNoPreview</a>;</div>
+<div class="line"><span class="lineno"> 1058</span>            Image image = <a class="code hl_variable" href="classLayerMod.html#a24774c4a00102e998755d04a3ab02d13">infoPreview</a>.<a class="code hl_variable" href="classUIItem.html#a47c9ddc84b89cf6817ffd0a7ccfedd2d">image1</a>;</div>
+<div class="line"><span class="lineno"> 1059</span>            Vector2 size = image.sprite.rect.size;</div>
+<div class="line"><span class="lineno"> 1060</span>            infoPreview.image2.rectTransform.sizeDelta = size * Mathf.Min(image.rectTransform.rect.width / size.x, image.rectTransform.rect.height / size.y) + Vector2.one * 18f;</div>
+<div class="line"><span class="lineno"> 1061</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#af0f78342e604faa688b8d18efeca8065">infoAuthor</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#a6046d831dcff2a6cb160dbf2ad9593ee">author</a>.IsEmpty(<span class="stringliteral">&quot;-&quot;</span>), <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1062</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#a7faf948d63e333bf1a35674a825478d3">infoVersion</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#ae6bbf302c7fafb591e45ba314f88eb1c">version</a>.IsEmpty(<span class="stringliteral">&quot;-&quot;</span>), <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1063</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#ab9cdbfc0881cd94ed03a6fb6dc91a870">infoId</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#a1d33fc6f588633432b4f2fadce10d412">id</a>, <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1064</span>            <span class="keywordtype">string</span> text2 = ModLoadOrderPreset.WorkshopId(p);</div>
+<div class="line"><span class="lineno"> 1065</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#a5777f026a6840e994874e23abbd5e0e5">infoWorkshop</a>, text2.IsEmpty() ? p.<a class="code hl_variable" href="classBaseModPackage.html#a160bcff3504827d3ff76e373f60a1a67">dirInfo</a>.Name : text2, text2.IsEmpty() ? <span class="stringliteral">&quot;mod_filter_local&quot;</span> : <span class="stringliteral">&quot;mod_filter_workshop&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1066</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#a2522317e0df9982e03089ec875e764df">infoStatus</a>, (!p.<a class="code hl_variable" href="classBaseModPackage.html#a8812059106dbf5acf2ddfa74297e633e">builtin</a> &amp;&amp; !p.<a class="code hl_variable" href="classBaseModPackage.html#a7d386b0b9f610da8f8c004f1fae76e3a">willActivate</a>) ? <span class="stringliteral">&quot;mod_filter_disabled&quot;</span>.lang() : <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1067</span>            List&lt;string&gt; <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a> = <span class="keyword">new</span> List&lt;string&gt;();</div>
+<div class="line"><span class="lineno"> 1068</span>            <span class="keywordflow">if</span> (p.<a class="code hl_variable" href="classBaseModPackage.html#ad304c37228e1c5f338e447104c3a7a2c">blockedBy</a> != <span class="keyword">null</span>)</div>
 <div class="line"><span class="lineno"> 1069</span>            {</div>
-<div class="line"><span class="lineno"> 1070</span>                <span class="keywordtype">int</span> length = --num - 0;</div>
-<div class="line"><span class="lineno"> 1071</span>                <span class="keywordtype">string</span> str = (text.text = text2.Substring(0, length).TrimEnd() + <span class="stringliteral">&quot;..&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1072</span>                cachedTextGeneratorForLayout.Populate(str, generationSettings);</div>
-<div class="line"><span class="lineno"> 1073</span>            }</div>
-<div class="line"><span class="lineno"> 1074</span>            <span class="keywordflow">while</span> (num &gt; 1 &amp;&amp; cachedTextGeneratorForLayout.lineCount &gt; 2);</div>
-<div class="line"><span class="lineno"> 1075</span>        }</div>
-<div class="line"><span class="lineno"> 1076</span>        PreviewEntry thumb = <a class="code hl_function" href="classLayerMod.html#a772431db29fda858bbc653b4094c576c">GetThumb</a>(p);</div>
-<div class="line"><span class="lineno"> 1077</span>        <a class="code hl_variable" href="classLayerMod.html#a24774c4a00102e998755d04a3ab02d13">infoPreview</a>.SetActive(enable: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno"> 1078</span>        infoPreview.image1.sprite = thumb.sprite ?? <a class="code hl_variable" href="classLayerMod.html#a7af9ba665b5849895acccf6c939083ec">spriteNoPreview</a>;</div>
-<div class="line"><span class="lineno"> 1079</span>        Image image = <a class="code hl_variable" href="classLayerMod.html#a24774c4a00102e998755d04a3ab02d13">infoPreview</a>.<a class="code hl_variable" href="classUIItem.html#a47c9ddc84b89cf6817ffd0a7ccfedd2d">image1</a>;</div>
-<div class="line"><span class="lineno"> 1080</span>        Vector2 size = image.sprite.rect.size;</div>
-<div class="line"><span class="lineno"> 1081</span>        infoPreview.image2.rectTransform.sizeDelta = size * Mathf.Min(image.rectTransform.rect.width / size.x, image.rectTransform.rect.height / size.y) + Vector2.one * 18f;</div>
-<div class="line"><span class="lineno"> 1082</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#af0f78342e604faa688b8d18efeca8065">infoAuthor</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#a6046d831dcff2a6cb160dbf2ad9593ee">author</a>.IsEmpty(<span class="stringliteral">&quot;-&quot;</span>), <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1083</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#a7faf948d63e333bf1a35674a825478d3">infoVersion</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#ae6bbf302c7fafb591e45ba314f88eb1c">version</a>.IsEmpty(<span class="stringliteral">&quot;-&quot;</span>), <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1084</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#ab9cdbfc0881cd94ed03a6fb6dc91a870">infoId</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#a1d33fc6f588633432b4f2fadce10d412">id</a>, <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1085</span>        <span class="keywordtype">string</span> text4 = ModLoadOrderPreset.WorkshopId(p);</div>
-<div class="line"><span class="lineno"> 1086</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#a5777f026a6840e994874e23abbd5e0e5">infoWorkshop</a>, text4.IsEmpty() ? p.<a class="code hl_variable" href="classBaseModPackage.html#a160bcff3504827d3ff76e373f60a1a67">dirInfo</a>.Name : text4, text4.IsEmpty() ? <span class="stringliteral">&quot;mod_filter_local&quot;</span> : <span class="stringliteral">&quot;mod_filter_workshop&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1087</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#a2522317e0df9982e03089ec875e764df">infoStatus</a>, (!p.<a class="code hl_variable" href="classBaseModPackage.html#a8812059106dbf5acf2ddfa74297e633e">builtin</a> &amp;&amp; !p.<a class="code hl_variable" href="classBaseModPackage.html#a7d386b0b9f610da8f8c004f1fae76e3a">willActivate</a>) ? <span class="stringliteral">&quot;mod_filter_disabled&quot;</span>.lang() : <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1088</span>        List&lt;string&gt; <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a> = <span class="keyword">new</span> List&lt;string&gt;();</div>
-<div class="line"><span class="lineno"> 1089</span>        <span class="keywordflow">if</span> (p.<a class="code hl_variable" href="classBaseModPackage.html#ad304c37228e1c5f338e447104c3a7a2c">blockedBy</a> != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno"> 1090</span>        {</div>
-<div class="line"><span class="lineno"> 1091</span>            <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_blocked&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#ad304c37228e1c5f338e447104c3a7a2c">blockedBy</a>.<a class="code hl_variable" href="classBaseModPackage.html#af7e9ef827bae0391356fc343de2ce63e">title</a>.IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#ad304c37228e1c5f338e447104c3a7a2c">blockedBy</a>.<a class="code hl_variable" href="classBaseModPackage.html#a1d33fc6f588633432b4f2fadce10d412">id</a>)));</div>
-<div class="line"><span class="lineno"> 1092</span>        }</div>
-<div class="line"><span class="lineno"> 1093</span>        <span class="keywordflow">if</span> (!p.<a class="code hl_variable" href="classBaseModPackage.html#a257800f770ca89cf66f2aa0240e67a00">langDepError</a>.IsEmpty())</div>
-<div class="line"><span class="lineno"> 1094</span>        {</div>
-<div class="line"><span class="lineno"> 1095</span>            <span class="keywordtype">string</span>[] array = p.<a class="code hl_variable" href="classBaseModPackage.html#a257800f770ca89cf66f2aa0240e67a00">langDepError</a>.Split(<span class="charliteral">&#39;\t&#39;</span>);</div>
-<div class="line"><span class="lineno"> 1096</span>            <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(array[0].lang(<span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;mod_info_or&quot;</span>.lang(), array, 1, array.Length - 1)));</div>
-<div class="line"><span class="lineno"> 1097</span>        }</div>
-<div class="line"><span class="lineno"> 1098</span>        <span class="keywordflow">if</span> (p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a> != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno"> 1099</span>        {</div>
-<div class="line"><span class="lineno"> 1100</span>            <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_duplicate&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a>.<a class="code hl_variable" href="classBaseModPackage.html#af7e9ef827bae0391356fc343de2ce63e">title</a>.IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a>.<a class="code hl_variable" href="classBaseModPackage.html#a160bcff3504827d3ff76e373f60a1a67">dirInfo</a>?.Name).IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a>.<a class="code hl_variable" href="classBaseModPackage.html#a1d33fc6f588633432b4f2fadce10d412">id</a>)));</div>
+<div class="line"><span class="lineno"> 1070</span>                <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_blocked&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#ad304c37228e1c5f338e447104c3a7a2c">blockedBy</a>.<a class="code hl_variable" href="classBaseModPackage.html#af7e9ef827bae0391356fc343de2ce63e">title</a>.IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#ad304c37228e1c5f338e447104c3a7a2c">blockedBy</a>.<a class="code hl_variable" href="classBaseModPackage.html#a1d33fc6f588633432b4f2fadce10d412">id</a>)));</div>
+<div class="line"><span class="lineno"> 1071</span>            }</div>
+<div class="line"><span class="lineno"> 1072</span>            <span class="keywordflow">if</span> (!p.<a class="code hl_variable" href="classBaseModPackage.html#a257800f770ca89cf66f2aa0240e67a00">langDepError</a>.IsEmpty())</div>
+<div class="line"><span class="lineno"> 1073</span>            {</div>
+<div class="line"><span class="lineno"> 1074</span>                <span class="keywordtype">string</span>[] array = p.<a class="code hl_variable" href="classBaseModPackage.html#a257800f770ca89cf66f2aa0240e67a00">langDepError</a>.Split(<span class="charliteral">&#39;\t&#39;</span>);</div>
+<div class="line"><span class="lineno"> 1075</span>                <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(array[0].lang(<span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;mod_info_or&quot;</span>.lang(), array, 1, array.Length - 1)));</div>
+<div class="line"><span class="lineno"> 1076</span>            }</div>
+<div class="line"><span class="lineno"> 1077</span>            <span class="keywordflow">if</span> (p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a> != <span class="keyword">null</span>)</div>
+<div class="line"><span class="lineno"> 1078</span>            {</div>
+<div class="line"><span class="lineno"> 1079</span>                <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_duplicate&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a>.<a class="code hl_variable" href="classBaseModPackage.html#af7e9ef827bae0391356fc343de2ce63e">title</a>.IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a>.<a class="code hl_variable" href="classBaseModPackage.html#a160bcff3504827d3ff76e373f60a1a67">dirInfo</a>?.Name).IsEmpty(p.<a class="code hl_variable" href="classBaseModPackage.html#a2881e66490b7bb8d02e225fee357fa93">duplicateOf</a>.<a class="code hl_variable" href="classBaseModPackage.html#a1d33fc6f588633432b4f2fadce10d412">id</a>)));</div>
+<div class="line"><span class="lineno"> 1080</span>            }</div>
+<div class="line"><span class="lineno"> 1081</span>            <span class="keywordflow">if</span> (!p.<a class="code hl_function" href="classBaseModPackage.html#a040e855d04e225e02abb1da7ca244be4">IsValidVersion</a>())</div>
+<div class="line"><span class="lineno"> 1082</span>            {</div>
+<div class="line"><span class="lineno"> 1083</span>                <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_old_version&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#ae6bbf302c7fafb591e45ba314f88eb1c">version</a>, <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classBaseCore.html#a88f9f2d214a410f065fc8a49b1bee5c5">versionMod</a>.<a class="code hl_function" href="structVersion.html#a69625683678d8dd21be6146d936d2bb4">GetText</a>()));</div>
+<div class="line"><span class="lineno"> 1084</span>            }</div>
+<div class="line"><span class="lineno"> 1085</span>            <span class="keywordflow">if</span> (!p.<a class="code hl_variable" href="classBaseModPackage.html#a0ba09f2784ead37ed3d5852e9c819d0c">parseError</a>.IsEmpty())</div>
+<div class="line"><span class="lineno"> 1086</span>            {</div>
+<div class="line"><span class="lineno"> 1087</span>                <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_parse_error&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#a0ba09f2784ead37ed3d5852e9c819d0c">parseError</a>));</div>
+<div class="line"><span class="lineno"> 1088</span>            }</div>
+<div class="line"><span class="lineno"> 1089</span>            SetInfo(<a class="code hl_variable" href="classLayerMod.html#a1ade21fb05f0d4199f3df35d55533928">infoProblems</a>, <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;\n&quot;</span>, <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>));</div>
+<div class="line"><span class="lineno"> 1090</span>            <a class="code hl_class" href="classUIItem.html">UIItem</a> <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a> = <a class="code hl_variable" href="classLayerMod.html#a79a31283cd82d3cd18f2dfae522ac28b">infoTags</a>;</div>
+<div class="line"><span class="lineno"> 1091</span>            <span class="keywordtype">string</span>[] tags = p.<a class="code hl_variable" href="classBaseModPackage.html#a563934f48e99a229420164d09e366f9a">tags</a>;</div>
+<div class="line"><span class="lineno"> 1092</span>            SetTopic(<a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>, (tags != <span class="keyword">null</span> &amp;&amp; tags.Length &gt; 0) ? <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;, &quot;</span>, p.<a class="code hl_variable" href="classBaseModPackage.html#a563934f48e99a229420164d09e366f9a">tags</a>) : <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1093</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#af0a5d55f2a2594f033d9ca386bc6cc6f">infoRequires</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#acc5486b8ef4f9ae6c9447c21946a1cb5">dependency</a>, alternatives: <span class="keyword">true</span>), <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1094</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#a43c156b804c765370be4f7f1f730d126">infoIncompatible</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#ad944294c65d78d77381ab671e7988a69">incompatible</a>, alternatives: <span class="keyword">false</span>), <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1095</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#a7a8b528f88611f3062a60a16525a7197">infoLoadAfter</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#a24f44c4a5dbf14e9e468aa51bd16815e">loadAfter</a>, alternatives: <span class="keyword">false</span>), <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1096</span>            SetTopic(<a class="code hl_variable" href="classLayerMod.html#ac125eba4a2fa4d4c6e46d29c43b89b8c">infoLoadBefore</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#a6987c0125d179df097ddad68d9bd7f97">loadBefore</a>, alternatives: <span class="keyword">false</span>), <span class="keyword">null</span>);</div>
+<div class="line"><span class="lineno"> 1097</span>            <a class="code hl_variable" href="classLayerMod.html#ad6128f1be7a498c13608225139e017f2">infoSpace</a>.SetActive(!p.<a class="code hl_variable" href="classBaseModPackage.html#af237d8eedaa4198ca8715b9c135374c8">description</a>.IsEmpty());</div>
+<div class="line"><span class="lineno"> 1098</span>            SetInfo(<a class="code hl_variable" href="classLayerMod.html#a5801090efe5c601cbb86831b311d7668">infoDescription</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#af237d8eedaa4198ca8715b9c135374c8">description</a>);</div>
+<div class="line"><span class="lineno"> 1099</span>            <a class="code hl_variable" href="classLayerMod.html#aeb9e6661443e25392e9a2c75023ef16f">panelNote</a>.<a class="code hl_function" href="classUINote.html#ae74cd5d02ecb155823a55d182817f3f3">Build</a>();</div>
+<div class="line"><span class="lineno"> 1100</span>            panelScroll.content.anchoredPosition = Vector2.zero;</div>
 <div class="line"><span class="lineno"> 1101</span>        }</div>
-<div class="line"><span class="lineno"> 1102</span>        <span class="keywordflow">if</span> (!p.<a class="code hl_function" href="classBaseModPackage.html#a040e855d04e225e02abb1da7ca244be4">IsValidVersion</a>())</div>
+<div class="line"><span class="lineno"> 1102</span>        <span class="keyword">static</span> <span class="keywordtype">string</span> IdList(<span class="keywordtype">string</span>[][] rows, <span class="keywordtype">bool</span> alternatives)</div>
 <div class="line"><span class="lineno"> 1103</span>        {</div>
-<div class="line"><span class="lineno"> 1104</span>            <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_old_version&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#ae6bbf302c7fafb591e45ba314f88eb1c">version</a>, <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a3f682f07dda761d3b9973dd7c3a31f6e">core</a>.<a class="code hl_variable" href="classBaseCore.html#a88f9f2d214a410f065fc8a49b1bee5c5">versionMod</a>.<a class="code hl_function" href="structVersion.html#a69625683678d8dd21be6146d936d2bb4">GetText</a>()));</div>
-<div class="line"><span class="lineno"> 1105</span>        }</div>
-<div class="line"><span class="lineno"> 1106</span>        <span class="keywordflow">if</span> (!p.<a class="code hl_variable" href="classBaseModPackage.html#a0ba09f2784ead37ed3d5852e9c819d0c">parseError</a>.IsEmpty())</div>
-<div class="line"><span class="lineno"> 1107</span>        {</div>
-<div class="line"><span class="lineno"> 1108</span>            <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>.<a class="code hl_function" href="classUIList.html#ac59eb9491315a616940c5ba77f95f538">Add</a>(<span class="stringliteral">&quot;mod_info_parse_error&quot;</span>.lang(p.<a class="code hl_variable" href="classBaseModPackage.html#a0ba09f2784ead37ed3d5852e9c819d0c">parseError</a>));</div>
-<div class="line"><span class="lineno"> 1109</span>        }</div>
-<div class="line"><span class="lineno"> 1110</span>        SetInfo(<a class="code hl_variable" href="classLayerMod.html#a1ade21fb05f0d4199f3df35d55533928">infoProblems</a>, <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;\n&quot;</span>, <a class="code hl_variable" href="classLayerMod.html#a4b6303c09b2ee562f224c53ef87b9e91">list</a>));</div>
-<div class="line"><span class="lineno"> 1111</span>        <a class="code hl_class" href="classUIItem.html">UIItem</a> <a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a> = <a class="code hl_variable" href="classLayerMod.html#a79a31283cd82d3cd18f2dfae522ac28b">infoTags</a>;</div>
-<div class="line"><span class="lineno"> 1112</span>        <span class="keywordtype">string</span>[] tags = p.<a class="code hl_variable" href="classBaseModPackage.html#a563934f48e99a229420164d09e366f9a">tags</a>;</div>
-<div class="line"><span class="lineno"> 1113</span>        SetTopic(<a class="code hl_enumvalue" href="ContainerFlag_8cs.html#a904f9c4e16903183de9d3829a3d3a85ba447b7147e84be512208dcc0995d67ebc">item</a>, (tags != <span class="keyword">null</span> &amp;&amp; tags.Length &gt; 0) ? <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;, &quot;</span>, p.<a class="code hl_variable" href="classBaseModPackage.html#a563934f48e99a229420164d09e366f9a">tags</a>) : <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1114</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#af0a5d55f2a2594f033d9ca386bc6cc6f">infoRequires</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#acc5486b8ef4f9ae6c9447c21946a1cb5">dependency</a>, alternatives: <span class="keyword">true</span>), <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1115</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#a43c156b804c765370be4f7f1f730d126">infoIncompatible</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#ad944294c65d78d77381ab671e7988a69">incompatible</a>, alternatives: <span class="keyword">false</span>), <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1116</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#a7a8b528f88611f3062a60a16525a7197">infoLoadAfter</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#a24f44c4a5dbf14e9e468aa51bd16815e">loadAfter</a>, alternatives: <span class="keyword">false</span>), <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1117</span>        SetTopic(<a class="code hl_variable" href="classLayerMod.html#ac125eba4a2fa4d4c6e46d29c43b89b8c">infoLoadBefore</a>, IdList(p.<a class="code hl_variable" href="classBaseModPackage.html#a6987c0125d179df097ddad68d9bd7f97">loadBefore</a>, alternatives: <span class="keyword">false</span>), <span class="keyword">null</span>);</div>
-<div class="line"><span class="lineno"> 1118</span>        <a class="code hl_variable" href="classLayerMod.html#ad6128f1be7a498c13608225139e017f2">infoSpace</a>.SetActive(!p.<a class="code hl_variable" href="classBaseModPackage.html#af237d8eedaa4198ca8715b9c135374c8">description</a>.IsEmpty());</div>
-<div class="line"><span class="lineno"> 1119</span>        SetInfo(<a class="code hl_variable" href="classLayerMod.html#a5801090efe5c601cbb86831b311d7668">infoDescription</a>, p.<a class="code hl_variable" href="classBaseModPackage.html#af237d8eedaa4198ca8715b9c135374c8">description</a>);</div>
-<div class="line"><span class="lineno"> 1120</span>        <a class="code hl_variable" href="classLayerMod.html#aeb9e6661443e25392e9a2c75023ef16f">panelNote</a>.<a class="code hl_function" href="classUINote.html#ae74cd5d02ecb155823a55d182817f3f3">Build</a>();</div>
-<div class="line"><span class="lineno"> 1121</span>        panelScroll.content.anchoredPosition = Vector2.zero;</div>
-<div class="line"><span class="lineno"> 1122</span>        <span class="keyword">static</span> <span class="keywordtype">string</span> IdList(<span class="keywordtype">string</span>[][] rows, <span class="keywordtype">bool</span> alternatives)</div>
-<div class="line"><span class="lineno"> 1123</span>        {</div>
-<div class="line"><span class="lineno"> 1124</span>            <span class="keywordflow">if</span> (rows == <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno"> 1125</span>            {</div>
-<div class="line"><span class="lineno"> 1126</span>                <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
-<div class="line"><span class="lineno"> 1127</span>            }</div>
-<div class="line"><span class="lineno"> 1128</span>            <span class="keywordtype">string</span> sep = (alternatives ? <span class="stringliteral">&quot;mod_info_or&quot;</span>.lang() : <span class="stringliteral">&quot;\n&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1129</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;\n&quot;</span>, from row in rows</div>
-<div class="line"><span class="lineno"> 1130</span>                where row != <span class="keyword">null</span> &amp;&amp; row.Length &gt; 0</div>
-<div class="line"><span class="lineno"> 1131</span>                select <span class="keywordtype">string</span>.Join(sep, row.Where((<span class="keywordtype">string</span> <span class="keywordtype">id</span>) =&gt; !<span class="keywordtype">id</span>.IsEmpty())) into line</div>
-<div class="line"><span class="lineno"> 1132</span>                where !line.IsEmpty()</div>
-<div class="line"><span class="lineno"> 1133</span>                select line);</div>
+<div class="line"><span class="lineno"> 1104</span>            <span class="keywordflow">if</span> (rows == <span class="keyword">null</span>)</div>
+<div class="line"><span class="lineno"> 1105</span>            {</div>
+<div class="line"><span class="lineno"> 1106</span>                <span class="keywordflow">return</span> <span class="keyword">null</span>;</div>
+<div class="line"><span class="lineno"> 1107</span>            }</div>
+<div class="line"><span class="lineno"> 1108</span>            <span class="keywordtype">string</span> sep = (alternatives ? <span class="stringliteral">&quot;mod_info_or&quot;</span>.lang() : <span class="stringliteral">&quot;\n&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1109</span>            <span class="keywordflow">return</span> <span class="keywordtype">string</span>.Join(<span class="stringliteral">&quot;\n&quot;</span>, from row in rows</div>
+<div class="line"><span class="lineno"> 1110</span>                where row != <span class="keyword">null</span> &amp;&amp; row.Length &gt; 0</div>
+<div class="line"><span class="lineno"> 1111</span>                select <span class="keywordtype">string</span>.Join(sep, row.Where((<span class="keywordtype">string</span> <span class="keywordtype">id</span>) =&gt; !<span class="keywordtype">id</span>.IsEmpty())) into line</div>
+<div class="line"><span class="lineno"> 1112</span>                where !line.IsEmpty()</div>
+<div class="line"><span class="lineno"> 1113</span>                select line);</div>
+<div class="line"><span class="lineno"> 1114</span>        }</div>
+<div class="line"><span class="lineno"> 1115</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> SetInfo(<a class="code hl_class" href="classUIItem.html">UIItem</a> uIItem, <span class="keywordtype">string</span> value)</div>
+<div class="line"><span class="lineno"> 1116</span>        {</div>
+<div class="line"><span class="lineno"> 1117</span>            uIItem.SetActive(!value.IsEmpty());</div>
+<div class="line"><span class="lineno"> 1118</span>            <span class="keywordflow">if</span> (!value.IsEmpty())</div>
+<div class="line"><span class="lineno"> 1119</span>            {</div>
+<div class="line"><span class="lineno"> 1120</span>                uIItem.<a class="code hl_variable" href="classUIItem.html#aa673a4e0da8abdb6898c5e65cfefd7f4">text1</a>.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(value);</div>
+<div class="line"><span class="lineno"> 1121</span>            }</div>
+<div class="line"><span class="lineno"> 1122</span>        }</div>
+<div class="line"><span class="lineno"> 1123</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> SetTopic(<a class="code hl_class" href="classUIItem.html">UIItem</a> uIItem, <span class="keywordtype">string</span> value, <span class="keywordtype">string</span> lang)</div>
+<div class="line"><span class="lineno"> 1124</span>        {</div>
+<div class="line"><span class="lineno"> 1125</span>            uIItem.SetActive(!value.IsEmpty());</div>
+<div class="line"><span class="lineno"> 1126</span>            <span class="keywordflow">if</span> (!value.IsEmpty())</div>
+<div class="line"><span class="lineno"> 1127</span>            {</div>
+<div class="line"><span class="lineno"> 1128</span>                <span class="keywordflow">if</span> (lang != <span class="keyword">null</span>)</div>
+<div class="line"><span class="lineno"> 1129</span>                {</div>
+<div class="line"><span class="lineno"> 1130</span>                    uIItem.<a class="code hl_variable" href="classUIItem.html#aa673a4e0da8abdb6898c5e65cfefd7f4">text1</a>.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(lang.lang());</div>
+<div class="line"><span class="lineno"> 1131</span>                }</div>
+<div class="line"><span class="lineno"> 1132</span>                uIItem.<a class="code hl_variable" href="classUIItem.html#a6c19d0b1767a031be90c0b57ce3a2a81">text2</a>.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(value);</div>
+<div class="line"><span class="lineno"> 1133</span>            }</div>
 <div class="line"><span class="lineno"> 1134</span>        }</div>
-<div class="line"><span class="lineno"> 1135</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> SetInfo(<a class="code hl_class" href="classUIItem.html">UIItem</a> uIItem, <span class="keywordtype">string</span> value)</div>
-<div class="line"><span class="lineno"> 1136</span>        {</div>
-<div class="line"><span class="lineno"> 1137</span>            uIItem.SetActive(!value.IsEmpty());</div>
-<div class="line"><span class="lineno"> 1138</span>            <span class="keywordflow">if</span> (!value.IsEmpty())</div>
-<div class="line"><span class="lineno"> 1139</span>            {</div>
-<div class="line"><span class="lineno"> 1140</span>                uIItem.<a class="code hl_variable" href="classUIItem.html#aa673a4e0da8abdb6898c5e65cfefd7f4">text1</a>.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(value);</div>
-<div class="line"><span class="lineno"> 1141</span>            }</div>
-<div class="line"><span class="lineno"> 1142</span>        }</div>
-<div class="line"><span class="lineno"> 1143</span>        <span class="keyword">static</span> <span class="keywordtype">void</span> SetTopic(<a class="code hl_class" href="classUIItem.html">UIItem</a> uIItem, <span class="keywordtype">string</span> value, <span class="keywordtype">string</span> lang)</div>
-<div class="line"><span class="lineno"> 1144</span>        {</div>
-<div class="line"><span class="lineno"> 1145</span>            uIItem.SetActive(!value.IsEmpty());</div>
-<div class="line"><span class="lineno"> 1146</span>            <span class="keywordflow">if</span> (!value.IsEmpty())</div>
-<div class="line"><span class="lineno"> 1147</span>            {</div>
-<div class="line"><span class="lineno"> 1148</span>                <span class="keywordflow">if</span> (lang != <span class="keyword">null</span>)</div>
-<div class="line"><span class="lineno"> 1149</span>                {</div>
-<div class="line"><span class="lineno"> 1150</span>                    uIItem.<a class="code hl_variable" href="classUIItem.html#aa673a4e0da8abdb6898c5e65cfefd7f4">text1</a>.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(lang.lang());</div>
-<div class="line"><span class="lineno"> 1151</span>                }</div>
-<div class="line"><span class="lineno"> 1152</span>                uIItem.<a class="code hl_variable" href="classUIItem.html#a6c19d0b1767a031be90c0b57ce3a2a81">text2</a>.<a class="code hl_function" href="classUIText.html#a46e587cdfc8870d9e88cca27a620505b">SetText</a>(value);</div>
-<div class="line"><span class="lineno"> 1153</span>            }</div>
-<div class="line"><span class="lineno"> 1154</span>        }</div>
-<div class="line"><span class="lineno"> 1155</span>    }</div>
+<div class="line"><span class="lineno"> 1135</span>    }</div>
 <div class="ttc" id="aclassBaseCore_html_a88f9f2d214a410f065fc8a49b1bee5c5"><div class="ttname"><a href="classBaseCore.html#a88f9f2d214a410f065fc8a49b1bee5c5">BaseCore.versionMod</a></div><div class="ttdeci">Version versionMod</div><div class="ttdef"><b>Definition:</b> <a href="BaseCore_8cs_source.html#l00021">BaseCore.cs:21</a></div></div>
 <div class="ttc" id="aclassBaseModPackage_html_a040e855d04e225e02abb1da7ca244be4"><div class="ttname"><a href="classBaseModPackage.html#a040e855d04e225e02abb1da7ca244be4">BaseModPackage.IsValidVersion</a></div><div class="ttdeci">bool IsValidVersion()</div><div class="ttdef"><b>Definition:</b> <a href="BaseModPackage_8cs_source.html#l00135">BaseModPackage.cs:135</a></div></div>
 <div class="ttc" id="aclassBaseModPackage_html_a0ba09f2784ead37ed3d5852e9c819d0c"><div class="ttname"><a href="classBaseModPackage.html#a0ba09f2784ead37ed3d5852e9c819d0c">BaseModPackage.parseError</a></div><div class="ttdeci">string parseError</div><div class="ttdef"><b>Definition:</b> <a href="BaseModPackage_8cs_source.html#l00071">BaseModPackage.cs:71</a></div></div>
@@ -3349,43 +3329,43 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01182">1182</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1183</span>    {</div>
-<div class="line"><span class="lineno"> 1184</span>        SE.Click();</div>
-<div class="line"><span class="lineno"> 1185</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="classModManager.html">ModManager</a>.<a class="code hl_variable" href="classModManager.html#ab2008faf39c4e179f5b5d538b2ec7996">disableMod</a>)</div>
-<div class="line"><span class="lineno"> 1186</span>        {</div>
-<div class="line"><span class="lineno"> 1187</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_disabled&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1188</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1189</span>        }</div>
-<div class="line"><span class="lineno"> 1190</span>        <a class="code hl_class" href="classUIContextMenu.html">UIContextMenu</a> uIContextMenu = <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.CreateContextMenu();</div>
-<div class="line"><span class="lineno"> 1191</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_save&quot;</span>, <a class="code hl_function" href="classLayerMod.html#ac96d8df33eae6f64e9f41cdf9f4f3c74">SavePreset</a>);</div>
-<div class="line"><span class="lineno"> 1192</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_load&quot;</span>, delegate</div>
-<div class="line"><span class="lineno"> 1193</span>        {</div>
-<div class="line"><span class="lineno"> 1194</span>            <a class="code hl_function" href="classLayerMod.html#a27a77074f8bfd8bd3489eddf4e530458">SelectPreset</a>(<a class="code hl_function" href="classLayerMod.html#a9847c75d3dfabab4031607c68b8fefcf">ApplyPresetFile</a>);</div>
-<div class="line"><span class="lineno"> 1195</span>        });</div>
-<div class="line"><span class="lineno"> 1196</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_delete&quot;</span>, delegate</div>
-<div class="line"><span class="lineno"> 1197</span>        {</div>
-<div class="line"><span class="lineno"> 1198</span>            <a class="code hl_function" href="classLayerMod.html#a27a77074f8bfd8bd3489eddf4e530458">SelectPreset</a>(<a class="code hl_function" href="classLayerMod.html#ae127d7e1ddfbd84b88098e8e0baadf09">DeletePreset</a>);</div>
-<div class="line"><span class="lineno"> 1199</span>        });</div>
-<div class="line"><span class="lineno"> 1200</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_copy&quot;</span>, <a class="code hl_function" href="classLayerMod.html#a63407da763098c03e1270e5032d3dabc">CopyPreset</a>);</div>
-<div class="line"><span class="lineno"> 1201</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_paste&quot;</span>, <a class="code hl_function" href="classLayerMod.html#a3a96bc81a7a268d8222a57cbf9005ccd">PastePreset</a>);</div>
-<div class="line"><span class="lineno"> 1202</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_folder&quot;</span>, delegate</div>
-<div class="line"><span class="lineno"> 1203</span>        {</div>
-<div class="line"><span class="lineno"> 1204</span>            Directory.CreateDirectory(<a class="code hl_class" href="classCorePath.html">CorePath</a>.<a class="code hl_property" href="classCorePath.html#a1f745b21d3da1566127122a218be10f8">PathLoadOrderPreset</a>);</div>
-<div class="line"><span class="lineno"> 1205</span>            <a class="code hl_class" href="classUtil.html">Util</a>.<a class="code hl_function" href="classUtil.html#aef66c945b605b7eac1087983b5a0b25d">ShowExplorer</a>(<a class="code hl_class" href="classCorePath.html">CorePath</a>.<a class="code hl_property" href="classCorePath.html#a1f745b21d3da1566127122a218be10f8">PathLoadOrderPreset</a>, selectFirstFile: <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno"> 1206</span>        });</div>
-<div class="line"><span class="lineno"> 1207</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#a5afad4580b1ab1aecc9f0f607170ec37">Show</a>();</div>
-<div class="line"><span class="lineno"> 1208</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01162">1162</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1163</span>    {</div>
+<div class="line"><span class="lineno"> 1164</span>        SE.Click();</div>
+<div class="line"><span class="lineno"> 1165</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="classModManager.html">ModManager</a>.<a class="code hl_variable" href="classModManager.html#ab2008faf39c4e179f5b5d538b2ec7996">disableMod</a>)</div>
+<div class="line"><span class="lineno"> 1166</span>        {</div>
+<div class="line"><span class="lineno"> 1167</span>            <a class="code hl_class" href="classDialog.html">Dialog</a>.<a class="code hl_function" href="classDialog.html#a8cf00750d0a8ed4e4212aa3956dead48">Ok</a>(<span class="stringliteral">&quot;mod_preset_disabled&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1168</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1169</span>        }</div>
+<div class="line"><span class="lineno"> 1170</span>        <a class="code hl_class" href="classUIContextMenu.html">UIContextMenu</a> uIContextMenu = <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.CreateContextMenu();</div>
+<div class="line"><span class="lineno"> 1171</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_save&quot;</span>, <a class="code hl_function" href="classLayerMod.html#ac96d8df33eae6f64e9f41cdf9f4f3c74">SavePreset</a>);</div>
+<div class="line"><span class="lineno"> 1172</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_load&quot;</span>, delegate</div>
+<div class="line"><span class="lineno"> 1173</span>        {</div>
+<div class="line"><span class="lineno"> 1174</span>            <a class="code hl_function" href="classLayerMod.html#a27a77074f8bfd8bd3489eddf4e530458">SelectPreset</a>(<a class="code hl_function" href="classLayerMod.html#a9847c75d3dfabab4031607c68b8fefcf">ApplyPresetFile</a>);</div>
+<div class="line"><span class="lineno"> 1175</span>        });</div>
+<div class="line"><span class="lineno"> 1176</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_delete&quot;</span>, delegate</div>
+<div class="line"><span class="lineno"> 1177</span>        {</div>
+<div class="line"><span class="lineno"> 1178</span>            <a class="code hl_function" href="classLayerMod.html#a27a77074f8bfd8bd3489eddf4e530458">SelectPreset</a>(<a class="code hl_function" href="classLayerMod.html#ae127d7e1ddfbd84b88098e8e0baadf09">DeletePreset</a>);</div>
+<div class="line"><span class="lineno"> 1179</span>        });</div>
+<div class="line"><span class="lineno"> 1180</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_copy&quot;</span>, <a class="code hl_function" href="classLayerMod.html#a63407da763098c03e1270e5032d3dabc">CopyPreset</a>);</div>
+<div class="line"><span class="lineno"> 1181</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_paste&quot;</span>, <a class="code hl_function" href="classLayerMod.html#a3a96bc81a7a268d8222a57cbf9005ccd">PastePreset</a>);</div>
+<div class="line"><span class="lineno"> 1182</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#aeaebfa725324dc28ca41babf4a8e429a">AddButton</a>(<span class="stringliteral">&quot;mod_preset_folder&quot;</span>, delegate</div>
+<div class="line"><span class="lineno"> 1183</span>        {</div>
+<div class="line"><span class="lineno"> 1184</span>            Directory.CreateDirectory(<a class="code hl_class" href="classCorePath.html">CorePath</a>.<a class="code hl_property" href="classCorePath.html#a1f745b21d3da1566127122a218be10f8">PathLoadOrderPreset</a>);</div>
+<div class="line"><span class="lineno"> 1185</span>            <a class="code hl_class" href="classUtil.html">Util</a>.<a class="code hl_function" href="classUtil.html#aef66c945b605b7eac1087983b5a0b25d">ShowExplorer</a>(<a class="code hl_class" href="classCorePath.html">CorePath</a>.<a class="code hl_property" href="classCorePath.html#a1f745b21d3da1566127122a218be10f8">PathLoadOrderPreset</a>, selectFirstFile: <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno"> 1186</span>        });</div>
+<div class="line"><span class="lineno"> 1187</span>        uIContextMenu.<a class="code hl_function" href="classUIContextMenu.html#a5afad4580b1ab1aecc9f0f607170ec37">Show</a>();</div>
+<div class="line"><span class="lineno"> 1188</span>    }</div>
 <div class="ttc" id="aclassCorePath_html"><div class="ttname"><a href="classCorePath.html">CorePath</a></div><div class="ttdef"><b>Definition:</b> <a href="CorePath_8cs_source.html#l00006">CorePath.cs:7</a></div></div>
 <div class="ttc" id="aclassCorePath_html_a1f745b21d3da1566127122a218be10f8"><div class="ttname"><a href="classCorePath.html#a1f745b21d3da1566127122a218be10f8">CorePath.PathLoadOrderPreset</a></div><div class="ttdeci">static string PathLoadOrderPreset</div><div class="ttdef"><b>Definition:</b> <a href="CorePath_8cs_source.html#l00208">CorePath.cs:208</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_a27a77074f8bfd8bd3489eddf4e530458"><div class="ttname"><a href="classLayerMod.html#a27a77074f8bfd8bd3489eddf4e530458">LayerMod.SelectPreset</a></div><div class="ttdeci">void SelectPreset(Action&lt; FileInfo &gt; onSelect)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01247">LayerMod.cs:1247</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_a3a96bc81a7a268d8222a57cbf9005ccd"><div class="ttname"><a href="classLayerMod.html#a3a96bc81a7a268d8222a57cbf9005ccd">LayerMod.PastePreset</a></div><div class="ttdeci">void PastePreset()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01301">LayerMod.cs:1301</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_a63407da763098c03e1270e5032d3dabc"><div class="ttname"><a href="classLayerMod.html#a63407da763098c03e1270e5032d3dabc">LayerMod.CopyPreset</a></div><div class="ttdeci">void CopyPreset()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01288">LayerMod.cs:1288</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_a9847c75d3dfabab4031607c68b8fefcf"><div class="ttname"><a href="classLayerMod.html#a9847c75d3dfabab4031607c68b8fefcf">LayerMod.ApplyPresetFile</a></div><div class="ttdeci">void ApplyPresetFile(FileInfo file)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01262">LayerMod.cs:1262</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_ac96d8df33eae6f64e9f41cdf9f4f3c74"><div class="ttname"><a href="classLayerMod.html#ac96d8df33eae6f64e9f41cdf9f4f3c74">LayerMod.SavePreset</a></div><div class="ttdeci">void SavePreset()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01210">LayerMod.cs:1210</a></div></div>
-<div class="ttc" id="aclassLayerMod_html_ae127d7e1ddfbd84b88098e8e0baadf09"><div class="ttname"><a href="classLayerMod.html#ae127d7e1ddfbd84b88098e8e0baadf09">LayerMod.DeletePreset</a></div><div class="ttdeci">void DeletePreset(FileInfo file)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01274">LayerMod.cs:1274</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_a27a77074f8bfd8bd3489eddf4e530458"><div class="ttname"><a href="classLayerMod.html#a27a77074f8bfd8bd3489eddf4e530458">LayerMod.SelectPreset</a></div><div class="ttdeci">void SelectPreset(Action&lt; FileInfo &gt; onSelect)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01227">LayerMod.cs:1227</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_a3a96bc81a7a268d8222a57cbf9005ccd"><div class="ttname"><a href="classLayerMod.html#a3a96bc81a7a268d8222a57cbf9005ccd">LayerMod.PastePreset</a></div><div class="ttdeci">void PastePreset()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01281">LayerMod.cs:1281</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_a63407da763098c03e1270e5032d3dabc"><div class="ttname"><a href="classLayerMod.html#a63407da763098c03e1270e5032d3dabc">LayerMod.CopyPreset</a></div><div class="ttdeci">void CopyPreset()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01268">LayerMod.cs:1268</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_a9847c75d3dfabab4031607c68b8fefcf"><div class="ttname"><a href="classLayerMod.html#a9847c75d3dfabab4031607c68b8fefcf">LayerMod.ApplyPresetFile</a></div><div class="ttdeci">void ApplyPresetFile(FileInfo file)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01242">LayerMod.cs:1242</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_ac96d8df33eae6f64e9f41cdf9f4f3c74"><div class="ttname"><a href="classLayerMod.html#ac96d8df33eae6f64e9f41cdf9f4f3c74">LayerMod.SavePreset</a></div><div class="ttdeci">void SavePreset()</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01190">LayerMod.cs:1190</a></div></div>
+<div class="ttc" id="aclassLayerMod_html_ae127d7e1ddfbd84b88098e8e0baadf09"><div class="ttname"><a href="classLayerMod.html#ae127d7e1ddfbd84b88098e8e0baadf09">LayerMod.DeletePreset</a></div><div class="ttdeci">void DeletePreset(FileInfo file)</div><div class="ttdef"><b>Definition:</b> <a href="LayerMod_8cs_source.html#l01254">LayerMod.cs:1254</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="UIContextMenu_8cs_source.html#l00273">UIContextMenu.AddButton()</a>, <a class="el" href="LayerMod_8cs_source.html#l01262">ApplyPresetFile()</a>, <a class="el" href="LayerMod_8cs_source.html#l01288">CopyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01274">DeletePreset()</a>, <a class="el" href="ModManager_8cs_source.html#l00041">ModManager.disableMod</a>, <a class="el" href="Dialog_8cs_source.html#l00230">Dialog.Ok()</a>, <a class="el" href="LayerMod_8cs_source.html#l01301">PastePreset()</a>, <a class="el" href="CorePath_8cs_source.html#l00208">CorePath.PathLoadOrderPreset</a>, <a class="el" href="LayerMod_8cs_source.html#l01210">SavePreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01247">SelectPreset()</a>, <a class="el" href="UIContextMenu_8cs_source.html#l00175">UIContextMenu.Show()</a>, <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>, and <a class="el" href="FontColor_8cs.html#a38781c7178610f85215f87793e99ed51a23e8a4b4f7cc1898ef12b4e6e48852bb">Util</a>.</p>
+<p class="reference">References <a class="el" href="UIContextMenu_8cs_source.html#l00273">UIContextMenu.AddButton()</a>, <a class="el" href="LayerMod_8cs_source.html#l01242">ApplyPresetFile()</a>, <a class="el" href="LayerMod_8cs_source.html#l01268">CopyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01254">DeletePreset()</a>, <a class="el" href="ModManager_8cs_source.html#l00041">ModManager.disableMod</a>, <a class="el" href="Dialog_8cs_source.html#l00230">Dialog.Ok()</a>, <a class="el" href="LayerMod_8cs_source.html#l01281">PastePreset()</a>, <a class="el" href="CorePath_8cs_source.html#l00208">CorePath.PathLoadOrderPreset</a>, <a class="el" href="LayerMod_8cs_source.html#l01190">SavePreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01227">SelectPreset()</a>, <a class="el" href="UIContextMenu_8cs_source.html#l00175">UIContextMenu.Show()</a>, <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>, and <a class="el" href="FontColor_8cs.html#a38781c7178610f85215f87793e99ed51a23e8a4b4f7cc1898ef12b4e6e48852bb">Util</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>.</p>
 
@@ -3415,30 +3395,30 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01157">1157</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1158</span>    {</div>
-<div class="line"><span class="lineno"> 1159</span>        SE.Click();</div>
-<div class="line"><span class="lineno"> 1160</span>        ModPreview.PreviewType kind;</div>
-<div class="line"><span class="lineno"> 1161</span>        <span class="keywordtype">bool</span> owns;</div>
-<div class="line"><span class="lineno"> 1162</span>        Texture2D tex = <a class="code hl_function" href="classLayerMod.html#a5760400771dc348b682fc7d6dbbb9eaa">LoadPreviewTexture</a>(a, mipmap: <span class="keyword">false</span>, out kind, out owns);</div>
-<div class="line"><span class="lineno"> 1163</span>        <span class="keywordflow">if</span> (!tex)</div>
-<div class="line"><span class="lineno"> 1164</span>        {</div>
-<div class="line"><span class="lineno"> 1165</span>            SE.BeepSmall();</div>
-<div class="line"><span class="lineno"> 1166</span>            <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preview_unsupported&quot;</span>);</div>
-<div class="line"><span class="lineno"> 1167</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1168</span>        }</div>
-<div class="line"><span class="lineno"> 1169</span>        Sprite image = tex.ToSprite();</div>
-<div class="line"><span class="lineno"> 1170</span>        <a class="code hl_class" href="classLayerImage.html">LayerImage</a> layerImage = <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.AddLayer&lt;<a class="code hl_class" href="classLayerImage.html">LayerImage</a>&gt;();</div>
-<div class="line"><span class="lineno"> 1171</span>        layerImage.<a class="code hl_function" href="classLayerImage.html#adf8f67ef132b8ce80b741f526af33371">SetImage</a>(image);</div>
-<div class="line"><span class="lineno"> 1172</span>        layerImage.<a class="code hl_function" href="classLayer.html#afa85d191f8e6375270c9d01ddde61855">SetOnKill</a>(delegate</div>
-<div class="line"><span class="lineno"> 1173</span>        {</div>
-<div class="line"><span class="lineno"> 1174</span>            UnityEngine.Object.Destroy(tex);</div>
-<div class="line"><span class="lineno"> 1175</span>            <span class="keywordflow">if</span> (owns)</div>
-<div class="line"><span class="lineno"> 1176</span>            {</div>
-<div class="line"><span class="lineno"> 1177</span>                UnityEngine.Object.Destroy(tex);</div>
-<div class="line"><span class="lineno"> 1178</span>            }</div>
-<div class="line"><span class="lineno"> 1179</span>        });</div>
-<div class="line"><span class="lineno"> 1180</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01137">1137</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1138</span>    {</div>
+<div class="line"><span class="lineno"> 1139</span>        SE.Click();</div>
+<div class="line"><span class="lineno"> 1140</span>        ModPreview.PreviewType kind;</div>
+<div class="line"><span class="lineno"> 1141</span>        <span class="keywordtype">bool</span> owns;</div>
+<div class="line"><span class="lineno"> 1142</span>        Texture2D tex = <a class="code hl_function" href="classLayerMod.html#a5760400771dc348b682fc7d6dbbb9eaa">LoadPreviewTexture</a>(a, mipmap: <span class="keyword">false</span>, out kind, out owns);</div>
+<div class="line"><span class="lineno"> 1143</span>        <span class="keywordflow">if</span> (!tex)</div>
+<div class="line"><span class="lineno"> 1144</span>        {</div>
+<div class="line"><span class="lineno"> 1145</span>            SE.BeepSmall();</div>
+<div class="line"><span class="lineno"> 1146</span>            <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preview_unsupported&quot;</span>);</div>
+<div class="line"><span class="lineno"> 1147</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1148</span>        }</div>
+<div class="line"><span class="lineno"> 1149</span>        Sprite image = tex.ToSprite();</div>
+<div class="line"><span class="lineno"> 1150</span>        <a class="code hl_class" href="classLayerImage.html">LayerImage</a> layerImage = <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.AddLayer&lt;<a class="code hl_class" href="classLayerImage.html">LayerImage</a>&gt;();</div>
+<div class="line"><span class="lineno"> 1151</span>        layerImage.<a class="code hl_function" href="classLayerImage.html#adf8f67ef132b8ce80b741f526af33371">SetImage</a>(image);</div>
+<div class="line"><span class="lineno"> 1152</span>        layerImage.<a class="code hl_function" href="classLayer.html#afa85d191f8e6375270c9d01ddde61855">SetOnKill</a>(delegate</div>
+<div class="line"><span class="lineno"> 1153</span>        {</div>
+<div class="line"><span class="lineno"> 1154</span>            UnityEngine.Object.Destroy(tex);</div>
+<div class="line"><span class="lineno"> 1155</span>            <span class="keywordflow">if</span> (owns)</div>
+<div class="line"><span class="lineno"> 1156</span>            {</div>
+<div class="line"><span class="lineno"> 1157</span>                UnityEngine.Object.Destroy(tex);</div>
+<div class="line"><span class="lineno"> 1158</span>            }</div>
+<div class="line"><span class="lineno"> 1159</span>        });</div>
+<div class="line"><span class="lineno"> 1160</span>    }</div>
 <div class="ttc" id="aclassLayerImage_html"><div class="ttname"><a href="classLayerImage.html">LayerImage</a></div><div class="ttdef"><b>Definition:</b> <a href="LayerImage_8cs_source.html#l00004">LayerImage.cs:5</a></div></div>
 <div class="ttc" id="aclassLayerImage_html_adf8f67ef132b8ce80b741f526af33371"><div class="ttname"><a href="classLayerImage.html#adf8f67ef132b8ce80b741f526af33371">LayerImage.SetImage</a></div><div class="ttdeci">void SetImage(Sprite sprite)</div><div class="ttdef"><b>Definition:</b> <a href="LayerImage_8cs_source.html#l00012">LayerImage.cs:12</a></div></div>
 <div class="ttc" id="aclassLayer_html_afa85d191f8e6375270c9d01ddde61855"><div class="ttname"><a href="classLayer.html#afa85d191f8e6375270c9d01ddde61855">Layer.SetOnKill</a></div><div class="ttdeci">Layer SetOnKill(Action action)</div><div class="ttdef"><b>Definition:</b> <a href="Layer_8cs_source.html#l00584">Layer.cs:584</a></div></div>
@@ -3606,21 +3586,21 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01236">1236</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno"> 1237</span>    {</div>
-<div class="line"><span class="lineno"> 1238</span>        <span class="keywordflow">if</span> (!<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#ae471d9638bb35a5bc0dd5a80cb3cbe59">SavePreset</a>(name, out var _))</div>
-<div class="line"><span class="lineno"> 1239</span>        {</div>
-<div class="line"><span class="lineno"> 1240</span>            SE.BeepSmall();</div>
-<div class="line"><span class="lineno"> 1241</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno"> 1242</span>        }</div>
-<div class="line"><span class="lineno"> 1243</span>        SE.Click();</div>
-<div class="line"><span class="lineno"> 1244</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_saved&quot;</span>.lang(name));</div>
-<div class="line"><span class="lineno"> 1245</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l01216">1216</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno"> 1217</span>    {</div>
+<div class="line"><span class="lineno"> 1218</span>        <span class="keywordflow">if</span> (!<a class="code hl_property" href="classLayerMod.html#a4bca6bd0b0053210469753d9a16b36ed">manager</a>.<a class="code hl_function" href="classModManager.html#ae471d9638bb35a5bc0dd5a80cb3cbe59">SavePreset</a>(name, out var _))</div>
+<div class="line"><span class="lineno"> 1219</span>        {</div>
+<div class="line"><span class="lineno"> 1220</span>            SE.BeepSmall();</div>
+<div class="line"><span class="lineno"> 1221</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno"> 1222</span>        }</div>
+<div class="line"><span class="lineno"> 1223</span>        SE.Click();</div>
+<div class="line"><span class="lineno"> 1224</span>        <a class="code hl_class" href="classELayer.html">ELayer</a>.<a class="code hl_property" href="classELayer.html#a99d0945154169617341cedf8f1f07677">ui</a>.Say(<span class="stringliteral">&quot;mod_preset_saved&quot;</span>.lang(name));</div>
+<div class="line"><span class="lineno"> 1225</span>    }</div>
 <div class="ttc" id="aclassModManager_html_ae471d9638bb35a5bc0dd5a80cb3cbe59"><div class="ttname"><a href="classModManager.html#ae471d9638bb35a5bc0dd5a80cb3cbe59">ModManager.SavePreset</a></div><div class="ttdeci">bool SavePreset(string name, out string path)</div><div class="ttdef"><b>Definition:</b> <a href="ModManager_8cs_source.html#l00301">ModManager.cs:301</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="LayerMod_8cs_source.html#l00112">manager</a>, <a class="el" href="ModManager_8cs_source.html#l00301">ModManager.SavePreset()</a>, and <a class="el" href="ELayer_8cs_source.html#l00021">ELayer.ui</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01210">SavePreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01190">SavePreset()</a>.</p>
 
 </div>
 </div>
@@ -4073,7 +4053,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l00034">34</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01366">OnKill()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01346">OnKill()</a>.</p>
 
 </div>
 </div>
@@ -4117,7 +4097,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l00036">36</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00826">CollapseAll()</a>, <a class="el" href="LayerMod_8cs_source.html#l01315">ConfirmPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01042">FirstInfoTarget()</a>, <a class="el" href="LayerMod_8cs_source.html#l00126">Move()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="LayerMod_8cs_source.html#l00617">SetMembersActive()</a>, <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l01047">ShowInfo()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00295">ToggleTargets()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00826">CollapseAll()</a>, <a class="el" href="LayerMod_8cs_source.html#l01295">ConfirmPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01042">FirstInfoTarget()</a>, <a class="el" href="LayerMod_8cs_source.html#l00126">Move()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="LayerMod_8cs_source.html#l00617">SetMembersActive()</a>, <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l01047">ShowInfo()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00295">ToggleTargets()</a>.</p>
 
 </div>
 </div>
@@ -4237,7 +4217,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l00110">110</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00982">GetThumb()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01366">OnKill()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l00982">GetThumb()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01346">OnKill()</a>.</p>
 
 </div>
 </div>
@@ -4343,7 +4323,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l00040">40</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01344">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00262">OnReorder()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01324">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00262">OnReorder()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>.</p>
 
 </div>
 </div>
@@ -4474,7 +4454,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  123</span>        }</div>
 <div class="line"><span class="lineno">  124</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01344">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>, <a class="el" href="LayerMod_8cs_source.html#l00126">Move()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="LayerMod_8cs_source.html#l00787">SetGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00295">ToggleTargets()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01324">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>, <a class="el" href="LayerMod_8cs_source.html#l00126">Move()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00274">RefreshLists()</a>, <a class="el" href="LayerMod_8cs_source.html#l00787">SetGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>, and <a class="el" href="LayerMod_8cs_source.html#l00295">ToggleTargets()</a>.</p>
 
 </div>
 </div>
@@ -4500,7 +4480,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="LayerMod_8cs_source.html#l00112">112</a> of file <a class="el" href="LayerMod_8cs_source.html">LayerMod.cs</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01344">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01262">ApplyPresetFile()</a>, <a class="el" href="LayerMod_8cs_source.html#l01315">ConfirmPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01288">CopyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>, <a class="el" href="LayerMod_8cs_source.html#l01042">FirstInfoTarget()</a>, <a class="el" href="LayerMod_8cs_source.html#l00639">GetGroupIndex()</a>, <a class="el" href="LayerMod_8cs_source.html#l00609">Groups()</a>, <a class="el" href="LayerMod_8cs_source.html#l00629">LeaveGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00604">Members()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00262">OnReorder()</a>, <a class="el" href="LayerMod_8cs_source.html#l01247">SelectPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00787">SetGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00671">SetGroupRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l00295">ToggleTargets()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01236">WritePreset()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LayerMod_8cs_source.html#l01324">ApplyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01242">ApplyPresetFile()</a>, <a class="el" href="LayerMod_8cs_source.html#l01295">ConfirmPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l01268">CopyPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00370">CreateCallbacks()</a>, <a class="el" href="LayerMod_8cs_source.html#l01042">FirstInfoTarget()</a>, <a class="el" href="LayerMod_8cs_source.html#l00639">GetGroupIndex()</a>, <a class="el" href="LayerMod_8cs_source.html#l00609">Groups()</a>, <a class="el" href="LayerMod_8cs_source.html#l00629">LeaveGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00604">Members()</a>, <a class="el" href="LayerMod_8cs_source.html#l00176">MoveTo()</a>, <a class="el" href="LayerMod_8cs_source.html#l00645">NewGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00330">OnInit()</a>, <a class="el" href="LayerMod_8cs_source.html#l00262">OnReorder()</a>, <a class="el" href="LayerMod_8cs_source.html#l01227">SelectPreset()</a>, <a class="el" href="LayerMod_8cs_source.html#l00787">SetGroup()</a>, <a class="el" href="LayerMod_8cs_source.html#l00671">SetGroupRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l00448">SetModRow()</a>, <a class="el" href="LayerMod_8cs_source.html#l00295">ToggleTargets()</a>, and <a class="el" href="LayerMod_8cs_source.html#l01216">WritePreset()</a>.</p>
 
 </div>
 </div>
