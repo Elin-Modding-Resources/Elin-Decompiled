@@ -1,6 +1,8 @@
 using System;
 using System.IO;
 using System.Security.Permissions;
+using System.Text;
+using Ionic.Zip;
 using LZ4;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Serialization;
@@ -12,6 +14,77 @@ public class IO
 	{
 		LZ4,
 		None
+	}
+
+	public class LimitedStream : Stream
+	{
+		private readonly Stream s;
+
+		private long left;
+
+		public override bool CanRead => s.CanRead;
+
+		public override bool CanSeek => s.CanSeek;
+
+		public override bool CanWrite => s.CanWrite;
+
+		public override long Length => s.Length;
+
+		public override long Position
+		{
+			get
+			{
+				return s.Position;
+			}
+			set
+			{
+				s.Position = value;
+			}
+		}
+
+		public LimitedStream(Stream s, long left)
+		{
+			this.s = s;
+			this.left = left;
+		}
+
+		public override void Flush()
+		{
+			s.Flush();
+		}
+
+		public override int Read(byte[] buffer, int offset, int count)
+		{
+			return s.Read(buffer, offset, count);
+		}
+
+		public override long Seek(long offset, SeekOrigin origin)
+		{
+			return s.Seek(offset, origin);
+		}
+
+		public override void SetLength(long value)
+		{
+			s.SetLength(value);
+		}
+
+		public override void Write(byte[] buffer, int offset, int count)
+		{
+			if ((left -= count) < 0)
+			{
+				throw new IOException("#io Stream limit exceeded");
+			}
+			s.Write(buffer, offset, count);
+		}
+
+		protected override void Dispose(bool disposing)
+		{
+			if (disposing)
+			{
+				s.Dispose();
+			}
+			base.Dispose(disposing);
+		}
 	}
 
 	public static string log;
@@ -116,12 +189,21 @@ public class IO
 
 	public static T LoadFile<T>(string path, bool compress = false, JsonSerializerSettings setting = null)
 	{
+		return LoadFile<T>(path, compress, setting, int.MaxValue);
+	}
+
+	public static T LoadFile<T>(string path, bool compress, JsonSerializerSettings setting, int maxChars)
+	{
 		if (!File.Exists(path))
 		{
 			Debug.Log("#io File does not exist:" + path);
 			return default(T);
 		}
-		string value = (IsCompressed(path) ? Decompress(path) : File.ReadAllText(path));
+		if (new FileInfo(path).Length > maxChars)
+		{
+			throw new IOException("#io Too large:" + path);
+		}
+		string value = (IsCompressed(path) ? Decompress(path, maxChars) : File.ReadAllText(path));
 		Debug.Log("#io LoadFile;" + path);
 		return JsonConvert.DeserializeObject<T>(value, setting ?? jsReadGeneral);
 	}
@@ -166,11 +248,15 @@ public class IO
 				continue;
 			}
 			byte[] array = File.ReadAllBytes(text);
-			if (compression == Compression.LZ4)
+			if (compression == Compression.LZ4 && array.Length >= 8 && BitConverter.ToInt32(array, 0) == size)
 			{
 				try
 				{
-					return ReadLZ4(array);
+					byte[] array2 = LZ4Codec.Unwrap(array);
+					if (array2.Length == size)
+					{
+						return array2;
+					}
 				}
 				catch (Exception message)
 				{
@@ -259,20 +345,46 @@ public class IO
 
 	public static string Decompress(string path)
 	{
+		return Decompress(path, int.MaxValue);
+	}
+
+	public static string Decompress(string path, int maxChars)
+	{
+		string text = null;
+		bool flag = false;
 		try
 		{
 			using FileStream innerStream = new FileStream(path, FileMode.Open);
 			using LZ4Stream stream = new LZ4Stream(innerStream, LZ4StreamMode.Decompress);
 			using StreamReader streamReader = new StreamReader(stream);
-			return streamReader.ReadToEnd();
+			StringBuilder stringBuilder = new StringBuilder();
+			char[] array = new char[65536];
+			int num;
+			while ((num = streamReader.Read(array, 0, array.Length)) > 0)
+			{
+				if (stringBuilder.Length + num > maxChars)
+				{
+					flag = true;
+					break;
+				}
+				stringBuilder.Append(array, 0, num);
+			}
+			if (!flag)
+			{
+				return stringBuilder.ToString();
+			}
 		}
 		catch (Exception message)
 		{
 			Debug.Log(message);
 		}
+		if (flag)
+		{
+			throw new IOException("#io: Too large:" + path);
+		}
 		Debug.Log("Cannot decompress:" + IsCompressed(path) + "/" + path);
-		string text = File.ReadAllText(path);
-		Debug.Log(text);
+		text = File.ReadAllText(path);
+		Debug.Log((text.Length > 1000) ? (text[..1000] + "...") : text);
 		return text.IsEmpty("");
 	}
 
@@ -412,6 +524,58 @@ public class IO
 		{
 			Debug.Log(message);
 		}
+	}
+
+	public static void ExtractZip(string path, string dest, long maxBytes = 1073741824L, int maxEntries = 8192)
+	{
+		string text = Path.GetFullPath(dest).TrimEnd('/', '\\');
+		char directorySeparatorChar = Path.DirectorySeparatorChar;
+		string root = text + directorySeparatorChar;
+		using ZipFile zipFile = ZipFile.Read(path);
+		if (zipFile.Count > maxEntries)
+		{
+			throw new IOException("#io Too many zip entries:" + path);
+		}
+		long num = 0L;
+		foreach (ZipEntry item in zipFile)
+		{
+			if (item.UncompressedSize < 0 || item.UncompressedSize > maxBytes - num)
+			{
+				throw new IOException("#io: Zip too large:" + path);
+			}
+			num += item.UncompressedSize;
+			GetZipEntryPath(root, item.FileName);
+		}
+		foreach (ZipEntry item2 in zipFile)
+		{
+			string zipEntryPath = GetZipEntryPath(root, item2.FileName);
+			if (item2.IsDirectory)
+			{
+				Directory.CreateDirectory(zipEntryPath);
+				continue;
+			}
+			Directory.CreateDirectory(Path.GetDirectoryName(zipEntryPath));
+			using (LimitedStream stream = new LimitedStream(new FileStream(zipEntryPath, FileMode.Create), maxBytes))
+			{
+				item2.Extract(stream);
+			}
+			maxBytes -= new FileInfo(zipEntryPath).Length;
+		}
+	}
+
+	public static string GetZipEntryPath(string root, string name)
+	{
+		name = name.Replace('\\', '/');
+		if (name.Length > 1 && name[1] == ':')
+		{
+			name = name[2..];
+		}
+		string fullPath = Path.GetFullPath(Path.Combine(root, name.TrimStart('/')));
+		if (!fullPath.StartsWith(root, StringComparison.Ordinal))
+		{
+			throw new IOException("#io: Invalid zip entry:" + name);
+		}
+		return fullPath;
 	}
 
 	public static T Duplicate<T>(T t)

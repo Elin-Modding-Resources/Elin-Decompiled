@@ -1363,6 +1363,30 @@ public static class ClassExtension
 		return s[..num2].TrimEnd() + ".." + suffix;
 	}
 
+	public static string FitLines(this Text text, string s, int lines)
+	{
+		TextGenerationSettings generationSettings = text.GetGenerationSettings(new Vector2(text.rectTransform.rect.width, 0f));
+		generationSettings.horizontalOverflow = HorizontalWrapMode.Wrap;
+		TextGenerator cachedTextGeneratorForLayout = text.cachedTextGeneratorForLayout;
+		cachedTextGeneratorForLayout.Populate(s, generationSettings);
+		if (cachedTextGeneratorForLayout.lineCount < lines)
+		{
+			return s + new string('\n', lines - cachedTextGeneratorForLayout.lineCount);
+		}
+		if (cachedTextGeneratorForLayout.lineCount == lines)
+		{
+			return s;
+		}
+		int num = cachedTextGeneratorForLayout.lines[lines].startCharIdx;
+		string result;
+		do
+		{
+			cachedTextGeneratorForLayout.Populate(result = s[..(num -= 1)].TrimEnd() + "..", generationSettings);
+		}
+		while (num > 1 && cachedTextGeneratorForLayout.lineCount > lines);
+		return result;
+	}
+
 	public static void SetSlider(this Slider slider, float value, Func<float, string> action, bool notify)
 	{
 		slider.SetSlider(value, action, -1, -1, notify);
