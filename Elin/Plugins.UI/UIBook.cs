@@ -708,7 +708,7 @@ public class UIBook : MonoBehaviour
 		{
 			idx = Mathf.Clamp(idx, 0, pages.Count - 1);
 			Page page = pages[idx];
-			if (page.idx == 0 && bookItem != null)
+			if (page.idx == 0 && bookItem != null && !bookItem.title.IsEmpty())
 			{
 				n.AddHeader("HeaderNoteBook", bookItem.title).text2.SetText(bookItem.author);
 			}
