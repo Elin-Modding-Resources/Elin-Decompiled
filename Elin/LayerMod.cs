@@ -1046,79 +1046,59 @@ public class LayerMod : ELayer
 
 	private void ShowInfo(BaseModPackage p)
 	{
-		if (p == null || p == panelTarget)
+		if (p != null && p != panelTarget)
 		{
-			return;
-		}
-		panelTarget = p;
-		UIText text = infoTitle.text1;
-		text.SetText(p.title.IsEmpty(p.dirInfo.Name));
-		TextGenerationSettings generationSettings = text.GetGenerationSettings(new Vector2(text.rectTransform.rect.width, 0f));
-		generationSettings.horizontalOverflow = HorizontalWrapMode.Wrap;
-		TextGenerator cachedTextGeneratorForLayout = text.cachedTextGeneratorForLayout;
-		cachedTextGeneratorForLayout.Populate(text.text, generationSettings);
-		if (cachedTextGeneratorForLayout.lineCount < 2)
-		{
-			text.text += "\n";
-		}
-		if (cachedTextGeneratorForLayout.lineCount > 2)
-		{
-			string text2 = text.text;
-			int num = cachedTextGeneratorForLayout.lines[2].startCharIdx;
-			do
+			panelTarget = p;
+			UIText text = infoTitle.text1;
+			text.SetText(p.title.IsEmpty(p.dirInfo.Name));
+			text.text = text.FitLines(text.text, 2);
+			PreviewEntry thumb = GetThumb(p);
+			infoPreview.SetActive(enable: true);
+			infoPreview.image1.sprite = thumb.sprite ?? spriteNoPreview;
+			Image image = infoPreview.image1;
+			Vector2 size = image.sprite.rect.size;
+			infoPreview.image2.rectTransform.sizeDelta = size * Mathf.Min(image.rectTransform.rect.width / size.x, image.rectTransform.rect.height / size.y) + Vector2.one * 18f;
+			SetTopic(infoAuthor, p.author.IsEmpty("-"), null);
+			SetTopic(infoVersion, p.version.IsEmpty("-"), null);
+			SetTopic(infoId, p.id, null);
+			string text2 = ModLoadOrderPreset.WorkshopId(p);
+			SetTopic(infoWorkshop, text2.IsEmpty() ? p.dirInfo.Name : text2, text2.IsEmpty() ? "mod_filter_local" : "mod_filter_workshop");
+			SetTopic(infoStatus, (!p.builtin && !p.willActivate) ? "mod_filter_disabled".lang() : null, null);
+			List<string> list = new List<string>();
+			if (p.blockedBy != null)
 			{
-				int length = --num - 0;
-				string str = (text.text = text2.Substring(0, length).TrimEnd() + "..");
-				cachedTextGeneratorForLayout.Populate(str, generationSettings);
+				list.Add("mod_info_blocked".lang(p.blockedBy.title.IsEmpty(p.blockedBy.id)));
 			}
-			while (num > 1 && cachedTextGeneratorForLayout.lineCount > 2);
+			if (!p.langDepError.IsEmpty())
+			{
+				string[] array = p.langDepError.Split('\t');
+				list.Add(array[0].lang(string.Join("mod_info_or".lang(), array, 1, array.Length - 1)));
+			}
+			if (p.duplicateOf != null)
+			{
+				list.Add("mod_info_duplicate".lang(p.duplicateOf.title.IsEmpty(p.duplicateOf.dirInfo?.Name).IsEmpty(p.duplicateOf.id)));
+			}
+			if (!p.IsValidVersion())
+			{
+				list.Add("mod_info_old_version".lang(p.version, ELayer.core.versionMod.GetText()));
+			}
+			if (!p.parseError.IsEmpty())
+			{
+				list.Add("mod_info_parse_error".lang(p.parseError));
+			}
+			SetInfo(infoProblems, string.Join("\n", list));
+			UIItem item = infoTags;
+			string[] tags = p.tags;
+			SetTopic(item, (tags != null && tags.Length > 0) ? string.Join(", ", p.tags) : null, null);
+			SetTopic(infoRequires, IdList(p.dependency, alternatives: true), null);
+			SetTopic(infoIncompatible, IdList(p.incompatible, alternatives: false), null);
+			SetTopic(infoLoadAfter, IdList(p.loadAfter, alternatives: false), null);
+			SetTopic(infoLoadBefore, IdList(p.loadBefore, alternatives: false), null);
+			infoSpace.SetActive(!p.description.IsEmpty());
+			SetInfo(infoDescription, p.description);
+			panelNote.Build();
+			panelScroll.content.anchoredPosition = Vector2.zero;
 		}
-		PreviewEntry thumb = GetThumb(p);
-		infoPreview.SetActive(enable: true);
-		infoPreview.image1.sprite = thumb.sprite ?? spriteNoPreview;
-		Image image = infoPreview.image1;
-		Vector2 size = image.sprite.rect.size;
-		infoPreview.image2.rectTransform.sizeDelta = size * Mathf.Min(image.rectTransform.rect.width / size.x, image.rectTransform.rect.height / size.y) + Vector2.one * 18f;
-		SetTopic(infoAuthor, p.author.IsEmpty("-"), null);
-		SetTopic(infoVersion, p.version.IsEmpty("-"), null);
-		SetTopic(infoId, p.id, null);
-		string text4 = ModLoadOrderPreset.WorkshopId(p);
-		SetTopic(infoWorkshop, text4.IsEmpty() ? p.dirInfo.Name : text4, text4.IsEmpty() ? "mod_filter_local" : "mod_filter_workshop");
-		SetTopic(infoStatus, (!p.builtin && !p.willActivate) ? "mod_filter_disabled".lang() : null, null);
-		List<string> list = new List<string>();
-		if (p.blockedBy != null)
-		{
-			list.Add("mod_info_blocked".lang(p.blockedBy.title.IsEmpty(p.blockedBy.id)));
-		}
-		if (!p.langDepError.IsEmpty())
-		{
-			string[] array = p.langDepError.Split('\t');
-			list.Add(array[0].lang(string.Join("mod_info_or".lang(), array, 1, array.Length - 1)));
-		}
-		if (p.duplicateOf != null)
-		{
-			list.Add("mod_info_duplicate".lang(p.duplicateOf.title.IsEmpty(p.duplicateOf.dirInfo?.Name).IsEmpty(p.duplicateOf.id)));
-		}
-		if (!p.IsValidVersion())
-		{
-			list.Add("mod_info_old_version".lang(p.version, ELayer.core.versionMod.GetText()));
-		}
-		if (!p.parseError.IsEmpty())
-		{
-			list.Add("mod_info_parse_error".lang(p.parseError));
-		}
-		SetInfo(infoProblems, string.Join("\n", list));
-		UIItem item = infoTags;
-		string[] tags = p.tags;
-		SetTopic(item, (tags != null && tags.Length > 0) ? string.Join(", ", p.tags) : null, null);
-		SetTopic(infoRequires, IdList(p.dependency, alternatives: true), null);
-		SetTopic(infoIncompatible, IdList(p.incompatible, alternatives: false), null);
-		SetTopic(infoLoadAfter, IdList(p.loadAfter, alternatives: false), null);
-		SetTopic(infoLoadBefore, IdList(p.loadBefore, alternatives: false), null);
-		infoSpace.SetActive(!p.description.IsEmpty());
-		SetInfo(infoDescription, p.description);
-		panelNote.Build();
-		panelScroll.content.anchoredPosition = Vector2.zero;
 		static string IdList(string[][] rows, bool alternatives)
 		{
 			if (rows == null)

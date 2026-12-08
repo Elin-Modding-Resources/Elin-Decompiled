@@ -648,7 +648,7 @@ public class WidgetHotbar : Widget, IDragParent
 		foreach (Widget item in EMono.ui.widgets.list)
 		{
 			WidgetHotbar widgetHotbar = item as WidgetHotbar;
-			if (widgetHotbar == null)
+			if (widgetHotbar == null || widgetHotbar == HotBarMainMenu || widgetHotbar == HotbarBuild)
 			{
 				continue;
 			}

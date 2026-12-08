@@ -1152,6 +1152,9 @@ public class Player : EClass
 	public HashSet<int> doneBackers = new HashSet<int>();
 
 	[JsonProperty]
+	public HashSet<string> netBooks = new HashSet<string>();
+
+	[JsonProperty]
 	public HashSet<int> knownCraft = new HashSet<int>();
 
 	[JsonProperty]

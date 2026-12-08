@@ -261,9 +261,13 @@ public class CardRenderer : RenderObject
 						{
 							if (traitFigure.extraRenderer == null)
 							{
+								Chara chara = CharaGen.Create(row.id);
+								chara.uid = 0;
+								chara.bio.SetGender(2);
 								traitFigure.extraRenderer = new CharaRenderer();
-								traitFigure.extraRenderer.SetOwner(CharaGen.Create(row.id));
+								traitFigure.extraRenderer.SetOwner(chara);
 							}
+							traitFigure.extraRenderer.owner.idSkin = owner.refVal;
 							if (matColor >= -3)
 							{
 								if (matColor == -3)

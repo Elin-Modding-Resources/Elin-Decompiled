@@ -1,8 +1,10 @@
 using System.Collections.Generic;
 using Algorithms;
 using FloodSpill;
+using Newtonsoft.Json;
 using UnityEngine;
 
+[JsonObject(MemberSerialization.OptIn)]
 public class Cell : WeightCell, IFloodCell
 {
 	public static Map map;

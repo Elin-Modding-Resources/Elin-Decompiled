@@ -35,6 +35,8 @@ public class ContentConfigGame : ContentConfig
 
 	public UIButton toggleAdult;
 
+	public UIButton toggleUGC;
+
 	public UIButton toggleDisableAutoStairs;
 
 	public UIButton toggleSmoothPick;
@@ -209,6 +211,10 @@ public class ContentConfigGame : ContentConfig
 		{
 			base.config.net.noAdult = on;
 		});
+		toggleUGC.SetToggle(base.config.net.noUGC, delegate(bool on)
+		{
+			base.config.net.noUGC = on;
+		});
 		SetSlider(sliderWait, base.config.game.waiter, delegate(float a)
 		{
 			base.config.game.waiter = (int)a;
@@ -230,6 +236,14 @@ public class ContentConfigGame : ContentConfig
 			sliderBackupInterval.SetActive(on);
 		});
 		sliderBackupInterval.SetActive(base.config.game.autoBackup);
+		toggleNet.SetToggle(base.config.net.enable, delegate(bool on)
+		{
+			base.config.net.enable = on;
+			toggleNetSend.SetInteractableWithAlpha(on);
+			toggleUGC.SetInteractableWithAlpha(on);
+		});
+		toggleNetSend.SetInteractableWithAlpha(base.config.net.enable);
+		toggleUGC.SetInteractableWithAlpha(base.config.net.enable);
 		SetGroup(groupRide, base.config.game.showRide, delegate(int a)
 		{
 			base.config.game.showRide = a;

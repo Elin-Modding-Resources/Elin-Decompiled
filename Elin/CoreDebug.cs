@@ -149,6 +149,8 @@ public class CoreDebug : EScriptable
 
 	public bool skipMod;
 
+	public bool useLocalNetServer;
+
 	public string command;
 
 	[Header("Input")]

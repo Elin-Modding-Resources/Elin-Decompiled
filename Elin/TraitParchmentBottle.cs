@@ -1,3 +1,5 @@
+using Cysharp.Threading.Tasks;
+
 public class TraitParchmentBottle : TraitParchment
 {
 	public override bool CanBeSmashedToDeath => true;
@@ -6,7 +8,56 @@ public class TraitParchmentBottle : TraitParchment
 
 	public override ThrowType ThrowType => ThrowType.Vase;
 
-	public override BookList.Item Item => BottleMessageList.GetItem(base.IdItem);
+	public override BookList.Item Item => GetNetItem(BottleMessageList.GetItem(base.IdItem));
+
+	public override string LangUse => "bottle_act";
+
+	public override bool CanUse(Chara c, Point p)
+	{
+		if (owner.c_lockLv == 0 && p.cell.IsTopWaterAndNoSnow)
+		{
+			return Net.CanSendBook;
+		}
+		return false;
+	}
+
+	public override bool OnUse(Chara c, Point p)
+	{
+		string bookDisabledReason = Net.GetBookDisabledReason();
+		if (bookDisabledReason != null)
+		{
+			Msg.SayRaw(bookDisabledReason);
+		}
+		else
+		{
+			LayerWriteLetter.Open(BookCategory.Bottle, delegate(string text)
+			{
+				SendBottleAdriftAsync(c, text).Forget();
+			});
+		}
+		return false;
+	}
+
+	private async UniTaskVoid SendBottleAdriftAsync(Chara c, string text)
+	{
+		Game lastGame = EClass.game;
+		string text2 = await Net.SendBookAsync(EClass.pc.NameTitled, text, BookCategory.Bottle, Lang.langCode);
+		if (lastGame != EClass.game)
+		{
+			return;
+		}
+		if (text2 != null)
+		{
+			Msg.SayRaw(text2);
+			return;
+		}
+		if (!owner.isDestroyed && owner.GetRootCard() == c)
+		{
+			owner.ModNum(-1);
+		}
+		c.PlaySound("fish_splash");
+		Msg.Say("bottle_adrift");
+	}
 
 	public override void OnCreate(int lv)
 	{
@@ -55,6 +106,19 @@ public class TraitParchmentBottle : TraitParchment
 			id = _id;
 			num = _num;
 		}
+	}
+
+	public override void OnRead(Chara c)
+	{
+		if (owner.c_lockLv > 0 && !EClass._zone.IsUserZone)
+		{
+			Net.BookData randomBook = Net.GetRandomBook(BookCategory.Bottle);
+			if (randomBook != null && EClass.rnd(2) == 0)
+			{
+				SetNetBook(randomBook);
+			}
+		}
+		base.OnRead(c);
 	}
 
 	public override void SetName(ref string s)

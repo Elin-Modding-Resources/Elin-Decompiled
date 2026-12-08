@@ -29,6 +29,26 @@ public class GameIO : EClass
 		Error = IO.OnError
 	};
 
+	public static JsonSerializerSettings jsReadImport = new JsonSerializerSettings
+	{
+		NullValueHandling = NullValueHandling.Ignore,
+		DefaultValueHandling = DefaultValueHandling.Ignore,
+		PreserveReferencesHandling = PreserveReferencesHandling.Objects,
+		TypeNameHandling = TypeNameHandling.Auto,
+		Error = IO.OnError,
+		SerializationBinder = new ImportSerializationBinder(),
+		MaxDepth = 64
+	};
+
+	public static JsonSerializerSettings jsReadBounds = new JsonSerializerSettings
+	{
+		TypeNameHandling = TypeNameHandling.None,
+		MetadataPropertyHandling = MetadataPropertyHandling.Ignore,
+		MaxDepth = 64
+	};
+
+	public const int maxImportChars = 268435456;
+
 	public static Formatting formatting = Formatting.Indented;
 
 	public static string pathCurrentSave => (EClass.core.game.isCloud ? CorePath.RootSaveCloud : CorePath.RootSave) + Game.id + "/";
@@ -49,6 +69,7 @@ public class GameIO : EClass
 				args.ErrorContext.Handled = true;
 			}
 		});
+		jsReadImport.Error = jsReadGame.Error;
 	}
 
 	public static void ResetTemp()

@@ -28,6 +28,8 @@ public class MapMetaData : EClass
 
 	public DateTime date;
 
+	public string idUser;
+
 	public bool IsValidVersion()
 	{
 		return !Version.Get(version).IsBelow(EClass.core.versionMoongate);

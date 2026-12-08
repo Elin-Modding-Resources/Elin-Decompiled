@@ -1264,9 +1264,17 @@ public class Chara : Card, IPathfindWalker
 		{
 			if (Evalue(1421) <= 0)
 			{
-				return base.hp < MaxHP / 5;
+				if (base.hp > 0)
+				{
+					return base.hp < MaxHP / 5;
+				}
+				return false;
 			}
-			return base.hp + mana.value < (MaxHP + mana.max) / 5;
+			if (base.hp + mana.value > 0)
+			{
+				return base.hp + mana.value < (MaxHP + mana.max) / 5;
+			}
+			return false;
 		}
 		return false;
 	}
@@ -4237,34 +4245,26 @@ public class Chara : Card, IPathfindWalker
 		{
 			preventRegen = true;
 		}
-		if (preventRegen)
+		if (EClass.rnd(preventRegen ? 40 : 20) == 0 && IsPC && EClass.player.staminaRecovery > 0)
 		{
-			return;
+			EClass.player.RecoverStamina(Evalue(62) / 100 + ((Evalue(62) % 100 > EClass.rnd(100)) ? 1 : 0));
 		}
-		if (EClass.rnd(25) == 0 && base.hp < MaxHP)
+		if (!preventRegen)
 		{
-			HealHP(EClass.rnd(Evalue(300) / 3 + 1) + 1);
-			elements.ModExp(300, 8f);
-		}
-		if (EClass.rnd(8) == 0 && mana.value < mana.max)
-		{
-			mana.Mod(EClass.rnd(Evalue(301) / 2 + 1) + 1);
-			elements.ModExp(301, 8f);
-		}
-		if (EClass.rnd(20) != 0)
-		{
-			return;
-		}
-		if (IsPC)
-		{
-			if (EClass.player.staminaRecovery > 0)
+			if (EClass.rnd(25) == 0 && base.hp < MaxHP)
 			{
-				EClass.player.RecoverStamina(Evalue(62) / 100 + ((Evalue(62) % 100 > EClass.rnd(100)) ? 1 : 0));
+				HealHP(EClass.rnd(Evalue(300) / 3 + 1) + 1);
+				elements.ModExp(300, 8f);
 			}
-		}
-		else if (stamina.value < stamina.max)
-		{
-			stamina.Mod(EClass.rnd(5) + 1);
+			if (EClass.rnd(8) == 0 && mana.value < mana.max)
+			{
+				mana.Mod(EClass.rnd(Evalue(301) / 2 + 1) + 1);
+				elements.ModExp(301, 8f);
+			}
+			if (EClass.rnd(20) == 0 && !IsPC && stamina.value < stamina.max)
+			{
+				stamina.Mod(EClass.rnd(5) + 1);
+			}
 		}
 	}
 

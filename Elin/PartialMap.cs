@@ -464,6 +464,10 @@ public class PartialMap : EClass
 			return null;
 		}
 		PartialMap partial = metaData.partial;
+		if (partial.w <= 0 || partial.h <= 0 || partial.w > 256 || partial.h > 256)
+		{
+			return null;
+		}
 		if (!flag)
 		{
 			partial.path = path;
@@ -475,7 +479,7 @@ public class PartialMap : EClass
 
 	public void _Load()
 	{
-		map = GameIO.LoadFile<Map>(EClass._zone.pathTemp + "map");
+		map = IO.LoadFile<Map>(EClass._zone.pathTemp + "map", compress: false, GameIO.jsReadImport, 268435456);
 		map.Load(EClass._zone.pathTemp, import: false, this);
 		if (map == null)
 		{

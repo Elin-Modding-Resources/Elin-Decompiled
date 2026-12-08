@@ -1,92 +1,53 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Net;
+using System.Linq;
+using System.Threading;
 using Cysharp.Threading.Tasks;
-using Newtonsoft.Json;
-using Newtonsoft.Json.Linq;
+using Steamworks;
 using UnityEngine;
-using UnityEngine.Networking;
 
 public class Net : MonoBehaviour
 {
-	public class ChatLog
+	public class ChatLog : ENet.ChatLog
 	{
-		public string name;
-
-		public string msg;
 	}
 
-	public class BookData
+	public class BookData : ENet.BookData
 	{
-		public string name;
-
-		public string msg;
-
-		public string msg2;
-
-		public string msg3;
-
-		public string msg4;
 	}
 
-	public class VoteLog
+	public class VoteLog : ENet.VoteLog
 	{
-		public string name;
-
-		public int count;
-
-		public int index;
-
-		public int time;
 	}
 
-	public class DownloadMeta
+	public class DownloadMeta : ENet.MapMeta
 	{
-		public string name;
-
-		public string title;
-
-		public string id;
-
-		public string path;
-
-		public string cat;
-
-		public string tag;
-
-		public string date;
-
-		public int version;
-
 		public bool IsValidVersion()
 		{
-			if (!Version.Get(version).IsBelow(EClass.core.versionMoongate))
-			{
-				return Version.Get(version).IsSameOrBelow(EClass.core.version);
-			}
-			return false;
+			return Version.Get(version).IsSameOrBelow(EClass.core.version);
 		}
 	}
 
-	public class DownloadCahce
-	{
-		public Dictionary<string, string> items = new Dictionary<string, string>();
-	}
-
-	public List<ChatLog> chatList;
-
-	public static string urlScript = "http://elin.cloudfree.jp/script/";
-
-	public static string urlBook = urlScript + "book/";
-
-	public static string urlChat = urlScript + "chat/";
-
-	public static string urlVote = urlScript + "vote/";
-
-	public static string urlUpload = urlScript + "uploader/";
+	private const string DefaultUrlV1 = "https://net-static.lafrontier.dev/";
 
 	public static bool isUploading;
+
+	public static bool isSendingBook;
+
+	public static List<DownloadMeta> ownedMaps;
+
+	public static Dictionary<string, (string visited, string rated)> history;
+
+	public static readonly Dictionary<string, DownloadMeta> entered = new Dictionary<string, DownloadMeta>();
+
+	private static bool noSteam;
+
+	private static List<BookData> bottles;
+
+	private static List<BookData> letters;
+
+	private static DateTime bookTime;
 
 	public static bool ShowNetError
 	{
@@ -100,400 +61,634 @@ public class Net : MonoBehaviour
 		}
 	}
 
-	public void ShowVote(string logs)
+	public static bool UseLocalServer
 	{
-		StringReader stringReader = new StringReader(logs);
-		for (string text = stringReader.ReadLine(); text != null; text = stringReader.ReadLine())
+		get
 		{
-			Debug.Log(text);
+			if (Application.isEditor)
+			{
+				return EClass.debug.useLocalNetServer;
+			}
+			return false;
 		}
 	}
 
-	public void ShowChat(string logs)
+	public static int SteamWaitSeconds
 	{
-		foreach (JToken item in (JArray)JsonConvert.DeserializeObject(logs))
+		get
 		{
-			ChatLog chatLog = item.ToObject<ChatLog>();
-			Debug.Log(chatLog.name + "/" + chatLog.msg);
+			if (!EClass.core.config.net.enable || !EClass.core.config.net.sendEvent || BaseCore.IsOffline || noSteam)
+			{
+				return -1;
+			}
+			return ENetAdapter.Instance.SteamWaitSeconds;
 		}
 	}
 
-	public static async UniTask<bool> UploadFile(string id, string password, string name, string title, string path, string idLang, string cat = "Home", string tag = "")
+	public static bool SteamDisabled
 	{
+		get
+		{
+			if (!EClass.core.config.net.enable || !EClass.core.config.net.sendEvent || BaseCore.IsOffline || noSteam || !ENetAdapter.Instance.SteamDisabled)
+			{
+				return false;
+			}
+			RefreshNetFeatures().Forget();
+			return true;
+		}
+	}
+
+	public static bool CanVote
+	{
+		get
+		{
+			if (SteamWaitSeconds >= 0)
+			{
+				return ENetAdapter.Instance.CanVote;
+			}
+			return false;
+		}
+	}
+
+	public static bool CanSendBook
+	{
+		get
+		{
+			if (UGC && !isSendingBook)
+			{
+				if (SteamWaitSeconds != 0)
+				{
+					return SteamDisabled;
+				}
+				return true;
+			}
+			return false;
+		}
+	}
+
+	public static bool UGC
+	{
+		get
+		{
+			if (!EClass.core.version.demo && EClass.core.config.net.enable)
+			{
+				return !EClass.core.config.net.noUGC;
+			}
+			return false;
+		}
+	}
+
+	public static void Init()
+	{
+		isUploading = (isSendingBook = false);
+		string text = null;
+		try
+		{
+			text = ENet.NormalizeUrl(Core.GetElinIni()?.GetKey("net_url"));
+		}
+		catch (Exception message)
+		{
+			Debug.Log(message);
+		}
+		ENetAdapter.Instance.Init(text ?? "https://net-static.lafrontier.dev/");
+		ENetAdapter.Instance.onTicketRequested = GetSteamTicketAsync;
+	}
+
+	private static bool CheckNetResult<T>(ENetResult<T> r)
+	{
+		if (!r.ok && ShowNetError && !r.errorReason.IsEmpty())
+		{
+			EClass.ui.Say(r.errorReason);
+		}
+		return r.ok;
+	}
+
+	public static UniTask RefreshNetFeatures()
+	{
+		if (!EClass.core.config.net.enable)
+		{
+			return UniTask.CompletedTask;
+		}
+		return ENetAdapter.Instance.RefreshNetFeaturesAsync();
+	}
+
+	public static bool IsFeatureEnabled(string f)
+	{
+		if (ENetAdapter.Instance.GetNetFeature(f).on)
+		{
+			return true;
+		}
+		RefreshNetFeatures().Forget();
+		return false;
+	}
+
+	public static string GetNetFeatureDisabledReason(string f)
+	{
+		string item = ENetAdapter.Instance.GetNetFeature(f).reason;
+		if (item == null)
+		{
+			return "net_unavailable".lang();
+		}
+		return "net_unavailableReason".lang(item);
+	}
+
+	private static async UniTask<bool> GetFeatureStatusAsync(string f)
+	{
+		if (!EClass.core.config.net.enable)
+		{
+			return false;
+		}
+		await RefreshNetFeatures();
+		return IsFeatureEnabled(f);
+	}
+
+	public static async UniTask<bool> UploadFileAsync(string id, string name, string title, string path, string idLang, string cat = "Home", string tag = "")
+	{
+		if (!EClass.core.config.net.enable)
+		{
+			return false;
+		}
 		if (isUploading)
 		{
 			EClass.ui.Say("sys_uploadUploading");
 			return false;
 		}
 		EClass.ui.Say("sys_uploadStart");
-		byte[] array;
-		using (FileStream fileStream = File.OpenRead(path))
-		{
-			array = new byte[fileStream.Length];
-			fileStream.Read(array, 0, (int)fileStream.Length);
-		}
-		WWWForm wWWForm = new WWWForm();
-		wWWForm.AddField("mode", 1);
-		wWWForm.AddField("id", id.RemoveNewline());
-		wWWForm.AddField("name", name.RemoveNewline());
-		wWWForm.AddField("title", title.RemoveNewline());
-		wWWForm.AddField("cat", cat);
-		wWWForm.AddField("tag", tag);
-		wWWForm.AddField("idLang", idLang);
-		wWWForm.AddField("password", password);
-		wWWForm.AddField("submit", "Send");
-		wWWForm.AddField("version", EClass.core.version.GetInt().ToString() ?? "");
-		wWWForm.AddBinaryData("file", array, "file.z");
 		isUploading = true;
-		Debug.Log(id);
-		Debug.Log(name);
-		Debug.Log(title);
-		Debug.Log(idLang);
-		Debug.Log(password);
-		Debug.Log(tag);
-		Debug.Log(array.Length);
-		using (UnityWebRequest www = UnityWebRequest.Post(urlUpload + "uploader.php", wWWForm))
+		ENetResult<string> r;
+		try
 		{
-			try
-			{
-				await www.SendWebRequest();
-				Debug.Log(www.result.ToString());
-				Debug.Log(www.downloadHandler.ToString());
-				Debug.Log(www.downloadHandler.text);
-				Debug.Log(www.downloadHandler.text.ToString());
-			}
-			catch (Exception ex)
-			{
-				EClass.ui.Say(ex.Message);
-			}
-			isUploading = false;
-			if (www.result != UnityWebRequest.Result.Success)
-			{
-				EClass.ui.Say((www.responseCode == 401) ? "sys_uploadConflict" : "sys_uploadFail");
-				return false;
-			}
+			byte[] file = File.ReadAllBytes(path);
+			r = await ENetAdapter.Instance.UploadMapAsync(id, name, title, file, idLang, cat, tag, EClass.core.version.GetInt());
 		}
+		catch (Exception ex)
+		{
+			r = ENetResult<string>.SetFailure(0L, ex.Message);
+		}
+		finally
+		{
+			isUploading = false;
+		}
+		Debug.Log(r.code + "/" + r.errorReason + "/" + r.value);
+		if (!CheckNetResult(r))
+		{
+			EClass.ui.Say(GetUploadError(r));
+			return false;
+		}
+		ownedMaps = null;
 		EClass.ui.Say("sys_uploadSuccess");
 		return true;
 	}
 
-	public static async UniTask<FileInfo> DownloadFile(DownloadMeta item, string path, string idLang)
+	private static string GetUploadError(ENetResult<string> r)
 	{
-		string path2 = item.id + ".z";
-		string fullPath = path + path2.SanitizeFileName();
-		DownloadCahce caches = IO.LoadFile<DownloadCahce>(CorePath.ZoneSaveUser + "cache.txt") ?? new DownloadCahce();
-		if (caches.items.TryGetValue(item.id) == item.date.Replace("\"", "") && File.Exists(fullPath))
+		string errorType = r.errorType;
+		if (!(errorType == "feature_disabled"))
 		{
-			Debug.Log("Returning Cache:" + fullPath);
-			return new FileInfo(fullPath);
-		}
-		using UnityWebRequest www = UnityWebRequest.Get(urlUpload + item.path);
-		www.downloadHandler = new DownloadHandlerFile(fullPath);
-		try
-		{
-			await www.SendWebRequest();
-		}
-		catch (Exception ex)
-		{
-			EClass.ui.Say(ex.Message);
-		}
-		FileInfo fileInfo = new FileInfo(fullPath);
-		if (!fileInfo.Exists || www.result != UnityWebRequest.Result.Success)
-		{
-			if (ShowNetError)
+			if (errorType == "quota_reached")
 			{
-				EClass.ui.Say(www.error);
+				return "sys_uploadQuota";
 			}
+			long code = r.code;
+			if ((code == 429 || code == 503) && r.retryAfter > 0)
+			{
+				LayerUploader.nextUpload = Math.Max(LayerUploader.nextUpload, (int)Time.realtimeSinceStartup + r.retryAfter);
+				return "sys_uploadBusy";
+			}
+			switch (r.errorType)
+			{
+			case "too_large":
+				return "sys_uploadTooLarge";
+			case "blocked":
+				return "sys_uploadBlocked";
+			case "login_required":
+				return "sys_uploadAuth";
+			case "meta_mismatch":
+			case "not_a_map":
+				return "sys_uploadInvalid";
+			default:
+				return (r.code == 401 || (r.code == 0L && ENetAdapter.Instance.SteamWaitSeconds != 0)) ? "sys_uploadAuth" : "sys_uploadFail";
+			}
+		}
+		return GetNetFeatureDisabledReason(IsFeatureEnabled("upload") ? "steam" : "upload");
+	}
+
+	public static async UniTask<FileInfo> DownloadFileAsync(DownloadMeta item, string path, CancellationToken ct = default(CancellationToken))
+	{
+		if (!(await GetFeatureStatusAsync("moongate")))
+		{
 			return null;
 		}
-		caches.items[item.id] = item.date;
-		IO.SaveFile(CorePath.ZoneSaveUser + "cache.txt", caches);
-		return fileInfo;
+		ENetResult<FileInfo> r = await ENetAdapter.Instance.DownloadMapAsync(item, path, ct);
+		return CheckNetResult(r) ? r.value : null;
 	}
 
-	public static async UniTask<List<DownloadMeta>> GetFileList(string idLang)
+	public static async UniTask<List<DownloadMeta>> GetFileListAsync(string idLang)
 	{
-		List<DownloadMeta> list = new List<DownloadMeta>();
-		using UnityWebRequest www = UnityWebRequest.Get(urlUpload + "files/" + idLang + "/index.txt");
-		try
+		if (!(await GetFeatureStatusAsync("moongate")))
 		{
-			await www.SendWebRequest();
-		}
-		catch (Exception ex)
-		{
-			EClass.ui.Say(ex.Message);
-		}
-		if (www.result != UnityWebRequest.Result.Success)
-		{
-			if (ShowNetError)
-			{
-				EClass.ui.Say(www.error);
-			}
 			return null;
 		}
-		string[] array = www.downloadHandler.text.SplitNewline();
-		foreach (string obj in array)
-		{
-			string[] array2 = obj.Split(',');
-			if (obj.StartsWith("files") && array2.Length >= 7)
-			{
-				list.Add(new DownloadMeta
-				{
-					path = array2[0],
-					id = WebUtility.HtmlDecode(array2[1]),
-					name = WebUtility.HtmlDecode(array2[2]),
-					title = WebUtility.HtmlDecode(array2[3]),
-					cat = array2[5],
-					date = array2[6].Replace("\"", ""),
-					version = ((array2.Length > 8) ? array2[8].ToInt() : 0),
-					tag = ((array2.Length > 9) ? array2[9] : "")
-				});
-			}
-		}
-		return list;
+		ENetResult<List<DownloadMeta>> r = await ENetAdapter.Instance.GetMapsAsync<DownloadMeta>(idLang);
+		return CheckNetResult(r) ? r.value : null;
 	}
 
-	public static async UniTask<bool> SendVote(int id, string idLang)
+	public static string GetMapCoverUrl(DownloadMeta m, bool thumb)
 	{
-		try
+		if (!EClass.core.config.net.enable || !IsFeatureEnabled("moongate"))
 		{
-			Debug.Log("Start Sending Vote:");
-			WWWForm wWWForm = new WWWForm();
-			wWWForm.AddField("vote", id.ToString() ?? "");
-			wWWForm.AddField("idLang", idLang);
-			wWWForm.AddField("submit", "Send");
-			using UnityWebRequest www = UnityWebRequest.Post(urlVote + "vote.php", wWWForm);
-			await www.SendWebRequest();
-			if (www.result == UnityWebRequest.Result.ConnectionError || www.result == UnityWebRequest.Result.ProtocolError)
-			{
-				if (ShowNetError)
-				{
-					EClass.ui.Say(www.error);
-				}
-				return false;
-			}
-			Debug.Log(www.downloadHandler.text);
-			return true;
+			return null;
 		}
-		catch
+		return ENetAdapter.Instance.GetUrl(thumb ? m.thumb : m.preview);
+	}
+
+	public static async UniTask<bool> GetMyMapsAsync()
+	{
+		if (!(await GetFeatureStatusAsync("moongate")))
 		{
-			return true;
+			return false;
+		}
+		ENetResult<List<DownloadMeta>> r = await ENetAdapter.Instance.GetMyMapsAsync<DownloadMeta>();
+		if (CheckNetResult(r))
+		{
+			ownedMaps = r.value;
+		}
+		return r.ok;
+	}
+
+	public static async UniTask<bool> DeleteMapAsync(DownloadMeta m)
+	{
+		if (!EClass.core.config.net.enable || !IsFeatureEnabled("delete"))
+		{
+			return false;
+		}
+		ENetResult<string> r = await ENetAdapter.Instance.DeleteMapAsync(m.uid);
+		if (!CheckNetResult(r))
+		{
+			EClass.ui.Say(GetMapError(r));
+			return false;
+		}
+		m.purgeAt = r.value;
+		EClass.ui.Say("sys_mapDeleted".lang(LayerMoongate.FormatDate(LayerMoongate.ParseDate(r.value))));
+		return true;
+	}
+
+	public static async UniTask<bool> RestoreMapAsync(DownloadMeta m)
+	{
+		if (!EClass.core.config.net.enable || !IsFeatureEnabled("delete"))
+		{
+			return false;
+		}
+		ENetResult<string> r = await ENetAdapter.Instance.RestoreMap(m.uid);
+		if (!CheckNetResult(r))
+		{
+			EClass.ui.Say(GetMapError(r));
+			return false;
+		}
+		m.purgeAt = null;
+		EClass.ui.Say("sys_mapRestored");
+		return true;
+	}
+
+	private static string GetMapError(ENetResult<string> r)
+	{
+		switch (r.errorType)
+		{
+		case "feature_disabled":
+			return GetNetFeatureDisabledReason(IsFeatureEnabled("delete") ? "steam" : "delete");
+		case "quota_reached":
+			return "sys_uploadQuota";
+		case "deleted":
+			return "sys_mapGone";
+		default:
+		{
+			long code = r.code;
+			return ((code == 429 || code == 503) && r.retryAfter > 0) ? "sys_uploadBusy" : "sys_mapFail";
+		}
 		}
 	}
 
-	public static async UniTask<List<VoteLog>> GetVote(string idLang)
+	public static (string visited, string rated) GetRating(string uid)
 	{
-		List<VoteLog> list = new List<VoteLog>();
+		return history?.TryGetValue(uid) ?? default((string, string));
+	}
+
+	private static void SayErrorReason<T>(ENetResult<T> r)
+	{
+		if (r.code == 429)
+		{
+			EClass.ui.Say("sys_uploadBusy");
+		}
+		else
+		{
+			CheckNetResult(r);
+		}
+	}
+
+	public static async UniTask<bool> GetMapHistoryAsync(bool start = true)
+	{
+		if (SteamWaitSeconds != 0 || !IsFeatureEnabled("like"))
+		{
+			return false;
+		}
+		ENetResult<Dictionary<string, (string, string)>> r = await ENetAdapter.Instance.GetHistoryAsync(start);
+		if (r.ok)
+		{
+			history = r.value;
+		}
+		else if (start)
+		{
+			SayErrorReason(r);
+		}
+		return r.ok;
+	}
+
+	public static async UniTask<bool> SetMapLikedAsync(DownloadMeta m, bool like)
+	{
+		bool flag = SteamWaitSeconds < 0 || !IsFeatureEnabled("like");
+		if (!flag)
+		{
+			bool flag2 = history == null;
+			if (flag2)
+			{
+				flag2 = !(await GetMapHistoryAsync());
+			}
+			flag = flag2;
+		}
+		if (flag)
+		{
+			return false;
+		}
+		(string, string) rating = GetRating(m.uid);
+		var (visited, _) = rating;
+		if (rating.Item2 != null == like)
+		{
+			return true;
+		}
+		if (like && visited == null && !entered.ContainsKey(m.uid))
+		{
+			EClass.ui.Say("moongate_like_visit_first");
+			return false;
+		}
+		ENetResult<string> r = await ENetAdapter.Instance.SetMapLiked(m.uid, like);
+		if (!r.ok)
+		{
+			SayErrorReason(r);
+			return false;
+		}
+		string text = DateTime.UtcNow.ToString("o");
+		m.likes = Math.Max(0L, m.likes + (like ? 1 : (-1)));
+		history[m.uid] = (visited ?? text, like ? text : null);
+		return true;
+	}
+
+	public static async UniTaskVoid SetMapVisitedAsync(DownloadMeta m)
+	{
+		if (!m.uid.IsEmpty())
+		{
+			entered[m.uid] = m;
+			if (EClass.core.config.net.enable && EClass.core.config.net.sendEvent && IsFeatureEnabled("moongate") && CheckNetResult(await ENetAdapter.Instance.SetMapVisited(m.uid)) && history != null)
+			{
+				history[m.uid] = (DateTime.UtcNow.ToString("o"), GetRating(m.uid).rated);
+			}
+		}
+	}
+
+	private static async UniTask<(string, Action)> GetSteamTicketAsync()
+	{
+		if (BaseCore.IsOffline || noSteam)
+		{
+			return default((string, Action));
+		}
+		HAuthTicket h = HAuthTicket.Invalid;
+		string hex = null;
+		bool done = false;
+		using (Callback<GetTicketForWebApiResponse_t>.Create(delegate(GetTicketForWebApiResponse_t r)
+		{
+			if (!(r.m_hAuthTicket != h))
+			{
+				done = true;
+				if (r.m_eResult == EResult.k_EResultOK && r.m_cubTicket > 0)
+				{
+					hex = BitConverter.ToString(r.m_rgubTicket, 0, Math.Min(r.m_cubTicket, r.m_rgubTicket.Length)).Replace("-", "");
+				}
+			}
+		}))
+		{
+			try
+			{
+				h = SteamUser.GetAuthTicketForWebApi("elin-net");
+			}
+			catch (Exception arg)
+			{
+				Debug.LogError($"#net failed to get steam auth ticket\n{arg}");
+				noSteam = true;
+				return default((string, Action));
+			}
+			if (h == HAuthTicket.Invalid)
+			{
+				return default((string, Action));
+			}
+			float t = Time.realtimeSinceStartup;
+			while (!done && Time.realtimeSinceStartup - t < 10f)
+			{
+				await UniTask.Yield();
+			}
+		}
+		if (hex != null)
+		{
+			return (hex, Cancel);
+		}
+		Cancel();
+		return default((string, Action));
+		void Cancel()
+		{
+			try
+			{
+				SteamUser.CancelAuthTicket(h);
+			}
+			catch (Exception arg2)
+			{
+				Debug.LogError($"#net failed to cancel steam auth ticket\n{arg2}");
+			}
+		}
+	}
+
+	public static async UniTask<bool> SendVoteAsync(int index)
+	{
+		bool flag = SteamWaitSeconds >= 0;
+		if (flag)
+		{
+			flag = CheckNetResult(await ENetAdapter.Instance.SendVoteAsync(index));
+		}
+		return flag;
+	}
+
+	public static async UniTask<List<VoteLog>> GetVoteAsync(string idLang)
+	{
+		if (!(await GetFeatureStatusAsync("vote")))
+		{
+			return new List<VoteLog>();
+		}
+		ENetResult<List<VoteLog>> r = await ENetAdapter.Instance.GetVoteAsync<VoteLog>(idLang);
+		if (!CheckNetResult(r))
+		{
+			return new List<VoteLog>();
+		}
+		return r.value;
+	}
+
+	public static async UniTask<bool> SendChatAsync(string name, string msg, ChatCategory cat, string idLang)
+	{
+		if (EClass.core.version.demo || SteamWaitSeconds < 0 || !IsFeatureEnabled("chat"))
+		{
+			return false;
+		}
+		string lang = (EClass.debug.enable ? "DEBUG" : idLang);
+		return CheckNetResult(await ENetAdapter.Instance.SendChat(name, msg, cat.ToString(), lang));
+	}
+
+	public static async UniTask<List<ChatLog>> GetChatAsync(string idLang)
+	{
+		if (!(await GetFeatureStatusAsync("chat")))
+		{
+			return null;
+		}
+		string lang = (EClass.debug.enable ? "DEBUG" : idLang);
+		ENetResult<List<ChatLog>> eNetResult = await ENetAdapter.Instance.GetChatAsync<ChatLog>(lang);
+		if (!eNetResult.ok)
+		{
+			return null;
+		}
+		foreach (ChatLog item in eNetResult.value)
+		{
+			item.msg = item.msg.ToTitleCase();
+		}
+		return eNetResult.value;
+	}
+
+	public static string GetBookDisabledReason()
+	{
+		if (IsFeatureEnabled("book"))
+		{
+			if (!SteamDisabled)
+			{
+				return null;
+			}
+			return GetNetFeatureDisabledReason("steam");
+		}
+		return GetNetFeatureDisabledReason("book");
+	}
+
+	public static async UniTask<string> SendBookAsync(string name, string msg, BookCategory cat, string idLang)
+	{
+		string key = ((cat == BookCategory.Letter) ? "letter" : "bottle");
+		if (EClass.core.version.demo)
+		{
+			return (key + "_fail").lang();
+		}
+		string bookDisabledReason = GetBookDisabledReason();
+		if (bookDisabledReason != null)
+		{
+			return bookDisabledReason;
+		}
+		if (SteamWaitSeconds < 0)
+		{
+			return (key + "_fail").lang();
+		}
+		string lang = (EClass.debug.enable ? "DEBUG" : idLang);
+		Game lastGame = EClass.game;
+		isSendingBook = true;
+		ENetResult<string> r;
 		try
 		{
-			string uri = string.Format(urlVote + "logs/data_{0}.txt", idLang);
-			using UnityWebRequest www = UnityWebRequest.Get(uri);
-			await www.SendWebRequest();
-			if (www.result == UnityWebRequest.Result.ConnectionError || www.result == UnityWebRequest.Result.ProtocolError)
+			r = await ENetAdapter.Instance.SendBook(name, msg, cat.ToString(), lang);
+		}
+		finally
+		{
+			isSendingBook = false;
+		}
+		if (!CheckNetResult(r))
+		{
+			return GetBookError(r, key);
+		}
+		if (lastGame != null && EClass.game == lastGame && !r.value.IsEmpty() && !UseLocalServer)
+		{
+			EClass.player.netBooks.Add(r.value);
+		}
+		return null;
+	}
+
+	private static string GetBookError(ENetResult<string> r, string key)
+	{
+		string errorType = r.errorType;
+		if (!(errorType == "feature_disabled"))
+		{
+			if (errorType == "quota_reached")
 			{
-				if (ShowNetError)
-				{
-					EClass.ui.Say(www.error);
-				}
+				return (key + "_full").lang();
+			}
+			return (key + ((r.code == 429 && SteamWaitSeconds == 0) ? "_wait" : "_fail")).lang();
+		}
+		return GetNetFeatureDisabledReason(IsFeatureEnabled("book") ? "steam" : "book");
+	}
+
+	public static async UniTask<List<BookData>> GetBookAsync(string idLang)
+	{
+		if (!(await GetFeatureStatusAsync("book")))
+		{
+			return null;
+		}
+		string lang = (EClass.debug.enable ? "DEBUG" : idLang);
+		ENetResult<List<BookData>> eNetResult = await ENetAdapter.Instance.GetBookAsync<BookData>(lang);
+		if (!eNetResult.ok)
+		{
+			return null;
+		}
+		foreach (BookData item in eNetResult.value)
+		{
+			item.msg = item.msg.ToTitleCase();
+		}
+		return eNetResult.value;
+	}
+
+	public static async UniTaskVoid RefreshBooksAsync()
+	{
+		if (!UGC)
+		{
+			return;
+		}
+		RefreshNetFeatures().Forget();
+		if (DateTime.UtcNow < bookTime)
+		{
+			return;
+		}
+		bookTime = DateTime.UtcNow.AddMinutes(5.0);
+		List<BookData> list = await GetBookAsync(Lang.langCode);
+		if (list != null)
+		{
+			list.RemoveAll((BookData b) => b.msg.IsEmpty() || b.id.IsEmpty());
+			bottles = list.FindAll((BookData b) => b.cat == "Bottle");
+			letters = list.FindAll((BookData b) => b.cat == "Letter");
+			if (UseLocalServer)
+			{
+				bookTime = DateTime.UtcNow.AddSeconds(10.0);
 			}
 			else
 			{
-				StringReader stringReader = new StringReader(www.downloadHandler.text);
-				int num = 0;
-				for (string text = stringReader.ReadLine(); text != null; text = stringReader.ReadLine())
-				{
-					string[] array = text.Split(',');
-					if (num == 0)
-					{
-						list.Add(new VoteLog
-						{
-							name = array[0].Replace("\"", ""),
-							time = array[2].ToInt(),
-							index = num
-						});
-					}
-					else
-					{
-						list.Add(new VoteLog
-						{
-							name = array[0].Replace("\"", ""),
-							count = array[1].ToInt(),
-							index = num
-						});
-					}
-					num++;
-				}
+				bookTime = DateTime.UtcNow.AddHours(1.0);
 			}
-			return list;
-		}
-		catch
-		{
-			return list;
 		}
 	}
 
-	public static async UniTask<bool> SendChat(string name, string msg, ChatCategory cat, string idLang)
+	public static BookData GetRandomBook(BookCategory cat)
 	{
-		if (EClass.core.version.demo)
+		RefreshBooksAsync().Forget();
+		List<BookData> list = ((cat == BookCategory.Letter) ? letters : bottles);
+		if (EClass.game == null || !UGC || !IsFeatureEnabled("book"))
 		{
-			return false;
+			return null;
 		}
-		if (!EClass.core.config.net.enable || !EClass.core.config.net.sendEvent)
-		{
-			return false;
-		}
-		try
-		{
-			if (EClass.debug.enable)
-			{
-				idLang = "DEBUG";
-			}
-			Debug.Log("Start Sending Text:");
-			WWWForm wWWForm = new WWWForm();
-			wWWForm.AddField("submit", "Send");
-			wWWForm.AddField("name", name);
-			wWWForm.AddField("msg", msg);
-			wWWForm.AddField("cat", cat.ToString());
-			wWWForm.AddField("idLang", idLang);
-			try
-			{
-				using UnityWebRequest www = UnityWebRequest.Post(urlChat + "chat.php", wWWForm);
-				await www.SendWebRequest();
-				if (www.result == UnityWebRequest.Result.ConnectionError || www.result == UnityWebRequest.Result.ProtocolError)
-				{
-					if (ShowNetError)
-					{
-						EClass.ui.Say(www.error);
-					}
-					return false;
-				}
-				Debug.Log(www.downloadHandler.text);
-				return true;
-			}
-			catch
-			{
-			}
-		}
-		catch
-		{
-		}
-		return false;
-	}
-
-	public static async UniTask<List<ChatLog>> GetChat(ChatCategory cat, string idLang)
-	{
-		List<ChatLog> list = new List<ChatLog>();
-		try
-		{
-			if (EClass.debug.enable)
-			{
-				idLang = "DEBUG";
-			}
-			string uri = string.Format(urlChat + "logs/all_{0}.json", idLang);
-			using UnityWebRequest www = UnityWebRequest.Get(uri);
-			await www.SendWebRequest();
-			if (www.result == UnityWebRequest.Result.ConnectionError || www.result == UnityWebRequest.Result.ProtocolError)
-			{
-				return null;
-			}
-			Debug.Log("Download Chat Logs: Success");
-			foreach (JToken item in (JArray)JsonConvert.DeserializeObject(www.downloadHandler.text))
-			{
-				list.Add(item.ToObject<ChatLog>());
-			}
-			foreach (ChatLog item2 in list)
-			{
-				item2.msg = WebUtility.HtmlDecode(item2.msg).Replace("\n", "").Replace("\r", "")
-					.ToTitleCase();
-			}
-			list.Reverse();
-			return list;
-		}
-		catch
-		{
-			return list;
-		}
-	}
-
-	public static async UniTask<bool> SendBook(string name, string msg, BookCategory cat, string idLang, string msg2, string msg3, string msg4)
-	{
-		if (EClass.core.version.demo)
-		{
-			return false;
-		}
-		try
-		{
-			if (EClass.debug.enable)
-			{
-				idLang = "DEBUG";
-			}
-			Debug.Log("Start Sending Book:");
-			WWWForm wWWForm = new WWWForm();
-			wWWForm.AddField("submit", "Send");
-			wWWForm.AddField("name", name);
-			wWWForm.AddField("msg", msg);
-			wWWForm.AddField("cat", cat.ToString());
-			wWWForm.AddField("idLang", idLang);
-			wWWForm.AddField("msg2", msg2);
-			wWWForm.AddField("msg3", msg3);
-			wWWForm.AddField("msg4", msg4);
-			try
-			{
-				using UnityWebRequest www = UnityWebRequest.Post(urlBook + "book.php", wWWForm);
-				await www.SendWebRequest();
-				if (www.result == UnityWebRequest.Result.ConnectionError || www.result == UnityWebRequest.Result.ProtocolError)
-				{
-					if (ShowNetError)
-					{
-						EClass.ui.Say(www.error);
-					}
-					return false;
-				}
-				Debug.Log(www.downloadHandler.text);
-				return true;
-			}
-			catch
-			{
-			}
-		}
-		catch
-		{
-		}
-		return false;
-	}
-
-	public static async UniTask<List<BookData>> GetBook(BookCategory cat, string idLang)
-	{
-		List<BookData> list = new List<BookData>();
-		try
-		{
-			if (EClass.debug.enable)
-			{
-				idLang = "DEBUG";
-			}
-			string uri = string.Format(urlBook + "logs/all_{0}.json", idLang);
-			using UnityWebRequest www = UnityWebRequest.Get(uri);
-			await www.SendWebRequest();
-			if (www.result == UnityWebRequest.Result.ConnectionError || www.result == UnityWebRequest.Result.ProtocolError)
-			{
-				return null;
-			}
-			Debug.Log("Download Book: Success");
-			foreach (JToken item in (JArray)JsonConvert.DeserializeObject(www.downloadHandler.text))
-			{
-				list.Add(item.ToObject<BookData>());
-			}
-			foreach (BookData item2 in list)
-			{
-				item2.msg = item2.msg.Replace("\n", "").Replace("\r", "").Replace("&quot;", "\"")
-					.ToTitleCase();
-			}
-			list.Reverse();
-			return list;
-		}
-		catch
-		{
-			return list;
-		}
+		return list?.Where((BookData b) => !EClass.player.netBooks.Contains(b.id)).RandomItem();
 	}
 }

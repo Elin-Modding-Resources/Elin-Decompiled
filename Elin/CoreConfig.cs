@@ -432,6 +432,8 @@ public class CoreConfig : EClass
 		public bool password;
 
 		public bool noAdult;
+
+		public bool noUGC;
 	}
 
 	[Serializable]

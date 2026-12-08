@@ -144,7 +144,7 @@ public class Core : BaseCore
 		LayerDrama.haltPlaylist = false;
 		LayerDrama.keepBGM = false;
 		BaseModManager.isInitialized = false;
-		Net.isUploading = false;
+		Net.Init();
 		MapPiece.initialized = false;
 		ActPlan.warning = false;
 		Game.isPaused = false;
@@ -796,7 +796,6 @@ public class Core : BaseCore
 	public static IniData GetElinIni()
 	{
 		string pathIni = CorePath.PathIni;
-		string ie = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
 		try
 		{
 			FileIniDataParser fileIniDataParser = new FileIniDataParser();
@@ -804,18 +803,7 @@ public class Core : BaseCore
 			{
 				File.CreateText(pathIni).Close();
 			}
-			IniData iniData = fileIniDataParser.ReadFile(pathIni, Encoding.UTF8);
-			if (iniData.GetKey("pass").IsEmpty())
-			{
-				string text = "";
-				for (int i = 0; i < 4; i++)
-				{
-					text += ie.RandomItem();
-				}
-				iniData.Global["pass"] = text;
-				fileIniDataParser.WriteFile(pathIni, iniData);
-			}
-			return iniData;
+			return fileIniDataParser.ReadFile(pathIni, Encoding.UTF8);
 		}
 		catch (Exception message)
 		{

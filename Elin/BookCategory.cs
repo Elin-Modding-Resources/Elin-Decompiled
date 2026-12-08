@@ -1,5 +1,6 @@
 public enum BookCategory
 {
 	Bottle,
-	Book
+	Book,
+	Letter
 }

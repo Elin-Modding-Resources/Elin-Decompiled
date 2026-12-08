@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 
 public class ActEffect : EClass
@@ -3333,7 +3334,7 @@ public class ActEffect : EClass
 						EClass._zone.AddCard(thing, EClass.pc.pos);
 					}
 					netMsg = netMsg + Lang.space + GameLang.Parse("wishNet".langGame(), Msg.IsThirdPerson(thing), Msg.GetName(thing).ToTitleCase());
-					Net.SendChat(name, netMsg, ChatCategory.Wish, Lang.langCode);
+					Net.SendChatAsync(name, netMsg, ChatCategory.Wish, Lang.langCode).Forget();
 					Msg.Say("dropReward");
 				}
 			});
@@ -3341,7 +3342,7 @@ public class ActEffect : EClass
 		if (list.Count == 0)
 		{
 			netMsg = netMsg + Lang.space + "wishFail".langGame();
-			Net.SendChat(name, netMsg, ChatCategory.Wish, Lang.langCode);
+			Net.SendChatAsync(name, netMsg, ChatCategory.Wish, Lang.langCode).Forget();
 			Msg.Say("wishFail");
 			return false;
 		}

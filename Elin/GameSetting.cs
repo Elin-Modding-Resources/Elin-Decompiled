@@ -24,9 +24,39 @@ public class GameSetting : ScriptableObject
 	[Serializable]
 	public class UISetting
 	{
+		[Serializable]
+		public class OrbitColor
+		{
+			[Serializable]
+			public class COLOR
+			{
+				public Color HP;
+
+				public Color BGHP;
+
+				public Color MP;
+
+				public Color BGMP;
+			}
+
+			public COLOR ally;
+
+			public COLOR enemy;
+
+			public COLOR neutral;
+
+			public COLOR pet;
+
+			public Color HPPet;
+
+			public Color BGHPPet;
+		}
+
 		public List<Widget.Meta> widgetMetas;
 
 		public List<Vector2> iconSizes;
+
+		public OrbitColor orbitColor;
 	}
 
 	[Serializable]

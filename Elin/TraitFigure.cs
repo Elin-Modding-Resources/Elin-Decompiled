@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -84,19 +86,36 @@ public class TraitFigure : Trait
 
 	public override void TrySetAct(ActPlan p)
 	{
-		if (p.input != ActInput.AllAction || source == null || source.tiles.Length <= 1)
+		if (p.input != ActInput.AllAction || source == null)
+		{
+			return;
+		}
+		CardRow row = source;
+		List<int> types = (from g in Enumerable.Range(0, row.tiles.Length).GroupBy(GetSprite)
+			select g.First()).ToList();
+		if (types.Count <= 1)
 		{
 			return;
 		}
 		p.TrySetAct("actChangeType", delegate
 		{
 			UIContextMenu uIContextMenu = EClass.ui.CreateContextMenuInteraction();
-			uIContextMenu.AddSlider("actChangeType", (float a) => a.ToString() ?? "", owner.refVal, delegate(float b)
+			(int, string) s = GetSprite(owner.refVal % row.tiles.Length);
+			uIContextMenu.AddSlider("actChangeType", (float a) => a.ToString() ?? "", types.FindIndex(delegate(int i)
 			{
-				owner.refVal = (int)b;
-			}, 0f, source.tiles.Length - 1, isInt: true);
+				(int, string) tuple = GetSprite(i);
+				(int, string) tuple2 = s;
+				return tuple.Item1 == tuple2.Item1 && tuple.Item2 == tuple2.Item2;
+			}), delegate(float b)
+			{
+				owner.refVal = types[(int)b];
+			}, 0f, types.Count - 1, isInt: true);
 			uIContextMenu.Show();
 			return false;
 		}, owner);
+		(int, string) GetSprite(int i)
+		{
+			return ((row._tiles.Length != 0) ? row.tiles[i] : 0, row.GetSpriteData(0, i, snow: false)?.path);
+		}
 	}
 }

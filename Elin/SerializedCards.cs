@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json;
@@ -562,10 +563,24 @@ public class SerializedCards : EClass
 		bool isUserZone = EClass._zone.IsUserZone;
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		Dictionary<int, int> dictionary2 = new Dictionary<int, int>();
+		int num = 0;
 		importedCards.Clear();
+		cards.RemoveAll(delegate(Data d)
+		{
+			if ((d?.ints?.Length).GetValueOrDefault() >= 20)
+			{
+				string[] strs = d.strs;
+				return ((strs != null) ? strs.Length : 0) < 10;
+			}
+			return true;
+		});
+		if (isUserZone && cards.Count > 0)
+		{
+			Debug.Log("#import lv:" + cards.Max((Data d) => (d.ints.Length > 22) ? d.lv : 0) + " encLv:" + cards.Max((Data d) => (d.ints.Length > 22) ? d.encLv : 0));
+		}
 		foreach (Data card4 in cards)
 		{
-			int num = card4.dir;
+			int num2 = card4.dir;
 			Point point = new Point(card4.x, card4.z);
 			int index = point.index;
 			if (partial != null)
@@ -574,32 +589,32 @@ public class SerializedCards : EClass
 				{
 					continue;
 				}
-				num -= partial.dir;
-				int num2 = point.x - partial.offsetX;
-				int num3 = point.z - partial.offsetZ;
+				num2 -= partial.dir;
+				int num3 = point.x - partial.offsetX;
+				int num4 = point.z - partial.offsetZ;
 				switch (partial.dir)
 				{
 				case 1:
 				{
-					int num5 = num2;
-					num2 = num3;
-					num3 = -num5;
+					int num6 = num3;
+					num3 = num4;
+					num4 = -num6;
 					break;
 				}
 				case 2:
-					num2 = -num2;
 					num3 = -num3;
+					num4 = -num4;
 					break;
 				case 3:
 				{
-					int num4 = num2;
-					num2 = -num3;
-					num3 = num4;
+					int num5 = num3;
+					num3 = -num4;
+					num4 = num5;
 					break;
 				}
 				}
-				point.x = num2 + partial.destX;
-				point.z = num3 + partial.destZ;
+				point.x = num3 + partial.destX;
+				point.z = num4 + partial.destZ;
 				if (!partial.validPoints.Contains(point.index) || !point.IsValid)
 				{
 					continue;
@@ -700,7 +715,7 @@ public class SerializedCards : EClass
 					continue;
 				}
 				card2 = CharaGen.Create(text);
-				if (card4.ints.Length > 20)
+				if (card4.ints.Length > 22)
 				{
 					if (isUserZone)
 					{
@@ -757,12 +772,12 @@ public class SerializedCards : EClass
 					dictionary2[index] = ClassExtension.TryGetValue<int, int>((IDictionary<int, int>)dictionary2, index, 0) + 1;
 				}
 			}
-			if (num < 0)
+			if (num2 < 0)
 			{
-				num = Mathf.Abs(card2.sourceCard.tiles.Length + num);
+				num2 = Mathf.Abs(card2.sourceCard.tiles.Length + num2);
 			}
 			card2.pos = point;
-			card2.dir = num;
+			card2.dir = num2;
 			card2._bits1.SetInt(card4.bits1);
 			card2._bits2.SetInt(card4.bits2);
 			card2.isPlayerCreation = true;
@@ -789,11 +804,29 @@ public class SerializedCards : EClass
 			{
 				card2.mapObj.Remove(2);
 			}
+			if (isUserZone && card2.mapObj != null)
+			{
+				foreach (int item2 in card2.mapObj.Keys.ToList())
+				{
+					try
+					{
+						JsonConvert.SerializeObject(card2.mapObj[item2], GameIO.jsWriteGame);
+					}
+					catch (Exception ex)
+					{
+						card2.mapObj.Remove(item2);
+						if (num++ < 100)
+						{
+							Debug.Log("#import obj:" + card2.id + "/" + item2 + " " + ex.Message);
+						}
+					}
+				}
+			}
 			if (card4.cstr != null)
 			{
-				foreach (KeyValuePair<int, string> item2 in card4.cstr)
+				foreach (KeyValuePair<int, string> item3 in card4.cstr)
 				{
-					card2.SetStr(item2.Key, item2.Value);
+					card2.SetStr(item3.Key, item3.Value);
 				}
 			}
 			if (card2.freePos)
@@ -847,7 +880,7 @@ public class SerializedCards : EClass
 						card2.c_lockLv = 1;
 					}
 				}
-				if (card4.ints.Length > 20 && card4.encLv != 0)
+				if (card4.ints.Length > 22 && card4.encLv != 0)
 				{
 					card2.SetEncLv(card4.encLv);
 				}
@@ -862,7 +895,10 @@ public class SerializedCards : EClass
 						card2.SetStr(31, card4.idTeleport);
 					}
 				}
-				card2.c_IDTState = card4.idtState;
+				if (card4.ints.Length > 23)
+				{
+					card2.c_IDTState = card4.idtState;
+				}
 			}
 			else if (card2.trait is TraitMannequin)
 			{

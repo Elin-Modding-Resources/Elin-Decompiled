@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -73,8 +74,8 @@ public class LayerNewspaper : ELayer
 		int luck = (int)ELayer.world.dayData.luck;
 		textFortune.text = "news_tellLuck".lang(Lang.GetList("dayLuck")[luck], Lang.GetList("dayLuck2")[luck]);
 		RefreshAD();
-		RefreshChat();
-		RefreshVote();
+		RefreshChat().Forget();
+		RefreshVote().Forget();
 		RefreshWeather();
 		RefreshNews();
 		RefreshPage();
@@ -189,10 +190,22 @@ public class LayerNewspaper : ELayer
 		Rand.SetSeed();
 	}
 
-	public async void RefreshChat()
+	public async UniTaskVoid RefreshChat()
 	{
-		List<Net.ChatLog> logs = await Net.GetChat(ChatCategory.Test, Lang.langCode);
-		if (isDestroyed || logs.Count == 0)
+		List<Net.ChatLog> logs = await Net.GetChatAsync(Lang.langCode);
+		if (isDestroyed)
+		{
+			return;
+		}
+		if (!ELayer.config.net.enable)
+		{
+			listChat.GetComponentInChildren<UIText>().SetLang("net_disabled");
+		}
+		else if (!Net.IsFeatureEnabled("chat"))
+		{
+			listChat.GetComponentInChildren<UIText>().SetText(Net.GetNetFeatureDisabledReason("chat"));
+		}
+		if (logs == null || logs.Count == 0)
 		{
 			return;
 		}
@@ -213,34 +226,70 @@ public class LayerNewspaper : ELayer
 		listChat.List();
 	}
 
-	public async void RefreshVote()
+	public async UniTaskVoid RefreshVote()
 	{
-		List<Net.VoteLog> logs = await Net.GetVote(Lang.langCode);
-		if (isDestroyed || logs.Count == 0)
+		List<Net.VoteLog> logs = await Net.GetVoteAsync(Lang.langCode);
+		if (isDestroyed)
 		{
 			return;
 		}
+		if (ELayer.config.net.enable && !Net.IsFeatureEnabled("vote"))
+		{
+			textVote.SetText(Net.GetNetFeatureDisabledReason("vote"));
+			textVoteRemaining.SetText("");
+			return;
+		}
+		if (logs.Count == 0)
+		{
+			textVote.transform.parent.SetActive(enable: false);
+			return;
+		}
 		textVote.SetText(logs[0].name.StripBrackets());
-		int num = (int)DateTime.UtcNow.Subtract(new DateTime(1970, 1, 1)).TotalSeconds;
+		int num = (int)(DateTime.UtcNow - new DateTime(1970, 1, 1)).TotalSeconds;
 		int num2 = (logs[0].time - num) / 60 / 60 / 24;
 		textVoteRemaining.SetText("news_voteLeft".lang(num2.ToString() ?? ""));
 		logs.RemoveAt(0);
 		logs.Sort((Net.VoteLog a, Net.VoteLog b) => b.count - a.count);
+		bool voting = false;
 		listVote.callbacks = new UIList.Callback<Net.VoteLog, UIItem>
 		{
 			onInstantiate = delegate(Net.VoteLog a, UIItem b)
 			{
 				b.text1.SetText(a.name);
 				b.text2.SetText(a.count.ToString() ?? "");
-				b.button1.SetOnClick(delegate
+				b.button1.SetActive(Net.CanVote);
+				b.button1.SetOnClick(async delegate
 				{
-					SE.Click();
-					Net.SendVote(a.index, Lang.langCode);
-					a.count++;
-					b.text2.SetText(a.count.ToString() ?? "");
-					foreach (UIList.ButtonPair button in listVote.buttons)
+					if (!voting)
 					{
-						(button.component as UIItem).button1.SetActive(enable: false);
+						voting = true;
+						SE.Click();
+						bool flag = await Net.SendVoteAsync(a.index);
+						if (!isDestroyed)
+						{
+							if (flag)
+							{
+								a.count++;
+								b.text2.SetText(a.count.ToString() ?? "");
+							}
+							else if (!Net.IsFeatureEnabled("vote"))
+							{
+								ELayer.ui.Say(Net.GetNetFeatureDisabledReason("vote"));
+							}
+							else
+							{
+								if (Net.CanVote)
+								{
+									voting = false;
+									return;
+								}
+								ELayer.ui.Say("sys_cantVote");
+							}
+							foreach (UIList.ButtonPair button in listVote.buttons)
+							{
+								(button.component as UIItem)?.button1.SetActive(enable: false);
+							}
+						}
 					}
 				});
 			},

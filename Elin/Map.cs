@@ -620,12 +620,16 @@ public class Map : MapBounds, IPathfindGrid
 
 	private int[] ReadCellIds(string file, string s, int size, int width)
 	{
+		if (width != 1 && width != 2 && width != 4)
+		{
+			return null;
+		}
 		byte[] array = IO.ReadLZ4(file, size * width, compression);
 		if (array == null)
 		{
 			return null;
 		}
-		if ((width != 1 && width != 2 && width != 4) || array.Length != (long)size * (long)width)
+		if (array.Length != size * width)
 		{
 			Debug.Log("Couldn't load:" + s);
 			return null;
@@ -657,7 +661,7 @@ public class Map : MapBounds, IPathfindGrid
 		}
 		int size = num * num2;
 		cells = new Cell[num, num2];
-		if (bounds.maxX == 0)
+		if (bounds.maxX == 0 || (partial == null && (bounds.x < 0 || bounds.z < 0 || bounds.maxX >= num || bounds.maxZ >= num2 || bounds.x > bounds.maxX || bounds.z > bounds.maxZ)))
 		{
 			bounds.SetBounds(0, 0, num - 1, num2 - 1);
 		}
@@ -787,10 +791,13 @@ public class Map : MapBounds, IPathfindGrid
 			int key = cellEffect.Key;
 			int num4 = key % Size;
 			int num5 = key / Size;
-			cells[num4, num5].effect = cellEffect.Value;
-			if (cellEffect.Value.IsFire)
+			if (num4 >= 0 && num5 >= 0 && num4 < num && num5 < num2)
 			{
-				effectManager.GetOrCreate(new Point(num4, num5));
+				cells[num4, num5].effect = cellEffect.Value;
+				if (cellEffect.Value.IsFire)
+				{
+					effectManager.GetOrCreate(new Point(num4, num5));
+				}
 			}
 		}
 		cellEffects.Clear();
@@ -856,12 +863,12 @@ public class Map : MapBounds, IPathfindGrid
 		{
 			using ZipFile zipFile = ZipFile.Read(pathZip);
 			ZipEntry zipEntry = zipFile["meta"];
-			if (zipEntry != null)
+			if (zipEntry != null && zipEntry.UncompressedSize < 1048576)
 			{
 				using (MemoryStream stream = new MemoryStream())
 				{
 					zipEntry.Extract(stream);
-					MapMetaData mapMetaData = IO.LoadStreamJson<MapMetaData>(stream);
+					MapMetaData mapMetaData = IO.LoadStreamJson<MapMetaData>(stream, GameIO.jsReadImport);
 					mapMetaData.path = pathZip;
 					return mapMetaData;
 				}
@@ -880,17 +887,13 @@ public class Map : MapBounds, IPathfindGrid
 	public static void UpdateMetaData(string pathZip, PartialMap partial = null)
 	{
 		IO.CreateTempDirectory();
-		ZipFile zipFile = ZipFile.Read(pathZip);
-		zipFile.ExtractExistingFile = ExtractExistingFileAction.OverwriteSilently;
-		zipFile.ExtractAll(IO.TempPath);
-		zipFile.Dispose();
+		IO.ExtractZip(pathZip, IO.TempPath, 1073741824L);
 		EClass._map.ExportMetaData(IO.TempPath + "/", Path.GetFileNameWithoutExtension(pathZip), partial);
-		using (zipFile = new ZipFile())
+		using (ZipFile zipFile = new ZipFile())
 		{
 			zipFile.ExtractExistingFile = ExtractExistingFileAction.OverwriteSilently;
 			zipFile.AddDirectory(IO.TempPath);
 			zipFile.Save(pathZip);
-			zipFile.Dispose();
 		}
 		IO.DeleteTempDirectory();
 	}

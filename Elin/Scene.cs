@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using CreativeSpore.SuperTilemapEditor;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -218,6 +219,7 @@ public class Scene : EMono
 		case Mode.StartGame:
 			EMono.ui.RemoveLayer<LayerTitle>();
 			EMono.ui.ShowCover();
+			Net.RefreshBooksAsync().Forget();
 			Init(Mode.Zone);
 			break;
 		case Mode.Zone:
@@ -588,79 +590,84 @@ public class Scene : EMono
 					UIContextMenu.Current.Hide();
 				}
 				EInput.haltInput = false;
+				bool shown = false;
 				Dialog.InputName("dialogLastword", lastWord, delegate(bool cancel, string text)
 				{
-					if (!cancel)
+					if (!shown)
 					{
-						lastWord = text;
-					}
-					Player obj = EMono.player;
-					obj.deathMsg = obj.deathMsg + Lang.space + lastWord.Bracket(1);
-					Net.SendChat(EMono.pc.NameTitled, EMono.player.deathMsg, ChatCategory.Dead, Lang.langCode);
-					Debug.Log(lastWord);
-					Msg.SetColor(Msg.colors.Talk);
-					Msg.Say(lastWord.Bracket(1));
-					List<string> list2 = new List<string>();
-					Zone lastTown = EMono.game.spatials.Find(EMono.player.uidLastTown);
-					bool addTownRevive = lastTown != null && !EMono._zone.IsInstance;
-					if (!EMono.game.principal.permadeath)
-					{
-						if (addTownRevive)
+						shown = true;
+						if (!cancel)
 						{
-							list2.Add("pc_revive_town".lang(lastTown.Name));
+							lastWord = text;
 						}
-						list2.Add("pc_revive");
-						list2.Add("pc_gameover");
-					}
-					else
-					{
-						list2.Add("pc_gameover");
-					}
-					Debug.Log(list2.Count);
-					EMono.ui.AddLayer<LayerCover>().SetDuration(1f, delegate
-					{
-						EMono.ui.CloseLayers();
-						Dialog.List("pc_deathChoice".lang(), list2, (string j) => j, delegate(int c, string d)
+						Player obj = EMono.player;
+						obj.deathMsg = obj.deathMsg + Lang.space + lastWord.Bracket(1);
+						Net.SendChatAsync(EMono.pc.NameTitled, EMono.player.deathMsg, ChatCategory.Dead, Lang.langCode).Forget();
+						Debug.Log(lastWord);
+						Msg.SetColor(Msg.colors.Talk);
+						Msg.Say(lastWord.Bracket(1));
+						List<string> list2 = new List<string>();
+						Zone lastTown = EMono.game.spatials.Find(EMono.player.uidLastTown);
+						bool addTownRevive = lastTown != null && !EMono._zone.IsInstance;
+						if (!EMono.game.principal.permadeath)
 						{
-							EMono.player.deathDialog = false;
-							if (!EMono.game.principal.permadeath && (c == 0 || (addTownRevive && c == 1)))
+							if (addTownRevive)
 							{
-								EMono.pc.MakeGrave(lastWord);
-								EMono.pc.Revive();
-								EMono.pc.RecalculateFOV();
-								Zone zone = EMono.player.spawnZone ?? EMono.pc.homeZone;
-								if (addTownRevive && c == 0)
+								list2.Add("pc_revive_town".lang(lastTown.Name));
+							}
+							list2.Add("pc_revive");
+							list2.Add("pc_gameover");
+						}
+						else
+						{
+							list2.Add("pc_gameover");
+						}
+						Debug.Log(list2.Count);
+						EMono.ui.AddLayer<LayerCover>().SetDuration(1f, delegate
+						{
+							EMono.ui.CloseLayers();
+							Dialog.List("pc_deathChoice".lang(), list2, (string j) => j, delegate(int c, string d)
+							{
+								EMono.player.deathDialog = false;
+								if (!EMono.game.principal.permadeath && (c == 0 || (addTownRevive && c == 1)))
 								{
-									zone = lastTown;
-								}
-								if (EMono.game.activeZone == zone)
-								{
-									EMono.pc.Teleport(EMono._zone.GetSpawnPos(EMono.pc, ZoneTransition.EnterState.Return).GetNearestPoint() ?? EMono._map.GetCenterPos(), silent: true, force: true);
+									EMono.pc.MakeGrave(lastWord);
+									EMono.pc.Revive();
+									EMono.pc.RecalculateFOV();
+									Zone zone = EMono.player.spawnZone ?? EMono.pc.homeZone;
+									if (addTownRevive && c == 0)
+									{
+										zone = lastTown;
+									}
+									if (EMono.game.activeZone == zone)
+									{
+										EMono.pc.Teleport(EMono._zone.GetSpawnPos(EMono.pc, ZoneTransition.EnterState.Return).GetNearestPoint() ?? EMono._map.GetCenterPos(), silent: true, force: true);
+									}
+									else
+									{
+										EMono.player.deathZoneMove = true;
+										EMono.pc.MoveZone(zone, ZoneTransition.EnterState.Return);
+									}
+									EMono.screen.FocusPC();
+									Msg.Say("crawlup");
+									if (EMono.player.stats.death == 0)
+									{
+										Tutorial.Reserve("death");
+									}
+									EMono.player.stats.death++;
+									if (EMono.player.stats.days <= 90)
+									{
+										EMono.player.stats.death2++;
+									}
 								}
 								else
 								{
-									EMono.player.deathZoneMove = true;
-									EMono.pc.MoveZone(zone, ZoneTransition.EnterState.Return);
+									EMono.game.GotoTitle(showDialog: false);
 								}
-								EMono.screen.FocusPC();
-								Msg.Say("crawlup");
-								if (EMono.player.stats.death == 0)
-								{
-									Tutorial.Reserve("death");
-								}
-								EMono.player.stats.death++;
-								if (EMono.player.stats.days <= 90)
-								{
-									EMono.player.stats.death2++;
-								}
-							}
-							else
-							{
-								EMono.game.GotoTitle(showDialog: false);
-							}
-							return true;
+								return true;
+							});
 						});
-					});
+					}
 				});
 			}
 			UpdateCursor();

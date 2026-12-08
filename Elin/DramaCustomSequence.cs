@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 
 public class DramaCustomSequence : EClass
@@ -691,7 +692,7 @@ public class DramaCustomSequence : EClass
 				GameLang.refDrama4 = EClass.pc.NameBraced;
 				GameLang.refDrama5 = c.NameBraced;
 				LayerDrama.Activate("_adv", "general", "marry", c);
-				Net.SendChat(EClass.pc.NameTitled, "net_marriage".lang(EClass.pc.NameBraced, EClass._zone.Name, c.NameBraced), ChatCategory.Marriage, Lang.langCode);
+				Net.SendChatAsync(EClass.pc.NameTitled, "net_marriage".lang(EClass.pc.NameBraced, EClass._zone.Name, c.NameBraced), ChatCategory.Marriage, Lang.langCode).Forget();
 			});
 		});
 		End();

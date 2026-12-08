@@ -61,4 +61,6 @@ public class CSTR
 	public const int idPath = 54;
 
 	public const int idRidePCC = 55;
+
+	public const int netBook = 56;
 }

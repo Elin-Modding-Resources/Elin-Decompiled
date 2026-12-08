@@ -709,7 +709,7 @@ public class Zone : Spatial, ICardParent, IInspect
 			}
 			if (!UseFog)
 			{
-				map.ForeachCell(delegate(Cell cell)
+				this.map.ForeachCell(delegate(Cell cell)
 				{
 					cell.isSeen = true;
 				});
@@ -722,7 +722,7 @@ public class Zone : Spatial, ICardParent, IInspect
 		else if (IsLoaded && !flag2)
 		{
 			Debug.Log("zone is already loaded");
-			map.SetZone(this);
+			this.map.SetZone(this);
 			EClass.core.textures.ApplyLocalReplace(base.isMapSaved ? base.pathSave : pathTemp);
 			AddGlobalCharasOnActivate();
 		}
@@ -736,6 +736,7 @@ public class Zone : Spatial, ICardParent, IInspect
 				flag2 = false;
 			}
 			Debug.Log(base.isGenerated + "/" + flag5 + "/" + flag2 + "/" + IDSubset);
+			Map map = null;
 			if (!base.isGenerated || flag5 || flag2)
 			{
 				Debug.Log("importing map:" + fullName);
@@ -749,29 +750,31 @@ public class Zone : Spatial, ICardParent, IInspect
 				try
 				{
 					zoneExportData = Import(fullName);
+					map = IO.LoadFile<Map>(pathTemp + "map", compress: false, GameIO.jsReadImport, 268435456);
+					if (IsUserZone)
+					{
+						map.things.Clear();
+						map.serializedCharas.Clear();
+						JsonConvert.SerializeObject(map, GameIO.jsWriteGame);
+					}
 					base.isGenerated = true;
 					isImported = true;
 					if (flag5)
 					{
-						if (IsLoaded)
-						{
-							zoneExportData.orgMap = IO.DeepCopy(map);
-						}
-						else
-						{
-							zoneExportData.orgMap = GameIO.LoadFile<Map>(base.pathSave + "map");
-						}
+						zoneExportData.orgMap = (IsLoaded ? IO.DeepCopy(this.map) : GameIO.LoadFile<Map>(base.pathSave + "map"));
 					}
 				}
 				catch (Exception message)
 				{
 					Debug.Log(message);
+					IO.DeleteDirectory(pathTemp);
 					zoneExportData = Import(CorePath.ZoneSave + "fail.z");
+					map = null;
 					base.isGenerated = true;
 					isImported = true;
 				}
 			}
-			if (map != null)
+			if (this.map != null)
 			{
 				UnloadMap();
 			}
@@ -780,7 +783,7 @@ public class Zone : Spatial, ICardParent, IInspect
 			string text = (isImported ? pathTemp : base.pathSave) + "map";
 			try
 			{
-				map = GameIO.LoadFile<Map>(text);
+				this.map = map ?? (isImported ? IO.LoadFile<Map>(text, compress: false, GameIO.jsReadImport, 268435456) : GameIO.LoadFile<Map>(text));
 			}
 			catch (Exception message2)
 			{
@@ -788,18 +791,18 @@ public class Zone : Spatial, ICardParent, IInspect
 				Debug.LogError(message2);
 				return;
 			}
-			map.SetZone(this);
-			map.Load(isImported ? pathTemp : base.pathSave, isImported);
-			map.SetReference();
+			this.map.SetZone(this);
+			this.map.Load(isImported ? pathTemp : base.pathSave, isImported);
+			this.map.SetReference();
 			EClass.core.textures.ApplyLocalReplace(base.isMapSaved ? base.pathSave : pathTemp);
 			if (isImported)
 			{
-				map.deadCharas.Clear();
-				map.deadCharasShort.Clear();
-				map.OnImport(zoneExportData);
+				this.map.deadCharas.Clear();
+				this.map.deadCharasShort.Clear();
+				this.map.OnImport(zoneExportData);
 				if (UseFog && !flag5)
 				{
-					map.ForeachCell(delegate(Cell cell)
+					this.map.ForeachCell(delegate(Cell cell)
 					{
 						cell.isSeen = false;
 					});
@@ -807,10 +810,10 @@ public class Zone : Spatial, ICardParent, IInspect
 				if (zoneExportData.orgMap != null)
 				{
 					Map orgMap = zoneExportData.orgMap;
-					List<Chara> serializedCharas = map.serializedCharas;
-					map.charas = orgMap.charas;
-					map.serializedCharas = orgMap.serializedCharas;
-					map.deadCharas = orgMap.deadCharas;
+					List<Chara> serializedCharas = this.map.serializedCharas;
+					this.map.charas = orgMap.charas;
+					this.map.serializedCharas = orgMap.serializedCharas;
+					this.map.deadCharas = orgMap.deadCharas;
 					byte[] array2 = orgMap.TryLoadFile(base.pathSave, "flags", EClass._map.Size * EClass._map.Size);
 					if (array2 != null && array2.Length == EClass._map.Size * EClass._map.Size)
 					{
@@ -818,17 +821,17 @@ public class Zone : Spatial, ICardParent, IInspect
 						{
 							for (int num2 = 0; num2 < EClass._map.Size; num2++)
 							{
-								map.cells[num, num2].isSeen = array2[num * EClass._map.Size + num2].GetBit(1);
+								this.map.cells[num, num2].isSeen = array2[num * EClass._map.Size + num2].GetBit(1);
 							}
 						}
 					}
 					foreach (Chara item in serializedCharas)
 					{
 						Debug.Log("Importing New Chara:" + item.id + "/" + item.Name + "/" + item.orgPos);
-						map.serializedCharas.Add(item);
+						this.map.serializedCharas.Add(item);
 					}
 					bool resetMedal = GetInt(4) != 0;
-					map.things.ForeachReverse(delegate(Thing t)
+					this.map.things.ForeachReverse(delegate(Thing t)
 					{
 						if (t.trait is TraitNewZone || t.trait is TraitPowerStatue)
 						{
@@ -839,7 +842,7 @@ public class Zone : Spatial, ICardParent, IInspect
 									if (t.trait is TraitNewZone)
 									{
 										RemoveCard(t);
-										map.things.Insert(0, thing);
+										this.map.things.Insert(0, thing);
 										thing.stackOrder = 0;
 									}
 									else
@@ -859,7 +862,7 @@ public class Zone : Spatial, ICardParent, IInspect
 								if (thing2.trait is TraitNewZone && t.pos.Equals(thing2.pos))
 								{
 									RemoveCard(t);
-									map.things.Add(thing2);
+									this.map.things.Add(thing2);
 									break;
 								}
 							}
@@ -884,10 +887,10 @@ public class Zone : Spatial, ICardParent, IInspect
 						SourceBacker.Row row = EClass.sources.backers.map[item2.Value];
 						if (EClass.player.doneBackers.Contains(row.id) && !EClass.core.config.test.ignoreBackerDestoryFlag)
 						{
-							map.backerObjs.Remove(item2.Key);
+							this.map.backerObjs.Remove(item2.Key);
 						}
 					}
-					foreach (Chara serializedChara in map.serializedCharas)
+					foreach (Chara serializedChara in this.map.serializedCharas)
 					{
 						if (serializedChara.orgPos != null && serializedChara.orgPos.IsValid)
 						{
@@ -900,35 +903,35 @@ public class Zone : Spatial, ICardParent, IInspect
 						{
 							thing4.AddEditorTag(EditorTag.NoNpcProperty);
 							thing4.isSubsetCard = false;
-							map.things.Add(thing4);
+							this.map.things.Add(thing4);
 							Debug.Log(thing4);
 						}
 					}
 				}
 			}
-			foreach (Thing thing5 in map.things)
+			foreach (Thing thing5 in this.map.things)
 			{
-				map.AddCardOnActivate(thing5);
+				this.map.AddCardOnActivate(thing5);
 			}
-			foreach (Chara c in map.serializedCharas)
+			foreach (Chara c in this.map.serializedCharas)
 			{
 				if (c.c_uidMaster == 0 || EClass.player.listCarryoverMap.Find((Chara chara2) => chara2.uid == c.uid) == null)
 				{
-					map.charas.Add(c);
-					map.AddCardOnActivate(c);
+					this.map.charas.Add(c);
+					this.map.AddCardOnActivate(c);
 				}
 			}
-			map.serializedCharas.Clear();
+			this.map.serializedCharas.Clear();
 			if (isImported && IsTown)
 			{
 				RefreshListCitizen();
 			}
-			map.RefreshAllTiles();
+			this.map.RefreshAllTiles();
 			AddGlobalCharasOnActivate();
-			map.OnLoad();
+			this.map.OnLoad();
 			if (flag5)
 			{
-				foreach (Card item3 in map.Cards.ToList())
+				foreach (Card item3 in this.map.Cards.ToList())
 				{
 					if (item3.isSubsetCard)
 					{
@@ -949,14 +952,14 @@ public class Zone : Spatial, ICardParent, IInspect
 			{
 				if (MakeTownProperties)
 				{
-					foreach (Thing thing6 in map.things)
+					foreach (Thing thing6 in this.map.things)
 					{
 						thing6.isNPCProperty = !thing6.isHidden && !thing6.HasEditorTag(EditorTag.NoNpcProperty);
 					}
 				}
 				else
 				{
-					foreach (Thing thing7 in map.things)
+					foreach (Thing thing7 in this.map.things)
 					{
 						thing7.isNPCProperty = false;
 					}
@@ -969,7 +972,7 @@ public class Zone : Spatial, ICardParent, IInspect
 			}
 			if (isImported && !flag5 && !RevealRoom)
 			{
-				foreach (Room item4 in map.rooms.listRoom)
+				foreach (Room item4 in this.map.rooms.listRoom)
 				{
 					if (!item4.HasRoof || item4.data.atrium)
 					{
@@ -1001,11 +1004,11 @@ public class Zone : Spatial, ICardParent, IInspect
 		{
 			base.dateRevive = EClass.world.date.GetRaw() + 1440 * EClass.setting.balance.dateRevive;
 		}
-		map.ForeachCell(delegate(Cell cell)
+		this.map.ForeachCell(delegate(Cell cell)
 		{
 			if (cell.HasFire)
 			{
-				map.effectManager.GetOrCreate(cell.GetSharedPoint());
+				this.map.effectManager.GetOrCreate(cell.GetSharedPoint());
 			}
 			if (IsRegion)
 			{
@@ -1019,14 +1022,14 @@ public class Zone : Spatial, ICardParent, IInspect
 		}
 		if (EClass.debug.revealMap)
 		{
-			map.ForeachCell(delegate(Cell cell)
+			this.map.ForeachCell(delegate(Cell cell)
 			{
 				cell.isSeen = true;
 			});
 		}
 		isStarted = true;
 		Map.isDirtySunMap = true;
-		map.RefreshAllTiles();
+		this.map.RefreshAllTiles();
 		if (events.listPreEnter.Count > 0)
 		{
 			foreach (ZonePreEnterEvent item5 in events.listPreEnter)
@@ -1035,7 +1038,7 @@ public class Zone : Spatial, ICardParent, IInspect
 			}
 			events.listPreEnter.Clear();
 		}
-		foreach (Card card in map.Cards)
+		foreach (Card card in this.map.Cards)
 		{
 			card.CalculateFOV();
 			if (card.isChara)
@@ -1060,7 +1063,7 @@ public class Zone : Spatial, ICardParent, IInspect
 				int num3 = card.GetInt(55);
 				if (num3 != 0)
 				{
-					foreach (Chara chara2 in map.charas)
+					foreach (Chara chara2 in this.map.charas)
 					{
 						if (chara2.uid == num3)
 						{
@@ -1119,7 +1122,7 @@ public class Zone : Spatial, ICardParent, IInspect
 			EClass.player.uidLastTown = base.uid;
 		}
 		RefreshBGM();
-		Rand.InitBytes(map.seed + 1);
+		Rand.InitBytes(this.map.seed + 1);
 		RefreshElectricity();
 		okaerinko = 0;
 		if (EClass.debug.enable)
@@ -3470,11 +3473,13 @@ public class Zone : Spatial, ICardParent, IInspect
 
 	public ZoneExportData Import(string path)
 	{
-		ZipFile zipFile = ZipFile.Read(path);
-		zipFile.ExtractExistingFile = ExtractExistingFileAction.OverwriteSilently;
-		zipFile.ExtractAll(pathTemp);
-		zipFile.Dispose();
-		return IO.LoadFile<ZoneExportData>(pathTemp + "export") ?? new ZoneExportData();
+		IO.ExtractZip(path, pathTemp, 268435456L, 1024);
+		int num = IO.LoadFile<MapBounds>(pathTemp + "map", compress: false, GameIO.jsReadBounds, 268435456)?.Size ?? 0;
+		if (num <= 0 || num > 256)
+		{
+			throw new InvalidOperationException("Invalid map size:" + num);
+		}
+		return IO.LoadFile<ZoneExportData>(pathTemp + "export", compress: false, GameIO.jsReadImport, 268435456) ?? new ZoneExportData();
 	}
 
 	public void Export(string path, PartialMap partial = null, bool usermap = false)

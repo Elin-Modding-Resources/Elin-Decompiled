@@ -1,5 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using Cysharp.Threading.Tasks;
 using IniParser.Model;
 using UnityEngine;
 using UnityEngine.UI;
@@ -17,15 +20,11 @@ public class LayerUploader : ELayer
 
 	public InputField inputId;
 
-	public InputField inputPassword;
-
 	public InputField inputWelcome;
 
 	public IniData ini;
 
 	public UIText textInvalidId;
-
-	public UIText textInvalidPass;
 
 	public UIText textNextUpload;
 
@@ -44,20 +43,17 @@ public class LayerUploader : ELayer
 	[NonSerialized]
 	public bool validId;
 
-	[NonSerialized]
-	public bool validPass;
-
 	private string savePath => CorePath.ZoneSaveUser + inputId.text + ".z";
 
 	public override void OnInit()
 	{
 		ini = Core.GetElinIni();
-		string text = ini.GetKey("pass") ?? "password";
+		Net.RefreshNetFeatures().Forget();
 		inputId.text = ELayer._map.custom?.id ?? "new_zone";
-		inputPassword.text = text;
-		if (ELayer._map.exportSetting == null)
+		Map map = ELayer._map;
+		if (map.exportSetting == null)
 		{
-			ELayer._map.exportSetting = new MapExportSetting();
+			map.exportSetting = new MapExportSetting();
 		}
 		MapExportSetting ex = ELayer._map.exportSetting;
 		inputWelcome.text = ex.textWelcome.IsEmpty("");
@@ -79,18 +75,16 @@ public class LayerUploader : ELayer
 	private void Update()
 	{
 		string text = inputId.text;
-		validId = text.Length >= 3 && text.IndexOfAny(InvalidChars) == -1 && !invalidIds.Contains(text);
-		text = inputPassword.text;
-		validPass = text.Length >= 3 && text.IndexOfAny(InvalidChars) == -1;
+		validId = text.Length >= 3 && text.Length <= 64 && text.IndexOfAny(InvalidChars) == -1 && !text.Any(char.IsWhiteSpace) && !invalidIds.Contains(text);
 		textInvalidId.SetActive(!validId);
-		textInvalidPass.SetActive(!validPass);
-		bool interactableWithAlpha = validId && validPass;
+		bool interactableWithAlpha = validId;
 		buttonSave.SetInteractableWithAlpha(interactableWithAlpha);
 		int num = nextUpload - (int)Time.realtimeSinceStartup;
-		textNextUpload.SetActive(num > 0);
-		if (num > 0)
+		bool flag = ELayer.config.net.enable && !Net.IsFeatureEnabled("upload");
+		textNextUpload.SetActive(flag || num > 0);
+		if (flag || num > 0)
 		{
-			textNextUpload.text = "net_nextUpload".lang(num.ToString() ?? "");
+			textNextUpload.text = (flag ? Net.GetNetFeatureDisabledReason("upload") : "net_nextUpload".lang(num.ToString() ?? ""));
 			if (!ELayer.debug.enable)
 			{
 				interactableWithAlpha = false;
@@ -101,7 +95,7 @@ public class LayerUploader : ELayer
 
 	public override void OnKill()
 	{
-		if (validId && validPass)
+		if (validId)
 		{
 			SaveID();
 		}
@@ -113,8 +107,6 @@ public class LayerUploader : ELayer
 		{
 			ELayer._map.custom.id = inputId.text;
 		}
-		ini.Global["pass"] = inputPassword.text;
-		Core.SaveElinIni(ini);
 	}
 
 	public void ExportMap()
@@ -126,7 +118,15 @@ public class LayerUploader : ELayer
 
 	public void Upload()
 	{
-		if (ini.Global["agreed_usercontents_upload_terms"] != "yes")
+		if (!ELayer.config.net.enable)
+		{
+			ELayer.ui.Say("net_disabled");
+		}
+		else if (!Net.IsFeatureEnabled("upload"))
+		{
+			ELayer.ui.Say(Net.GetNetFeatureDisabledReason("upload"));
+		}
+		else if (ini.Global["agreed_usercontents_upload_terms"] != "yes")
 		{
 			string[] items = new string[3] { "readTerms", "agree", "disagree" };
 			Dialog.List("dialogTermsOfUse".lang(), items, (string j) => j, delegate(int c, string d)
@@ -138,6 +138,7 @@ public class LayerUploader : ELayer
 					return false;
 				case 1:
 					ini.Global["agreed_usercontents_upload_terms"] = "yes";
+					Core.SaveElinIni(ini);
 					Upload();
 					break;
 				}
@@ -148,11 +149,16 @@ public class LayerUploader : ELayer
 		{
 			Debug.Log("Uploading map");
 			string text = inputId.text;
-			string text2 = inputPassword.text;
 			SaveID();
 			ExportMap();
-			Net.UploadFile(text, text2, ELayer.pc.NameBraced, ELayer._zone.Name, savePath, Lang.langCode, (ELayer._zone is Zone_Tent) ? "Tent" : "Home", ELayer._map.exportSetting.tag);
+			FileInfo fileInfo = new FileInfo(savePath);
+			if (fileInfo.Exists && fileInfo.Length > ENetAdapter.Instance.MapBytes)
+			{
+				ELayer.ui.Say("sys_uploadTooLarge");
+				return;
+			}
 			nextUpload = (int)Time.realtimeSinceStartup + limitSec;
+			Net.UploadFileAsync(text, ELayer.pc.NameBraced, ELayer._zone.Name, savePath, Lang.langCode, (ELayer._zone is Zone_Tent) ? "Tent" : "Home", ELayer._map.exportSetting.tag).Forget();
 		}
 	}
 }

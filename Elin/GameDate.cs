@@ -536,6 +536,16 @@ public class GameDate : Date
 			thing.SetStr(53, "lutz_" + num);
 			EClass.world.SendPackage(thing);
 		}
+		if (EClass.rnd(Net.UseLocalServer ? 1 : 15) == 0)
+		{
+			Net.BookData randomBook = Net.GetRandomBook(BookCategory.Letter);
+			if (randomBook != null)
+			{
+				Thing thing2 = ThingGen.Create("letter");
+				(thing2.trait as TraitBook)?.SetNetBook(randomBook);
+				EClass.world.SendPackage(thing2);
+			}
+		}
 	}
 
 	public void ShipRandomPackages()

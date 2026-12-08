@@ -10,8 +10,6 @@ public class TCOrbitChara : TCOrbit
 
 	public SpriteRenderer barHP;
 
-	public SpriteRenderer bgMP;
-
 	public SpriteRenderer bgHP;
 
 	public SpriteRenderer barHP2;
@@ -62,6 +60,14 @@ public class TCOrbitChara : TCOrbit
 
 	public override void RefreshAll()
 	{
+		GameSetting.UISetting.OrbitColor.COLOR cOLOR = (owner.IsPCFaction ? EMono.setting.ui.orbitColor.ally : (owner.IsPCFactionMinion ? EMono.setting.ui.orbitColor.pet : (owner.IsHostile() ? EMono.setting.ui.orbitColor.enemy : EMono.setting.ui.orbitColor.neutral)));
+		if ((bool)barHP2)
+		{
+			barHP2.color = EMono.setting.ui.orbitColor.pet.HP;
+			bgHP2.color = EMono.setting.ui.orbitColor.pet.BGHP;
+		}
+		barHP.color = cOLOR.HP;
+		bgHP.color = cOLOR.BGHP;
 		showHP = (showHP2 = (showIcon = false));
 		if (owner.isDead || owner.host != null)
 		{
@@ -95,41 +101,34 @@ public class TCOrbitChara : TCOrbit
 			iconStatus.sprite = EMono.core.refs.spritesEmo[(int)emo];
 		}
 		iconStatus.SetActive(showIcon);
-		bool flag = owner.isChara && owner.HasElement(1421);
-		float num = (float)owner.hp / (float)owner.MaxHP;
-		if (flag)
+		bool num = owner.isChara && owner.HasElement(1421);
+		float num2 = (float)owner.hp / (float)owner.MaxHP;
+		showHP = num2 < 0.9f && (owner.IsPCParty || owner.IsPCPartyMinion || owner.IsHostile() || (owner.enemy != null && owner.enemy.IsPCParty));
+		if (num && num2 <= 0f)
 		{
-			num = (float)(owner.hp + owner.mana.value) / (float)(owner.MaxHP + owner.mana.max);
+			barHP.color = cOLOR.MP;
+			bgHP.color = cOLOR.BGMP;
+			num2 = (float)owner.mana.value / (float)owner.mana.max;
+			showHP = true;
 		}
-		showHP = num < 0.9f && (owner.IsPCParty || owner.IsHostile() || (owner.enemy != null && owner.enemy.IsPCParty)) && !owner.IsPCFactionMinion;
 		if (showHP)
 		{
-			if (flag)
-			{
-				float x = (float)owner.mana.max / (float)(owner.mana.max + owner.MaxHP);
-				bgMP.transform.localScale = new Vector3(x, 1f, 1f);
-			}
-			barHP.transform.SetLocalScaleX(Mathf.Max(0f, num));
+			barHP.transform.SetLocalScaleX(Mathf.Max(0.1f, num2));
 			barHP.SetActive(enable: true);
 			bgHP.SetActive(enable: true);
-			bgMP.SetActive(flag);
 		}
 		else
 		{
 			barHP.SetActive(enable: false);
 			bgHP.SetActive(enable: false);
-			if ((bool)bgMP)
-			{
-				bgMP.SetActive(enable: false);
-			}
 		}
 		if ((bool)barHP2)
 		{
-			float num2 = Mathf.Min(1f, (owner.parasite != null) ? ((float)owner.parasite.hp / (float)owner.parasite.MaxHP) : 1f, (owner.ride != null) ? ((float)owner.ride.hp / (float)owner.ride.MaxHP) : 1f);
-			showHP2 = num2 < 0.9f;
+			float num3 = Mathf.Min(1f, (owner.parasite != null) ? ((float)owner.parasite.hp / (float)owner.parasite.MaxHP) : 1f, (owner.ride != null) ? ((float)owner.ride.hp / (float)owner.ride.MaxHP) : 1f);
+			showHP2 = num3 < 0.9f;
 			if (showHP2)
 			{
-				barHP2.transform.SetLocalScaleX(Mathf.Max(0f, num2));
+				barHP2.transform.SetLocalScaleX(Mathf.Max(0f, num3));
 				barHP2.SetActive(enable: true);
 				bgHP2.SetActive(enable: true);
 			}
